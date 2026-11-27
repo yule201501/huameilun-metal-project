@@ -1,0 +1,30 @@
+name: huameilun-dev
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: ${HML_DB_ROOT_PASSWORD:?Run scripts/init-local.ps1}
+      MYSQL_DATABASE: huameilun
+      MYSQL_USER: huameilun
+      MYSQL_PASSWORD: ${HML_DB_PASSWORD:?Run scripts/init-local.ps1}
+      TZ: Asia/Shanghai
+    ports: ["127.0.0.1:13306:3306"]
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./sql:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "MYSQL_PWD=$$MYSQL_PASSWORD mysql -uhuameilun huameilun -e 'SELECT version FROM cms_schema_version' >/dev/null 2>&1"]
+      interval: 5s
+      timeout: 5s
+      retries: 40
+  redis:
+    image: redis:7-alpine
+    environment:
+      HML_REDIS_PASSWORD: ${HML_REDIS_PASSWORD:?Run scripts/init-local.ps1}
+    command: ["sh", "-c", "exec redis-server --appendonly yes --requirepass $$HML_REDIS_PASSWORD"]
+    ports: ["127.0.0.1:16379:6379"]
+    volumes: ["redis-data:/data"]
+volumes:
+  mysql-data:
+  redis-data:

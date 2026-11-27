@@ -1,0 +1,74 @@
+<script setup>
+import { ref, reactive, computed, watch, onMounted } from 'vue'
+import { useRoute } from 'vue-router'
+import { ElMessage, ElMessageBox } from 'element-plus'
+import { categories, listContent, getContent, saveContent, deleteContent, uploadCover } from '@/api/cms'
+const route = useRoute()
+const kind = computed(() => ({ '/cms/products': 'product', '/cms/news': 'news', '/cms/cases': 'case' })[route.path] || route.query.kind || 'product')
+const heading = computed(() => ({ product: '产品管理', news: '资讯管理', case: '案例管理' })[kind.value])
+const query = reactive({ locale: 'zh-CN', search: '', category: '', page: 1 })
+const rows = ref([]), total = ref(0), options = ref([]), loading = ref(false), error = ref(false)
+const visible = ref(false), saving = ref(false), uploading = ref(false), activeId = ref(null)
+const form = ref({}), formRef = ref(), fileInput = ref()
+let editorVersion = 0
+const rules = {
+  title: [{ required: true, message: '请填写标题', trigger: 'blur' }],
+  slug: [{ required: true, pattern: /^[a-z0-9]+(?:-[a-z0-9]+)*$/, message: '仅使用小写英文、数字及连字符', trigger: 'blur' }],
+  publishedAt: [{ required: true, message: '请选择发布时间', trigger: 'change' }],
+  category: [{ validator: (_rule,value,done) => kind.value === 'product' && !value ? done(new Error('请选择产品分类')) : done(), trigger: 'change' }]
+}
+function localTime() { return new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false }).format(new Date()) }
+async function load() {
+  loading.value = true; error.value = false
+  try { const res = await listContent({ ...query, kind: kind.value }); rows.value = res.data.rows; total.value = res.data.total }
+  catch { error.value = true } finally { loading.value = false }
+}
+async function edit(row) {
+  const version = ++editorVersion
+  activeId.value = row?.id || null
+  const data = row ? (await getContent(row.id)).data : { kind: kind.value, locale: query.locale, slug: '', category: '', title: '', summary: '', body: '', cover: '', status: 'draft', publishedAt: localTime() }
+  if (version !== editorVersion) return
+  form.value = data; visible.value = true
+}
+function closeEditor() { editorVersion++; uploading.value = false; formRef.value?.clearValidate() }
+async function upload(event) {
+  const file = event.target.files?.[0]; event.target.value = ''
+  if (!file) return
+  if (!['image/jpeg','image/png'].includes(file.type) || file.size > 5 * 1024 * 1024) { ElMessage.error('仅支持 5MB 以内的 JPEG / PNG 图片'); return }
+  const version = editorVersion
+  uploading.value = true
+  try { const payload = new FormData(); payload.append('file',file); const res = await uploadCover(payload); if (version === editorVersion && visible.value) form.value.cover = res.data.url }
+  finally { if (version === editorVersion) uploading.value = false }
+}
+async function save() {
+  if (uploading.value || saving.value || !await formRef.value.validate().catch(() => false)) return
+  saving.value = true
+  try { await saveContent(activeId.value, { ...form.value, category: kind.value === 'product' ? form.value.category : null }); ElMessage.success('已保存'); visible.value = false; await load() }
+  finally { saving.value = false }
+}
+async function remove(row) {
+  try { await ElMessageBox.confirm(`确认删除“${row.title}”？删除后公开详情也会撤下。`, '删除内容', { type: 'warning' }); await deleteContent(row.id); ElMessage.success('已删除'); await load() } catch {}
+}
+const mediaUrl = path => path ? import.meta.env.VITE_APP_BASE_API + path : ''
+watch(kind, () => { query.page = 1; query.category = ''; visible.value = false; load() })
+onMounted(async () => { options.value = (await categories()).data; await load() })
+</script>
+<template><div class="app-container cms-page"><h2>{{ heading }}</h2><p class="description">中英文分别维护；同一内容使用相同 URL 标识关联翻译。只有已发布且发布时间已到的内容会出现在官网。</p>
+  <el-form :inline="true" @submit.prevent="query.page=1;load()"><el-form-item label="语言"><el-select v-model="query.locale" style="width:130px" @change="query.page=1;load()"><el-option label="简体中文" value="zh-CN"/><el-option label="English" value="en"/></el-select></el-form-item><el-form-item v-if="kind === 'product'" label="分类"><el-select v-model="query.category" clearable style="width:180px" @change="query.page=1;load()"><el-option v-for="c in options" :key="c.code" :label="c.nameZh" :value="c.code"/></el-select></el-form-item><el-form-item label="搜索"><el-input v-model="query.search" placeholder="标题或摘要" maxlength="100" clearable/></el-form-item><el-form-item><el-button native-type="submit" type="primary">查询</el-button><el-button v-hasPermi="['cms:content:edit']" @click="edit()">新增内容</el-button></el-form-item></el-form>
+  <el-alert v-if="error" title="加载失败，请重试" type="error" :closable="false"/>
+  <el-table v-loading="loading" :data="rows"><el-table-column label="标题" prop="title" min-width="200"/><el-table-column label="语言" prop="locale" width="100"/><el-table-column label="URL 标识" prop="slug" min-width="170"/><el-table-column label="状态" width="100"><template #default="{row}"><el-tag :type="row.status === 'published' ? 'success' : 'info'">{{ row.status === 'published' ? '已发布' : '草稿' }}</el-tag></template></el-table-column><el-table-column label="发布时间（上海）" prop="publishedAt" width="180"/><el-table-column label="操作" width="160"><template #default="{row}"><el-button v-hasPermi="['cms:content:edit']" link type="primary" @click="edit(row)">编辑</el-button><el-button v-hasPermi="['cms:content:remove']" link type="danger" @click="remove(row)">删除</el-button></template></el-table-column></el-table>
+  <el-pagination v-model:current-page="query.page" :page-size="12" :total="total" layout="total, prev, pager, next" style="margin-top:24px" @current-change="load"/>
+  <el-dialog v-model="visible" :title="activeId ? '编辑内容' : '新增内容'" width="min(820px, 94vw)" :close-on-click-modal="false" :close-on-press-escape="!saving" :show-close="!saving" @closed="closeEditor">
+    <el-form ref="formRef" :model="form" :rules="rules" label-position="top">
+      <el-row :gutter="20"><el-col :span="12"><el-form-item label="语言"><el-select v-model="form.locale"><el-option label="简体中文" value="zh-CN"/><el-option label="English" value="en"/></el-select></el-form-item></el-col><el-col :span="12"><el-form-item label="发布状态"><el-select v-model="form.status"><el-option label="草稿（不公开）" value="draft"/><el-option label="已发布" value="published"/></el-select></el-form-item></el-col></el-row>
+      <el-form-item label="标题" prop="title"><el-input v-model="form.title" maxlength="200" show-word-limit/></el-form-item>
+      <el-form-item label="URL 标识（例如 outdoor-kitchens；发布后修改会改变链接）" prop="slug"><el-input v-model="form.slug" maxlength="100"/></el-form-item>
+      <el-form-item v-if="kind === 'product'" label="产品分类" prop="category"><el-select v-model="form.category"><el-option v-for="c in options" :key="c.code" :label="c.nameZh" :value="c.code"/></el-select></el-form-item>
+      <el-form-item label="摘要"><el-input v-model="form.summary" type="textarea" :rows="2" maxlength="600" show-word-limit/></el-form-item>
+      <el-form-item label="正文（纯文本）"><el-input v-model="form.body" type="textarea" :rows="7" maxlength="20000" show-word-limit/></el-form-item>
+      <el-form-item label="封面（JPEG / PNG，小于 5MB；建议 3:2，完整展示不裁切）"><input ref="fileInput" hidden type="file" accept="image/jpeg,image/png" @change="upload"/><div><el-image v-if="form.cover" :src="mediaUrl(form.cover)" fit="contain" style="width:180px;height:120px;display:block;margin-bottom:10px"/><el-button v-hasPermi="['cms:media:upload']" :loading="uploading" :disabled="saving" @click="fileInput.click()">上传封面</el-button><el-button v-if="form.cover" :disabled="uploading || saving" @click="form.cover=''">移除封面</el-button></div></el-form-item>
+      <el-form-item label="发布时间（Asia/Shanghai；列表按此时间倒序）" prop="publishedAt"><el-date-picker v-model="form.publishedAt" type="datetime" value-format="YYYY-MM-DD HH:mm:ss"/></el-form-item>
+    </el-form><template #footer><el-button :disabled="saving" @click="visible=false">取消</el-button><el-button type="primary" :loading="saving" :disabled="uploading" @click="save">保存</el-button></template>
+  </el-dialog>
+</div></template>
+<style scoped>.cms-page h2{margin-top:0}.description{color:#606266;line-height:1.7;margin-bottom:25px}</style>

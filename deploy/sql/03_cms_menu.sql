@@ -1,0 +1,15 @@
+SET NAMES utf8mb4;
+DELETE FROM sys_user_role WHERE user_id <> 1;
+DELETE FROM sys_user_post WHERE user_id <> 1;
+DELETE FROM sys_user WHERE user_id <> 1;
+UPDATE sys_user SET nick_name='华美伦管理员',phonenumber='',email='' WHERE user_id=1;
+UPDATE sys_config SET config_value='false' WHERE config_key='sys.account.registerUser';
+INSERT INTO sys_menu(menu_id,menu_name,parent_id,order_num,path,component,is_frame,is_cache,menu_type,visible,status,perms,icon,create_by,create_time) VALUES (2000,'网站内容',0,0,'cms',NULL,1,0,'M','0','0','','documentation','admin',NOW());
+INSERT INTO sys_menu(menu_id,menu_name,parent_id,order_num,path,component,query,is_frame,is_cache,menu_type,visible,status,perms,icon,create_by,create_time) VALUES (2001,'产品管理',2000,0,'products','cms/content/index','{"kind":"product"}',1,1,'C','0','0','cms:content:list','list','admin',NOW());
+INSERT INTO sys_menu(menu_id,menu_name,parent_id,order_num,path,component,query,is_frame,is_cache,menu_type,visible,status,perms,icon,create_by,create_time) VALUES (2002,'资讯管理',2000,1,'news','cms/content/index','{"kind":"news"}',1,1,'C','0','0','cms:content:list','list','admin',NOW());
+INSERT INTO sys_menu(menu_id,menu_name,parent_id,order_num,path,component,query,is_frame,is_cache,menu_type,visible,status,perms,icon,create_by,create_time) VALUES (2003,'案例管理',2000,2,'cases','cms/content/index','{"kind":"case"}',1,1,'C','0','0','cms:content:list','list','admin',NOW());
+INSERT INTO sys_menu(menu_id,menu_name,parent_id,order_num,path,component,query,is_frame,is_cache,menu_type,visible,status,perms,icon,create_by,create_time) VALUES (2004,'询盘管理',2000,3,'inquiries','cms/inquiry/index',NULL,1,1,'C','0','0','cms:inquiry:list','list','admin',NOW());
+INSERT INTO sys_menu(menu_id,menu_name,parent_id,order_num,path,is_frame,is_cache,menu_type,visible,status,perms,icon,create_by,create_time) VALUES (2010,'内容保存',2001,0,'#',1,0,'F','0','0','cms:content:edit','#','admin',NOW());
+INSERT INTO sys_menu(menu_id,menu_name,parent_id,order_num,path,is_frame,is_cache,menu_type,visible,status,perms,icon,create_by,create_time) VALUES (2011,'内容删除',2001,1,'#',1,0,'F','0','0','cms:content:remove','#','admin',NOW());
+INSERT INTO sys_menu(menu_id,menu_name,parent_id,order_num,path,is_frame,is_cache,menu_type,visible,status,perms,icon,create_by,create_time) VALUES (2012,'图片上传',2001,2,'#',1,0,'F','0','0','cms:media:upload','#','admin',NOW());
+INSERT INTO sys_menu(menu_id,menu_name,parent_id,order_num,path,is_frame,is_cache,menu_type,visible,status,perms,icon,create_by,create_time) VALUES (2013,'询盘跟进',2004,3,'#',1,0,'F','0','0','cms:inquiry:edit','#','admin',NOW());

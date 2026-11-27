@@ -1,0 +1,19 @@
+# Reference only; adjust domain and absolute dist path before deployment.
+{$HML_DOMAIN} {
+  encode zstd gzip
+  handle_path /api/* {
+    reverse_proxy 127.0.0.1:8081
+  }
+  handle /profile/cms/* {
+    reverse_proxy 127.0.0.1:8081
+  }
+  redir /admin /admin/ 308
+  handle_path /admin/* {
+    root * /srv/huameilun/frontend/admin/dist
+    try_files {path} /index.html
+    file_server
+  }
+  handle {
+    reverse_proxy 127.0.0.1:3000
+  }
+}

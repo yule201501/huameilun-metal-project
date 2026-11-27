@@ -1,0 +1,22 @@
+<script setup lang="ts">
+const { locale, t, link } = useLocale()
+const route = useRouter().currentRoute
+const open = ref(false)
+watch(() => route.value.fullPath, () => { open.value = false })
+const navigation = computed(() => [[t('首页','Home'),''],[t('产品中心','Products'),'/products'],[t('关于华美伦','About'),'/about'],[t('客户案例','Projects'),'/cases'],[t('资讯动态','Insights'),'/news']])
+const languagePath = computed(() => route.value.path.replace(/^\/(zh-CN|en)/, locale.value === 'zh-CN' ? '/en' : '/zh-CN'))
+</script>
+<template>
+  <div>
+    <a class="skip-link" href="#main">{{ t('跳转到正文','Skip to content') }}</a>
+    <div class="utility"><div class="container">{{ t('精于制造 · 适配为先','Precision in metal. Made to fit.') }}<span>HUAMEILUN · SHEET METAL</span></div></div>
+    <header class="header" @keydown.esc="open = false"><div class="container header-inner">
+      <NuxtLink :to="link()" class="brand"><span class="brand-symbol">H<span></span>M</span><span>华美伦<small>HUAMEILUN</small></span></NuxtLink>
+      <button class="mobile-toggle" :aria-expanded="open" aria-controls="navigation" @click="open = !open">{{ open ? t('关闭','Close') : t('菜单','Menu') }}</button>
+      <nav id="navigation" :class="{ open }" :aria-label="t('主导航','Main navigation')"><NuxtLink v-for="[name,path] in navigation" :key="path" :to="link(path)">{{ name }}</NuxtLink></nav>
+      <div class="header-actions"><NuxtLink :to="languagePath" :aria-label="t('Switch to English','切换为中文')" class="language">{{ locale === 'zh-CN' ? 'EN' : '中文' }}</NuxtLink><NuxtLink class="button small" :to="link('/contact')">{{ t('项目询盘','Enquire') }}</NuxtLink></div>
+    </div></header>
+    <main id="main"><NuxtPage :page-key="pageRoute => pageRoute.path" /></main>
+    <footer><div class="container footer-grid"><div><NuxtLink class="footer-brand" :to="link()">华美伦 <span>HUAMEILUN</span></NuxtLink><p>{{ t('专注家用与商用钣金制造。','Sheet metal manufacturing for residential and commercial applications.') }}</p><p>{{ t('精于制造，品质同源，适配为先，诚信共赢。','Precision manufacturing. Consistent quality. Practical fit. Honest partnerships.') }}</p></div><div><h3>{{ t('探索华美伦','Explore') }}</h3><NuxtLink :to="link('/products')">{{ t('产品中心','Products') }}</NuxtLink><NuxtLink :to="link('/about')">{{ t('关于我们','About us') }}</NuxtLink><NuxtLink :to="link('/cases')">{{ t('客户案例','Projects') }}</NuxtLink></div><div><h3>{{ t('开始合作','Start a conversation') }}</h3><p>{{ t('告诉我们您的应用场景与加工需求。','Tell us about your application and manufacturing requirements.') }}</p><NuxtLink :to="link('/contact')">{{ t('提交项目需求','Submit your enquiry') }}</NuxtLink></div></div><div class="container footer-bottom"><span>© {{ new Date().getFullYear() }} 华美伦 HUAMEILUN</span><NuxtLink :to="link('/privacy')">{{ t('隐私说明','Privacy notice') }}</NuxtLink></div></footer>
+  </div>
+</template>
