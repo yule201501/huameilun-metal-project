@@ -1,0 +1,56 @@
+[
+  {
+    "file": "image12.png",
+    "sourceImage": "word/media/image12.png",
+    "sourceFile": "钣金网站.docx",
+    "section": "加工案例展示（持续）",
+    "width": 1267,
+    "height": 2251,
+    "sha256": "379302d8821077b7b2ba60ee7de5daf0dca8f9552630c89b616197501fbdbbfe"
+  },
+  {
+    "file": "image13.jpeg",
+    "sourceImage": "word/media/image13.jpeg",
+    "sourceFile": "钣金网站.docx",
+    "section": "加工案例展示（持续）",
+    "width": 1021,
+    "height": 2132,
+    "sha256": "f3884ac928ae44b101d0c34d9cd02b7953af372cddf8388f19fd982bfc34b826"
+  },
+  {
+    "file": "image14.jpeg",
+    "sourceImage": "word/media/image14.jpeg",
+    "sourceFile": "钣金网站.docx",
+    "section": "加工案例展示（持续）",
+    "width": 1193,
+    "height": 2121,
+    "sha256": "69ab5b3ca0d277e2f1374d433505f14e5cde659a7a9da72601665d3835c70f2b"
+  },
+  {
+    "file": "image15.jpeg",
+    "sourceImage": "word/media/image15.jpeg",
+    "sourceFile": "钣金网站.docx",
+    "section": "加工案例展示（持续）",
+    "width": 1193,
+    "height": 2121,
+    "sha256": "68581474cf180f40a24de4e5b3fa62c1445253ce7681910d792690fc72897b8a"
+  },
+  {
+    "file": "image16.jpeg",
+    "sourceImage": "word/media/image16.jpeg",
+    "sourceFile": "钣金网站.docx",
+    "section": "加工案例展示（持续）",
+    "width": 1198,
+    "height": 2129,
+    "sha256": "0077896488f573b7d9ca1bd8cc2e328420e7c1fcf0cb344b2d16b5fcf4c9c36b"
+  },
+  {
+    "file": "image17.jpeg",
+    "sourceImage": "word/media/image17.jpeg",
+    "sourceFile": "钣金网站.docx",
+    "section": "加工案例展示（持续）",
+    "width": 1197,
+    "height": 2128,
+    "sha256": "d2d3fd93e3ef31c9e909d670be778af9b533312dbaba592c60524afa15607001"
+  }
+]

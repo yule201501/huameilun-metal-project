@@ -3,7 +3,12 @@
   "displayEnglish": "HUAMEILUN",
   "languages": [
     "zh-CN",
-    "en"
+    "en",
+    "zh-TW",
+    "es",
+    "ko",
+    "ar",
+    "hi"
   ],
   "industry": "钣金制造",
   "purpose": [
@@ -21,7 +26,6 @@
   "reference": "https://huitongcranes.com/zh-Hant",
   "pending": [
     "最终英文商标拼写",
-    "真实联系方式",
     "产品型号/规格/图片",
     "客户案例和资讯",
     "域名/服务器",
@@ -30,8 +34,45 @@
   "contentManagement": [
     "产品",
     "资讯",
-    "客户案例",
+    "技术分享",
     "询盘跟进"
   ],
-  "fixedContent": "导航、首页文案、企业介绍由源码维护，本期不含可视化装修"
+  "fixedContent": "导航、首页文案、企业介绍由源码维护，本期不含可视化装修",
+  "productReferenceImages": {
+    "confirmedAt": "2026-11-27",
+    "usage": "第三方产品参考图，注明手册来源与页码，不宣称为华美伦实拍",
+    "imageCount": 19,
+    "categories": [
+      "outdoor-kitchens",
+      "display-stands",
+      "signage",
+      "recycling-bins",
+      "commercial-cabinets",
+      "wine-cabinets"
+    ],
+    "limitations": "商橱为户外厨房柜体布局参考，商用配置待确认；酒柜为组合柜右侧饮品冷藏区的嵌入式应用参考，非独立酒柜型号；垃圾桶为结构参考，厨余回收配置待确认；淋浴房、衣柜、书柜、货架暂不配图",
+    "manifest": "assets/product-references/manifest.json",
+    "categoryImagePlacements": 23
+  },
+  "contact": {
+    "whatsapp": "+8613929168076",
+    "wechat": "13929168076",
+    "email": "export_service@163.com",
+    "confirmedAt": "2026-12-01",
+    "usage": "网站公开联系信息；WhatsApp直达、微信号展示、mailto邮箱链接；询盘表单仍保存后台，不自动发邮件"
+  },
+  "clientProductImages": {
+    "confirmedAt": "2026-12-01",
+    "count": 20,
+    "newCategories": 7,
+    "updatedCollections": 10,
+    "manifest": "assets/client-products/manifest.json",
+    "usage": "客户提供产品图片，保留原标识；新增图片优先展示，第三方参考图保留来源与标记",
+    "interaction": "列表前后切图；详情缩略图、方向按钮、键盘左右键与触摸滑动"
+  },
+  "languageNotes": {
+    "hi": "User confirmed Hindi on 2026-12-04",
+    "ar": "RTL layout",
+    "zh-TW": "Traditional Chinese"
+  }
 }

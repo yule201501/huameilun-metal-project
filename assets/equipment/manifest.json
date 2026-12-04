@@ -1,0 +1,145 @@
+[
+  {
+    "code": "laser-cutting",
+    "sourceFile": "钣金网站.docx",
+    "section": "所有生产设备（突出加工设备齐全）",
+    "sourceImage": "word/media/image5.jpeg",
+    "sourceSha256": "660472aea6a4028618ecbc1d46392dc24233df14d7bc6777dc2b22a82c497ae9",
+    "url": "/media/equipment/laser-cutting-ai-refined.png",
+    "width": 1536,
+    "height": 1024,
+    "originalSize": [
+      1267,
+      713
+    ],
+    "titleZh": "激光切割",
+    "titleEn": "Laser cutting",
+    "descriptionZh": "从板材开料开始，为后续成型建立清晰的轮廓基础。",
+    "descriptionEn": "Clear sheet profiles provide the starting point for forming and assembly.",
+    "detailZh": "依据产品图纸完成板材外形与孔位切割，为柜体面板、展架部件及标识牌等提供板件基础。开料后可衔接刨槽、折弯与装配，让设计要求逐步落实到具体部件。",
+    "detailEn": "Sheet outlines and openings are cut to the product drawing, preparing panels for cabinets, display stands and signage. The cut parts can then move into grooving, bending and assembly, carrying the design through to individual components.",
+    "originalUrl": "/media/equipment/laser-cutting.webp",
+    "originalWebSize": [
+      1267,
+      713
+    ],
+    "aiRetouched": true,
+    "aiTreatment": "Background outpainting, cleanup and detail refinement",
+    "generatedFile": "exec-94cf7323-405e-4892-9a4f-fdcaaf6bb972.png",
+    "outputSha256": "b5403d47b53998ba3d956b19af1812b5f76bb2b9898e43901f6dfde0f57a79d3"
+  },
+  {
+    "code": "grooving",
+    "sourceFile": "钣金网站.docx",
+    "section": "所有生产设备（突出加工设备齐全）",
+    "sourceImage": "word/media/image7.png",
+    "sourceSha256": "b483f32c330599f98dc8c772fac7d358da216ce625c5211949de0e097f54e7b4",
+    "url": "/media/equipment/grooving-ai-refined.png",
+    "width": 1536,
+    "height": 1024,
+    "originalSize": [
+      2026,
+      1280
+    ],
+    "titleZh": "刨槽加工",
+    "titleEn": "Grooving",
+    "descriptionZh": "围绕折弯位置处理板材，为转角与折边成型做好准备。",
+    "descriptionEn": "Grooving prepares selected areas of a sheet for corners and folded edges.",
+    "detailZh": "结合板件结构、材料厚度与外观要求安排刨槽位置，为后续折弯提供加工基础。刨槽与折弯工序相互配合，服务于柜体、包边及其他需要转角成型的钣金构件。",
+    "detailEn": "Groove locations are planned around the part geometry, sheet thickness and intended appearance. Working alongside the bending stage, this process supports cabinet parts, edge trims and other sheet metal components with formed corners.",
+    "originalUrl": "/media/equipment/grooving.webp",
+    "originalWebSize": [
+      1280,
+      809
+    ],
+    "aiRetouched": true,
+    "aiTreatment": "Background outpainting, cleanup and detail refinement",
+    "generatedFile": "exec-b5fd499c-cb57-4767-b6d5-e610db1d1c97.png",
+    "outputSha256": "c9350f0a0777ea1f39bdff58fbd3d3d28196612d590f0c4897e41a305dd908ad"
+  },
+  {
+    "code": "press-brake",
+    "sourceFile": "钣金网站.docx",
+    "section": "所有生产设备（突出加工设备齐全）",
+    "sourceImage": "word/media/image8.jpeg",
+    "sourceSha256": "eac451b168e9e369037f54c0fe12b72a05291c4dcac1ef6c80cc412e3f50c9c3",
+    "url": "/media/equipment/press-brake-ai-refined.png",
+    "width": 1536,
+    "height": 1024,
+    "originalSize": [
+      1268,
+      904
+    ],
+    "titleZh": "折弯成型",
+    "titleEn": "Press brake forming",
+    "descriptionZh": "将平面板件折弯成型，让材料逐步形成所需的立体结构。",
+    "descriptionEn": "Press brake forming turns flat sheets into three-dimensional components.",
+    "detailZh": "按照图纸中的折边位置与成型顺序进行加工，形成侧板、折边、支撑件等结构。折弯后的部件继续衔接焊接与组装，为家用柜体和商业配套产品提供结构基础。",
+    "detailEn": "Bends are made according to the drawing and forming sequence to create side panels, flanges and supports. The formed parts then feed into welding and assembly for residential cabinetry and commercial fittings.",
+    "originalUrl": "/media/equipment/press-brake.webp",
+    "originalWebSize": [
+      1268,
+      904
+    ],
+    "aiRetouched": true,
+    "aiTreatment": "Background outpainting, cleanup and detail refinement",
+    "generatedFile": "exec-b52eff0c-5e3d-45ab-b451-1c0c96ce5083.png",
+    "outputSha256": "6522d27558f6faf621aa81928bfa99f0ef65fc0087e836d678ff413f188c58fe"
+  },
+  {
+    "code": "wire-cutting",
+    "sourceFile": "钣金网站.docx",
+    "section": "所有生产设备（突出加工设备齐全）",
+    "sourceImage": "word/media/image9.jpeg",
+    "sourceSha256": "a9a0e603eb7ed3331dc73ee2b7aed251badc7e41b540bfc3fba86feca72b815c",
+    "url": "/media/equipment/wire-cutting-ai-refined.png",
+    "width": 1536,
+    "height": 1024,
+    "originalSize": [
+      4032,
+      3024
+    ],
+    "titleZh": "线切割",
+    "titleEn": "Wire cutting",
+    "descriptionZh": "为细部轮廓与金属零部件加工提供配套，补充不同结构的加工需求。",
+    "descriptionEn": "Wire cutting adds a complementary process for detailed profiles and metal components.",
+    "detailZh": "结合零部件图纸与材料情况安排加工，处理局部轮廓及配合部位。与板材切割、刨槽和折弯等工序形成互补，为产品细节与部件适配提供更多加工选择。",
+    "detailEn": "Processing is planned around the component drawing and material, addressing local profiles and mating features. Alongside sheet cutting, grooving and bending, it offers additional options for component details and fit.",
+    "originalUrl": "/media/equipment/wire-cutting.webp",
+    "originalWebSize": [
+      1280,
+      960
+    ],
+    "aiRetouched": true,
+    "aiTreatment": "Background outpainting, cleanup and detail refinement",
+    "generatedFile": "exec-53faa78a-0224-496c-bd66-1ccb55e5433f.png",
+    "outputSha256": "3d845e62697bca70ed917c2d04a39cb54d9d4387bbd2784d26dac3d45c734665"
+  },
+  {
+    "code": "material-storage",
+    "sourceFile": "钣金网站.docx",
+    "section": "所有生产设备（突出加工设备齐全）",
+    "sourceImage": "word/media/image10.jpeg",
+    "sourceSha256": "d7c55796257cb6cba720947b461e3f3df717adb2027605a6dc0fcf9eaa940994",
+    "url": "/media/equipment/material-storage-ai-refined.png",
+    "width": 1536,
+    "height": 1024,
+    "originalSize": [
+      2276,
+      1280
+    ],
+    "titleZh": "仓位区",
+    "titleEn": "Material storage",
+    "descriptionZh": "",
+    "descriptionEn": "",
+    "originalUrl": "/media/equipment/material-storage.webp",
+    "originalWebSize": [
+      1280,
+      720
+    ],
+    "aiRetouched": true,
+    "aiTreatment": "Background outpainting, cleanup and detail refinement",
+    "generatedFile": "exec-ea864144-5b31-4edd-8033-654bd68b991e.png",
+    "outputSha256": "770d065b7e97e4a86aa3ba31708a55297360c5e3e23d443486a5a0458f4377fb"
+  }
+]

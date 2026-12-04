@@ -1,0 +1,3417 @@
+[
+  {
+    "kind": "case",
+    "locale": "zh-TW",
+    "slug": "frame-handle-finish-coordination",
+    "category": null,
+    "title": "讓細節形成整體：邊框、把手與表面觀感的配套",
+    "summary": "同樣是玻璃與金屬的組合，線條方向、五金位置和表面觀感會呈現不同的設計表達。",
+    "body": "看一套樣品，除了看整體輪廓，也可以沿著邊框、把手與橫向構件逐一觀察。文件中的這兩張照片呈現了不同的細節組合：一張以豎向線條和把手呼應轉角結構，另一張在直線開口內加入明顯的橫向線條。它們為外觀配套提供了兩個具體的討論起點。\n\n把手並不是脫離整體單獨選擇的裝飾。溝通外觀時，可以同時比較它與邊框的線條方向、視覺粗細和位置關係，再討論開門操作與周邊空間。將這幾項放在一起看，才能更準確地表達希望得到的整體效果。\n\n金屬表面的觀感也值得單獨確認。照片中的暖色金屬效果受到現場燈光和拍攝條件影響，不能僅憑螢幕判斷準確色號或表面工藝。專案溝通中，可以用實物樣件記錄希望保留的顏色、光澤和紋理，再對邊框、把手及其他外露配件進行共同確認。\n\n從外觀要求進入加工討論時，建議把可見面、接縫位置和需要配套的部件標在圖紙上。哪些細節希望在正面看齊，哪些位置需要進一步打樣，都可以透過標註和樣件表達。這樣，客戶說的“精細”就能逐步變成雙方看得見、可以核對的要求。\n\n配圖來自客戶文件“加工案例展示”，保留原有標識與畫面。本文僅圍繞可觀察的樣品細節展開，不將照片中的顏色、文字或外觀推定為已確認的產品規格與工藝承諾。",
+    "cover": "/profile/cms/cfb729cc-6f0e-4534-860f-f2b3ac58d5de.png",
+    "status": "published",
+    "publishedAt": "2026-12-04 09:50:51",
+    "gallery": [
+      {
+        "url": "/profile/cms/cfb729cc-6f0e-4534-860f-f2b3ac58d5de.png",
+        "caption": "轉角樣品中的細邊框與豎向把手",
+        "source": "客戶提供《鈑金網站》· 加工案例展示",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/482350a8-f1c2-4a2f-852b-aa9f9c417cea.png",
+        "caption": "直線開口樣品中的邊框、橫向線條與五金細節",
+        "source": "客戶提供《鈑金網站》· 加工案例展示",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "case",
+    "locale": "zh-TW",
+    "slug": "corner-enclosure-profile-connections",
+    "category": null,
+    "title": "轉角如何銜接：從圍合樣品看型材與連線細節",
+    "summary": "從兩組轉角樣品的頂部輪廓、豎向邊線與底部收口出發，梳理定製加工前值得溝通的節點。",
+    "body": "當淋浴房從一面直線隔斷變成轉角圍合，觀察重點也隨之改變。文件中的樣品由多個玻璃面和金屬邊框構成，頂部輪廓沿空間轉折，豎向邊線則把各個面連線起來。整體看似簡潔，討論時卻需要把每一個交接位置單獨展開。\n\n第一步可以從平面佈局開始：圍合範圍如何確定，入口設在哪一面，哪些位置靠牆，哪些位置需要獨立連線。把這些關係畫出來，有助於說明每根型材與哪塊玻璃、哪個相鄰部件配套，也便於核對不同視角下的理解是否一致。\n\n第二步關注頂部、豎向轉角和底部三個位置。頂部是否採用連續的視覺輪廓，轉角處希望呈現怎樣的接縫，底部如何與現場條件銜接，都可以在加工前列入節點討論。照片中看到的轉角形式可以作為溝通起點，但不能直接代替實際角度、連線構造和尺寸圖。\n\n對於需要配套加工的部件，可以用節點草圖、編號清單和樣件將問題逐一落到實處：哪一段需要加工，哪一個連線件需要配套，哪些外觀面需要共同確認。讓轉角關係先變得清晰，再推進細節，有助於減少只憑整體效果圖帶來的理解差異。\n\n兩張配圖均取自客戶文件“加工案例展示”部分。本文側重結構觀察與需求表達，不根據照片推定承載能力、防水等級或具體加工精度。",
+    "cover": "/profile/cms/c4c177b7-f886-47dd-be15-21d094a725d6.png",
+    "status": "published",
+    "publishedAt": "2026-12-04 09:50:51",
+    "gallery": [
+      {
+        "url": "/profile/cms/c4c177b7-f886-47dd-be15-21d094a725d6.png",
+        "caption": "轉角圍合樣品的頂部輪廓與豎向連線",
+        "source": "客戶提供《鈑金網站》· 加工案例展示",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/1db9a581-e40f-4de4-bdda-0627b33ceee2.png",
+        "caption": "多面圍合樣品的轉角與落地邊線",
+        "source": "客戶提供《鈑金網站》· 加工案例展示",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "case",
+    "locale": "zh-TW",
+    "slug": "shower-enclosure-opening-and-frame",
+    "category": null,
+    "title": "從一條邊框開始：淋浴房開口與型材的適配思路",
+    "summary": "結合直線佈置的展廳樣品，觀察邊框、玻璃與開口之間的關係，把外觀需求轉化為清晰的配套溝通。",
+    "body": "一套淋浴房的整體觀感，往往先由幾條邊框線條建立。文件中的兩張樣品圖採用直線佈置，玻璃分隔和豎向型材形成清晰的輪廓，邊框與牆面、地面之間的關係也一目瞭然。\n\n從圖紙走向加工，首先需要把“裝在哪裡”講清楚。溝通時可以將開口寬高、兩側牆面條件、希望保留的通行區域，以及門扇的開啟方式放在同一份需求中。照片能夠幫助表達風格，實際尺寸與連線方式則需要另行確認。\n\n隨後再看部件之間如何配合：邊框與玻璃如何銜接，固定部分與活動部分如何分工，把手位置是否符合使用習慣。對這些問題逐項確認，比只描述“細邊框”“簡潔感”更容易形成可討論的加工方案。需要定製的型材或配件，也可以隨節點圖和樣件一起溝通。\n\n华美伦從淋浴房五金配件製造起步，企業資料中也記錄了向不鏽鋼型材與鈑金應用延伸的發展。我們希望把這種對部件適配的關注帶進產品討論，讓外觀、結構和後續組裝從一開始就圍繞同一份需求展開。\n\n配圖來自客戶提供的《鈑金網站》“加工案例展示”部分，用於樣品結構與外觀觀察。具體材料、尺寸、開啟方式和安裝節點以專案確認資料為準，本文不將圖片認定為某個已交付工程。",
+    "cover": "/profile/cms/c6abdbc4-21de-4f49-a45f-f5759dc0ea88.png",
+    "status": "published",
+    "publishedAt": "2026-12-04 09:50:51",
+    "gallery": [
+      {
+        "url": "/profile/cms/c6abdbc4-21de-4f49-a45f-f5759dc0ea88.png",
+        "caption": "直線佈置的玻璃隔斷與金屬邊框樣品",
+        "source": "客戶提供《鈑金網站》· 加工案例展示",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/0de7df39-e235-4a0f-b0c1-933e68c2bc44.png",
+        "caption": "開口內的淋浴房樣品與豎向邊框",
+        "source": "客戶提供《鈑金網站》· 加工案例展示",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "locale": "zh-TW",
+    "slug": "from-hardware-to-sheet-metal",
+    "category": null,
+    "title": "從配件製造到鈑金應用：华美伦的成長路徑",
+    "summary": "回顧2017年創立與2023年家用金屬專案擴建，梳理從五金配件到家用、商用鈑金的發展脈絡。",
+    "body": "华美伦於2017年創立於廣東佛山，最初從淋浴房五金配件生產起步。配件雖小，卻涉及材料、成型、表面與裝配之間的配合。持續的製造實踐，讓這些經驗逐步成為企業向更多產品方向延伸的基礎。\n\n結合客戶需求與行業發展，华美伦逐步擴產佈局不鏽鋼型材，形成以鈑金加工為主、自有配件配套支撐的業務格局。家用與商用產品的應用不同，但對結構、尺寸和部件適配的關注始終貫穿其中。\n\n2023年，华美伦對家用金屬產品專案進行擴建，搭建完整產品生產線，面向全球客戶拓展服務。從設計和打樣，到開料、加工與組裝，產品需求與生產環節的聯絡也隨之成為品牌介紹中的重要內容。\n\n成長不只體現在產品範圍的延伸，也體現在經驗的交流。华美伦希望將材料與加工實踐中的積累分享給更多鈑金從業者，在討論與合作中共同進步。本文配圖以配件、型材和成型板件呈現業務發展的主題。",
+    "cover": "/profile/cms/f3929413-2d35-463d-a5f2-599beddd3ba4.png",
+    "status": "published",
+    "publishedAt": "2026-12-03 17:47:29",
+    "gallery": [
+      {
+        "url": "/profile/cms/f3929413-2d35-463d-a5f2-599beddd3ba4.png",
+        "caption": "從五金配件到型材與鈑金成型",
+        "source": "型材與鈑金應用主題配圖",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "locale": "zh-TW",
+    "slug": "factory-scale-and-teamwork",
+    "category": null,
+    "title": "8000㎡製造空間背後，是人與工序的配合",
+    "summary": "以企業資料中的場地與團隊資訊為起點，認識华美伦連線設計、加工與組裝的製造基礎。",
+    "body": "企業資料記載，华美伦位於廣東佛山，場地面積8000平方米，員工86人，其中技術人員11人。這些數字勾勒出企業的基礎規模；真正讓製造工作持續推進的，則是不同崗位與生產環節之間的配合。\n\n從產品設計、打樣，到板材開料、加工和組裝，鈑金產品需要經過多個環節。前期對用途、結構和尺寸的溝通，會影響後續材料選擇與工藝安排；加工過程中的細節確認，也關係到部件之間的適配。場地、裝置與團隊，需要圍繞同一份產品需求共同發揮作用。\n\n华美伦的加工材料涵蓋不鏽鋼、鍍鋅板與鐵，產品方向包括家用與商用鈑金。結合不同使用場景，我們重視把客戶需求講清楚，把結構與配套要求落實到具體部件，再銜接後續組裝。\n\n配圖展示了倉位區的貨架、金屬部件與通道。材料與部件的存放空間，為取料、工序流轉和後續組裝提供配套。瞭解一家制造企業，除了看規模，也可以從它如何連線人與工序、如何理解產品需求開始。",
+    "cover": "/profile/cms/cbeeaf6d-10f9-4627-bc65-56e8a2b32d14.png",
+    "status": "published",
+    "publishedAt": "2026-12-03 17:47:29",
+    "gallery": [
+      {
+        "url": "/profile/cms/cbeeaf6d-10f9-4627-bc65-56e8a2b32d14.png",
+        "caption": "倉位區：材料貨架與生產通道",
+        "source": "华美伦企業資料",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "locale": "zh-TW",
+    "slug": "people-behind-manufacturing",
+    "category": null,
+    "title": "一張團隊合影，記錄製造之外的溫度",
+    "summary": "從一張留存於企業資料中的合影，看見製造工作背後的人、交流與共同期待。",
+    "body": "紅色的紅包、輕鬆的笑容，構成了這張團隊合影裡最醒目的畫面。它沒有展示裝置的引數，也沒有記錄某一件產品的規格，卻留下了工作夥伴站在一起的瞬間。對於製造企業而言，產品之外，同樣值得被記錄的是人與人之間的聯結。\n\n华美伦從淋浴房五金配件生產起步，在長期製造實踐中積累材料、成型與配套經驗。從理解需求到加工組裝，每個環節都需要人來溝通、判斷和落實。一次清晰的交接、一處細節的確認，都是把產品要求落到實處的重要部分。\n\n“精於製造，品質同源，適配為先，誠信共贏”，既是华美伦的品牌理念，也是我們理解團隊合作的出發點。重視製造，也重視溝通；關注產品，也珍惜共同完成工作的夥伴。\n\n這張照片作為歷史影像留存，拍攝時間未在資料中註明。我們希望藉由這樣的記錄，讓關注华美伦的朋友看到產品與工藝之外，製造團隊更真實、溫暖的一面。",
+    "cover": "/profile/cms/10204eb8-9a0c-4a45-91b4-f91b923cccd5.png",
+    "status": "published",
+    "publishedAt": "2026-12-03 17:47:29",
+    "gallery": [
+      {
+        "url": "/profile/cms/10204eb8-9a0c-4a45-91b4-f91b923cccd5.png",
+        "caption": "團隊歷史合影（拍攝時間未註明）",
+        "source": "华美伦企業資料",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "shower-rooms",
+    "category": "shower-rooms",
+    "title": "淋浴房",
+    "summary": "家用鈑金系列",
+    "body": "本頁為產品系列介紹。具體型號、材質、尺寸及表面處理方案待補充，請提交應用場景與尺寸需求進行溝通。",
+    "cover": "/profile/cms/46c78151-90f3-49d7-a7b0-99545e821797.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/46c78151-90f3-49d7-a7b0-99545e821797.png",
+        "caption": "黑色邊框淋浴房",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/b9ed89a7-1d9c-4547-a7c8-802e0a893927.png",
+        "caption": "淋浴隔斷與門框搭配",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "wardrobes",
+    "category": "wardrobes",
+    "title": "衣櫃",
+    "summary": "家用鈑金系列",
+    "body": "本頁為產品系列介紹。具體型號、材質、尺寸及表面處理方案待補充，請提交應用場景與尺寸需求進行溝通。",
+    "cover": "",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": []
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "wine-cabinets",
+    "category": "wine-cabinets",
+    "title": "酒櫃",
+    "summary": "家用鈑金系列",
+    "body": "本頁為產品系列介紹。具體型號、材質、尺寸及表面處理方案待補充，請提交應用場景與尺寸需求進行溝通。",
+    "cover": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+        "caption": "酒櫃嵌入式佈局參考：圖中右側為飲品冷藏區，並非獨立酒櫃型號",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 31,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/094add1a-3ad4-4c62-be80-c602ddb42205.png",
+        "caption": "酒櫃嵌入式應用參考：圖中右側為飲品冷藏區，溫控與儲酒配置待確認",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 32,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "bookcases",
+    "category": "bookcases",
+    "title": "書櫃",
+    "summary": "家用鈑金系列",
+    "body": "本頁為產品系列介紹。具體型號、材質、尺寸及表面處理方案待補充，請提交應用場景與尺寸需求進行溝通。",
+    "cover": "",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": []
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "outdoor-kitchens",
+    "category": "outdoor-kitchens",
+    "title": "戶外櫥櫃",
+    "summary": "家用鈑金系列",
+    "body": "本頁為產品系列介紹。具體型號、材質、尺寸及表面處理方案待補充，請提交應用場景與尺寸需求進行溝通。戶外櫥櫃採用標品單元櫃形式。",
+    "cover": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+        "caption": "不鏽鋼組合烤爐櫃參考",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 31,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/094add1a-3ad4-4c62-be80-c602ddb42205.png",
+        "caption": "黑色水槽與烤爐組合櫃參考",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 32,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/7e504797-2178-423f-832f-d32b702fab90.png",
+        "caption": "多爐具戶外廚房組合參考",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 33,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/495c7610-cffe-4df7-8f7d-57ac98252777.png",
+        "caption": "帶頂棚戶外廚房場景參考",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 13,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/ced7b7d4-37c3-4b52-8fd9-10237afd37e2.png",
+        "caption": "海邊戶外廚房場景參考",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 25,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "display-stands",
+    "category": "display-stands",
+    "title": "展架",
+    "summary": "商用鈑金系列",
+    "body": "本頁為產品系列介紹。具體型號、材質、尺寸及表面處理方案待補充，請提交應用場景與尺寸需求進行溝通。",
+    "cover": "/profile/cms/b2b319db-0288-4dbe-a7a6-c0a4b6b894bd.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/b2b319db-0288-4dbe-a7a6-c0a4b6b894bd.png",
+        "caption": "A 型落地海報展架參考",
+        "source": "前沿-北曲星產品手冊.pdf",
+        "sourcePage": 11,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/19bfcdfc-d1d2-4574-9beb-becb9d83e603.png",
+        "caption": "白色摺疊海報架參考",
+        "source": "前沿-北曲星產品手冊.pdf",
+        "sourcePage": 14,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/1bdca6a6-6178-4993-b6b4-f2e44650e312.png",
+        "caption": "立式窄邊海報展架參考",
+        "source": "前沿-北曲星產品手冊.pdf",
+        "sourcePage": 17,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/779ed6fe-6f6c-4aee-8a21-0efafa30238c.png",
+        "caption": "橫幅式落地展示架參考",
+        "source": "前沿-北曲星產品手冊.pdf",
+        "sourcePage": 24,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/86466c49-84c2-4ebd-a0a1-50fef40c6e96.png",
+        "caption": "傾斜展示面立式展架參考",
+        "source": "前沿-北曲星產品手冊.pdf",
+        "sourcePage": 34,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "signage",
+    "category": "signage",
+    "title": "標識牌",
+    "summary": "商用鈑金系列",
+    "body": "本頁為產品系列介紹。具體型號、材質、尺寸及表面處理方案待補充，請提交應用場景與尺寸需求進行溝通。",
+    "cover": "/profile/cms/2c24f069-bcee-4f30-80e9-d2dd2fe6732e.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/2c24f069-bcee-4f30-80e9-d2dd2fe6732e.png",
+        "caption": "壁掛式金屬標識牌",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/28351cf4-54aa-4a61-96bf-43f4bd92ae13.png",
+        "caption": "落地導向標識牌參考",
+        "source": "前沿-環藝產品手冊.pdf",
+        "sourcePage": 49,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/fd410343-a928-4339-95d1-09ec4578ff77.png",
+        "caption": "帶腳輪導向標識牌參考",
+        "source": "前沿-環藝產品手冊.pdf",
+        "sourcePage": 13,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/139ff9cf-6f23-4ee8-a0b3-1decd76e5d41.png",
+        "caption": "摺疊式提示標識牌參考",
+        "source": "前沿-環藝產品手冊.pdf",
+        "sourcePage": 21,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/4b0fd48f-95c1-4425-b7ac-6bd39263c774.png",
+        "caption": "立式桌號牌參考",
+        "source": "前沿-環藝產品手冊.pdf",
+        "sourcePage": 26,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/1b3cc3ce-ba3d-411b-9bfd-192bbdb41656.png",
+        "caption": "桌面資訊標識牌參考",
+        "source": "前沿-環藝產品手冊.pdf",
+        "sourcePage": 31,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/471d21a1-665c-40ba-aa60-06d4840b9893.png",
+        "caption": "臺階安全提示牌參考",
+        "source": "前沿-環藝產品手冊.pdf",
+        "sourcePage": 55,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "shelving",
+    "category": "shelving",
+    "title": "貨架",
+    "summary": "商用鈑金系列",
+    "body": "本頁為產品系列介紹。具體型號、材質、尺寸及表面處理方案待補充，請提交應用場景與尺寸需求進行溝通。",
+    "cover": "",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": []
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "commercial-cabinets",
+    "category": "commercial-cabinets",
+    "title": "商櫥",
+    "summary": "商用鈑金系列",
+    "body": "本頁為產品系列介紹。具體型號、材質、尺寸及表面處理方案待補充，請提交應用場景與尺寸需求進行溝通。",
+    "cover": "/profile/cms/f3f13a28-7fa6-4fd2-8e33-e11cd859d475.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/f3f13a28-7fa6-4fd2-8e33-e11cd859d475.png",
+        "caption": "烤爐與水槽組合櫃，具體應用配置需溝通",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/094add1a-3ad4-4c62-be80-c602ddb42205.png",
+        "caption": "商櫥水槽與收納佈局參考；原圖為戶外烤爐組合櫃，商用配置待確認",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 32,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+        "caption": "商櫥操作檯與櫃體組合參考；原圖為戶外廚房，商用配置待確認",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 31,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "recycling-bins",
+    "category": "recycling-bins",
+    "title": "廚餘回收垃圾桶",
+    "summary": "商用鈑金系列",
+    "body": "本頁為產品系列介紹。具體型號、材質、尺寸及表面處理方案待補充，請提交應用場景與尺寸需求進行溝通。",
+    "cover": "/profile/cms/d0e69e59-1a80-4cc1-a1e6-fb60f6c4f06e.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/d0e69e59-1a80-4cc1-a1e6-fb60f6c4f06e.png",
+        "caption": "公共空間垃圾桶結構參考；廚餘回收配置待確認",
+        "source": "前沿-環藝產品手冊.pdf",
+        "sourcePage": 83,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/e4291059-9cbe-44f5-8458-376e387b782f.png",
+        "caption": "金屬垃圾桶外觀參考；廚餘回收配置待確認",
+        "source": "前沿-環藝產品手冊.pdf",
+        "sourcePage": 84,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/9ae8a563-bdb2-4de9-9490-a0ffd9c32479.png",
+        "caption": "帶頂蓋垃圾桶結構參考；廚餘回收配置待確認",
+        "source": "前沿-環藝產品手冊.pdf",
+        "sourcePage": 86,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "kitchen-cabinets",
+    "category": "kitchen-cabinets",
+    "title": "不鏽鋼櫥櫃",
+    "summary": "廚房櫃體與收納組合，可結合空間尺寸溝通佈局。",
+    "body": "廚房櫃體與收納組合，可結合空間尺寸溝通佈局。\n圖片由客戶提供，用於展示產品外觀與應用方向。材質牌號、尺寸、安裝方式和表面處理需結合具體專案確認。請提供圖紙、使用場景及預計數量，便於溝通加工方案。",
+    "cover": "/profile/cms/6aeee202-a8ca-4373-b020-646cd0b51cb8.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/6aeee202-a8ca-4373-b020-646cd0b51cb8.png",
+        "caption": "抽屜式不鏽鋼櫥櫃組合",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/2d70df04-33f3-4325-b9a7-7f26c66c98d0.png",
+        "caption": "一字形不鏽鋼廚房櫃體",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/872a9299-4a71-44f1-bf98-a24176c8a78d.png",
+        "caption": "廚房櫃體與島臺搭配",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "floor-drains",
+    "category": "floor-drains",
+    "title": "地漏",
+    "summary": "條形排水部件，結合鋪裝與排水位置溝通尺寸。",
+    "body": "條形排水部件，結合鋪裝與排水位置溝通尺寸。\n圖片由客戶提供，用於展示產品外觀與應用方向。材質牌號、尺寸、安裝方式和表面處理需結合具體專案確認。請提供圖紙、使用場景及預計數量，便於溝通加工方案。",
+    "cover": "/profile/cms/d1a76e5c-0b17-4c9f-a1bf-d36374b70013.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/d1a76e5c-0b17-4c9f-a1bf-d36374b70013.png",
+        "caption": "條形地漏鋪裝效果",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/965708fa-de01-4cc4-9aa1-86aa3b2e0378.png",
+        "caption": "條形地漏結構展示",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "wall-niches",
+    "category": "wall-niches",
+    "title": "壁龕",
+    "summary": "嵌入式收納結構，結合牆體空間與分層需求溝通。",
+    "body": "嵌入式收納結構，結合牆體空間與分層需求溝通。\n圖片由客戶提供，用於展示產品外觀與應用方向。材質牌號、尺寸、安裝方式和表面處理需結合具體專案確認。請提供圖紙、使用場景及預計數量，便於溝通加工方案。",
+    "cover": "/profile/cms/1e7710d3-7226-4852-9ff2-311f8a4d1a15.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/1e7710d3-7226-4852-9ff2-311f8a4d1a15.png",
+        "caption": "分層浴室壁龕",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/b90bb1ae-4231-4266-8776-4f7da50fc4a4.png",
+        "caption": "嵌入式壁龕收納",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "mirror-frames",
+    "category": "mirror-frames",
+    "title": "浴室鏡框",
+    "summary": "金屬鏡框外形與邊框配套，可溝通尺寸和表面效果。",
+    "body": "金屬鏡框外形與邊框配套，可溝通尺寸和表面效果。\n圖片由客戶提供，用於展示產品外觀與應用方向。材質牌號、尺寸、安裝方式和表面處理需結合具體專案確認。請提供圖紙、使用場景及預計數量，便於溝通加工方案。",
+    "cover": "/profile/cms/5fc96af2-69d4-4ce1-99c5-4d9838f16b3f.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/5fc96af2-69d4-4ce1-99c5-4d9838f16b3f.png",
+        "caption": "弧形與矩形金屬鏡框",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/9b0340c1-845b-45ca-9889-e1b1af9cdc66.png",
+        "caption": "矩形金屬鏡框",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "lighting-profiles",
+    "category": "lighting-profiles",
+    "title": "燈飾型材",
+    "summary": "燈飾配套金屬型材，按截面與安裝需求溝通。",
+    "body": "燈飾配套金屬型材，按截面與安裝需求溝通。\n圖片由客戶提供，用於展示產品外觀與應用方向。材質牌號、尺寸、安裝方式和表面處理需結合具體專案確認。請提供圖紙、使用場景及預計數量，便於溝通加工方案。",
+    "cover": "/profile/cms/a1c31d42-0d5a-4aa8-8a67-a73e8426ef86.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/a1c31d42-0d5a-4aa8-8a67-a73e8426ef86.png",
+        "caption": "燈飾配套金屬型材截面與表面效果",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "metal-doors",
+    "category": "metal-doors",
+    "title": "金屬門與門框",
+    "summary": "門扇、門框及推拉結構，結合洞口與使用場景溝通。",
+    "body": "門扇、門框及推拉結構，結合洞口與使用場景溝通。\n圖片由客戶提供，用於展示產品外觀與應用方向。材質牌號、尺寸、安裝方式和表面處理需結合具體專案確認。請提供圖紙、使用場景及預計數量，便於溝通加工方案。",
+    "cover": "/profile/cms/8a6d32b1-08de-465c-882b-8150e5542ffe.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/8a6d32b1-08de-465c-882b-8150e5542ffe.png",
+        "caption": "多扇玻璃推拉門與金屬門框",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/ba896233-65f9-4120-ad59-531410ddace0.png",
+        "caption": "豎向格柵雙開門",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/25be2ff8-80ed-41b5-8d40-2dcc62faee5f.png",
+        "caption": "金屬入戶門外觀",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/5b6ef19a-104c-4dde-85b0-eedb278e662e.png",
+        "caption": "雙開門門扇與裝飾細節",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/aa57e114-492b-42c8-a575-8aad609306ef.png",
+        "caption": "庭院格柵門",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "zh-TW",
+    "slug": "decorative-trims",
+    "category": "decorative-trims",
+    "title": "裝飾型材",
+    "summary": "用於空間收邊與裝飾的金屬型材。",
+    "body": "用於空間收邊與裝飾的金屬型材。\n圖片由客戶提供，用於展示產品外觀與應用方向。材質牌號、尺寸、安裝方式和表面處理需結合具體專案確認。請提供圖紙、使用場景及預計數量，便於溝通加工方案。",
+    "cover": "/profile/cms/14a0650d-aa17-4e98-b888-82f7538a3dde.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/14a0650d-aa17-4e98-b888-82f7538a3dde.png",
+        "caption": "金屬收邊與裝飾型材",
+        "source": "客戶提供的產品圖片",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "case",
+    "locale": "es",
+    "slug": "frame-handle-finish-coordination",
+    "category": null,
+    "title": "Una apariencia coordinada: marcos, tiradores y acabados",
+    "summary": "La dirección de las líneas, la posición de los herrajes y las superficies ofrecen distintas formas de combinar vidrio y metal.",
+    "body": "Además del contorno general, conviene observar marcos, tiradores y elementos horizontales. Las fotografías muestran dos combinaciones: líneas verticales con tiradores en una esquina y una línea horizontal marcada dentro de un hueco recto. Ambas sirven para hablar de la apariencia buscada.\n\nEl tirador se puede elegir junto con el marco. Compare dirección, grosor visual y posición, y después examine el uso y el espacio circundante. Considerar estas relaciones expresa mejor el resultado deseado.\n\nLos acabados requieren otra conversación. La luz y las condiciones de captura influyen en el tono cálido del metal: una pantalla no confirma un color exacto ni un proceso de acabado. Las muestras físicas permiten acordar color, brillo y textura de marcos, tiradores y accesorios visibles.\n\nPara trasladar la apariencia a la fabricación, marque superficies visibles, uniones y piezas relacionadas en los planos. Identifique líneas que deben coincidir y detalles que requieren una muestra. Así, «refinamiento» se convierte en puntos que ambas partes pueden comprobar.\n\nLas imágenes del apartado de casos de fabricación conservan sus marcas originales. Se comentan detalles observables, sin considerar colores, rótulos o apariencia como especificaciones o compromisos de proceso confirmados.",
+    "cover": "/profile/cms/cfb729cc-6f0e-4534-860f-f2b3ac58d5de.png",
+    "status": "published",
+    "publishedAt": "2026-12-04 09:50:51",
+    "gallery": [
+      {
+        "url": "/profile/cms/cfb729cc-6f0e-4534-860f-f2b3ac58d5de.png",
+        "caption": "Una apariencia coordinada: marcos, tiradores y acabados — 1",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/482350a8-f1c2-4a2f-852b-aa9f9c417cea.png",
+        "caption": "Una apariencia coordinada: marcos, tiradores y acabados — 2",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "case",
+    "locale": "es",
+    "slug": "corner-enclosure-profile-connections",
+    "category": null,
+    "title": "Conectar las esquinas: perfiles y uniones",
+    "summary": "Dos muestras de mamparas de esquina permiten examinar contornos superiores, uniones verticales y remates inferiores antes de personalizar.",
+    "body": "Al pasar de una separación recta a un cerramiento de esquina, cambian los puntos de atención. Estas muestras combinan varias caras de vidrio con marcos metálicos. El contorno superior gira con el espacio y los perfiles verticales conectan las caras. Una apariencia sencilla puede incluir varias uniones que conviene estudiar por separado.\n\nEmpiece por la planta: área cerrada, entrada, caras junto a pared y puntos con conexión independiente. Dibujar estas relaciones permite identificar qué vidrio y componente acompaña a cada perfil y contrastar las distintas vistas.\n\nRevise después la parte superior, las esquinas verticales y el borde inferior. ¿Qué continuidad visual se busca arriba? ¿Cómo debe verse la unión? ¿Cómo se relaciona la base con el lugar de instalación? La fotografía plantea estas preguntas, pero no reemplaza ángulos, conexiones ni planos acotados confirmados.\n\nLos croquis anotados, las listas numeradas y las muestras ayudan a concretar qué piezas se fabrican, qué accesorios se coordinan y qué superficies visibles se revisan juntas. Aclarar las uniones facilita una interpretación compartida.\n\nLas imágenes proceden del apartado de casos de fabricación del cliente. Se comentan la estructura visible y los requisitos; no se deducen cargas, niveles de estanqueidad ni tolerancias a partir de fotografías.",
+    "cover": "/profile/cms/c4c177b7-f886-47dd-be15-21d094a725d6.png",
+    "status": "published",
+    "publishedAt": "2026-12-04 09:50:51",
+    "gallery": [
+      {
+        "url": "/profile/cms/c4c177b7-f886-47dd-be15-21d094a725d6.png",
+        "caption": "Conectar las esquinas: perfiles y uniones — 1",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/1db9a581-e40f-4de4-bdda-0627b33ceee2.png",
+        "caption": "Conectar las esquinas: perfiles y uniones — 2",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "case",
+    "locale": "es",
+    "slug": "shower-enclosure-opening-and-frame",
+    "category": null,
+    "title": "Desde el marco: adaptar la mampara al hueco",
+    "summary": "Los ejemplos de distribución recta ayudan a relacionar marcos, vidrio y huecos para definir mejor el ajuste de las piezas.",
+    "body": "El contorno de una mampara suele comenzar con unas pocas líneas de marco. Las dos muestras del documento combinan vidrio y perfiles verticales en una disposición recta, donde se aprecia su relación con paredes y suelo.\n\nAntes de fabricar conviene aclarar dónde se colocará: dimensiones del hueco, condiciones de las paredes, paso deseado y modo de apertura. Una fotografía expresa una apariencia, pero no sustituye la confirmación de medidas y conexiones.\n\nDespués se estudian los componentes: cómo se une el marco al vidrio, qué partes son fijas o móviles y dónde se sitúa el tirador. Estas cuestiones concretan mejor la idea que términos como «fino» o «minimalista». Los planos y muestras ayudan a definir perfiles y accesorios personalizados.\n\nLa documentación de HUAMEILUN recoge su inicio en herrajes de ducha y su evolución hacia perfiles inoxidables y chapa. La atención al ajuste permite conectar apariencia, estructura y montaje en un mismo proyecto.\n\nLas imágenes proceden de «Exposición de casos de fabricación» del documento del cliente. Sirven para observar muestras; materiales, medidas, apertura e instalación deben confirmarse para cada proyecto. No se presenta una obra entregada concreta.",
+    "cover": "/profile/cms/c6abdbc4-21de-4f49-a45f-f5759dc0ea88.png",
+    "status": "published",
+    "publishedAt": "2026-12-04 09:50:51",
+    "gallery": [
+      {
+        "url": "/profile/cms/c6abdbc4-21de-4f49-a45f-f5759dc0ea88.png",
+        "caption": "Desde el marco: adaptar la mampara al hueco — 1",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/0de7df39-e235-4a0f-b0c1-933e68c2bc44.png",
+        "caption": "Desde el marco: adaptar la mampara al hueco — 2",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "locale": "es",
+    "slug": "from-hardware-to-sheet-metal",
+    "category": null,
+    "title": "De los herrajes a nuevas aplicaciones de chapa",
+    "summary": "Un recorrido desde la fundación de HUAMEILUN en 2017 hasta la ampliación residencial de 2023.",
+    "body": "HUAMEILUN se fundó en Foshan, Guangdong, en 2017 y comenzó con herrajes de ducha. Incluso las piezas pequeñas requieren coordinar materiales, conformado, superficie y montaje. La experiencia obtenida fue la base para ampliar la gama.\n\nCon la evolución de las necesidades y del sector, HUAMEILUN se extendió a perfiles de acero inoxidable. La fabricación de chapa se convirtió en el núcleo del negocio, apoyada por herrajes propios. Las aplicaciones residenciales y comerciales son distintas, pero comparten la atención a estructura, dimensiones y ajuste.\n\nEn 2023 se ampliaron las operaciones de productos metálicos residenciales y se estableció una línea completa para atender a clientes de todo el mundo. La conexión entre los requisitos y las etapas de diseño, muestra, corte, fabricación y montaje sigue siendo esencial.\n\nCrecer también significa compartir experiencia. HUAMEILUN busca intercambiar conocimientos con otros profesionales y aprender mediante la cooperación. La ilustración reúne herrajes, perfiles y piezas conformadas para representar ese desarrollo.",
+    "cover": "/profile/cms/f3929413-2d35-463d-a5f2-599beddd3ba4.png",
+    "status": "published",
+    "publishedAt": "2026-12-03 17:47:29",
+    "gallery": [
+      {
+        "url": "/profile/cms/f3929413-2d35-463d-a5f2-599beddd3ba4.png",
+        "caption": "De los herrajes a nuevas aplicaciones de chapa",
+        "source": "Ilustración temática: perfiles y chapa metálica",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "locale": "es",
+    "slug": "factory-scale-and-teamwork",
+    "category": null,
+    "title": "Detrás de 8.000 m²: personas y procesos",
+    "summary": "Los datos del espacio y del equipo presentan la base que conecta diseño, fabricación y montaje en HUAMEILUN.",
+    "body": "La documentación de la empresa registra un espacio de 8.000 m² en Foshan, Guangdong, con 86 empleados, incluidos 11 técnicos. Estas cifras describen la escala; la colaboración entre puestos y etapas de producción da utilidad a esa base.\n\nUn producto de chapa pasa por diseño, muestras, preparación del material, fabricación y montaje. Las conversaciones iniciales sobre uso, estructura y dimensiones orientan la elección de materiales y procesos. Las comprobaciones durante la fabricación también influyen en el ajuste entre componentes. Espacio, equipos y personas deben trabajar sobre los mismos requisitos.\n\nHUAMEILUN trabaja con acero inoxidable, chapa galvanizada y hierro para aplicaciones residenciales y comerciales. Buscamos aclarar las necesidades, trasladar los requisitos estructurales a piezas concretas y conectarlas con el montaje.\n\nLa imagen muestra estanterías, componentes metálicos y un pasillo del taller. El almacenamiento apoya la retirada de material y su circulación entre procesos. Conocer a un fabricante también significa entender cómo conecta a las personas y las operaciones alrededor de un producto.",
+    "cover": "/profile/cms/cbeeaf6d-10f9-4627-bc65-56e8a2b32d14.png",
+    "status": "published",
+    "publishedAt": "2026-12-03 17:47:29",
+    "gallery": [
+      {
+        "url": "/profile/cms/cbeeaf6d-10f9-4627-bc65-56e8a2b32d14.png",
+        "caption": "Detrás de 8.000 m²: personas y procesos",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "locale": "es",
+    "slug": "people-behind-manufacturing",
+    "category": null,
+    "title": "Las personas detrás de la fabricación",
+    "summary": "Una fotografía histórica del equipo muestra las relaciones y expectativas compartidas que acompañan al trabajo de fabricación.",
+    "body": "Los sobres rojos y las sonrisas destacan en esta fotografía. No presenta parámetros de máquinas ni especificaciones de productos: conserva un momento entre compañeros y recuerda que las relaciones humanas también forman parte de la historia de una empresa.\n\nHUAMEILUN comenzó con herrajes de ducha y acumuló experiencia en materiales, conformado y ajuste. Desde entender los requisitos hasta fabricar y montar, las personas comunican, deciden y llevan el trabajo adelante. Una entrega clara entre procesos o una comprobación de detalles ayuda a convertir las necesidades en acciones concretas.\n\nEl cuidado en la fabricación, la calidad constante, la adaptación práctica y la cooperación honesta orientan nuestro trabajo. Además de los productos y procesos, valoramos a quienes los hacen posibles.\n\nLa imagen se conserva como material histórico; los documentos no indican cuándo se tomó. La compartimos para mostrar la dimensión humana de la fabricación.",
+    "cover": "/profile/cms/10204eb8-9a0c-4a45-91b4-f91b923cccd5.png",
+    "status": "published",
+    "publishedAt": "2026-12-03 17:47:29",
+    "gallery": [
+      {
+        "url": "/profile/cms/10204eb8-9a0c-4a45-91b4-f91b923cccd5.png",
+        "caption": "Las personas detrás de la fabricación",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "shower-rooms",
+    "category": "shower-rooms",
+    "title": "Mamparas de ducha",
+    "summary": "Colección residencial de chapa metálica",
+    "body": "Esta página presenta una familia de productos. Los modelos, materiales, dimensiones y acabados se añadirán posteriormente. Al consultar, indique la aplicación y las dimensiones.",
+    "cover": "/profile/cms/46c78151-90f3-49d7-a7b0-99545e821797.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/46c78151-90f3-49d7-a7b0-99545e821797.png",
+        "caption": "Mamparas de ducha — 1",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/b9ed89a7-1d9c-4547-a7c8-802e0a893927.png",
+        "caption": "Mamparas de ducha — 2",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "wardrobes",
+    "category": "wardrobes",
+    "title": "Armarios",
+    "summary": "Colección residencial de chapa metálica",
+    "body": "Esta página presenta una familia de productos. Los modelos, materiales, dimensiones y acabados se añadirán posteriormente. Al consultar, indique la aplicación y las dimensiones.",
+    "cover": "",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": []
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "wine-cabinets",
+    "category": "wine-cabinets",
+    "title": "Vinotecas",
+    "summary": "Colección residencial de chapa metálica",
+    "body": "Esta página presenta una familia de productos. Los modelos, materiales, dimensiones y acabados se añadirán posteriormente. Al consultar, indique la aplicación y las dimensiones.",
+    "cover": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+        "caption": "Vinotecas — 1",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 31,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/094add1a-3ad4-4c62-be80-c602ddb42205.png",
+        "caption": "Vinotecas — 2",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 32,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "bookcases",
+    "category": "bookcases",
+    "title": "Librerías",
+    "summary": "Colección residencial de chapa metálica",
+    "body": "Esta página presenta una familia de productos. Los modelos, materiales, dimensiones y acabados se añadirán posteriormente. Al consultar, indique la aplicación y las dimensiones.",
+    "cover": "",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": []
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "outdoor-kitchens",
+    "category": "outdoor-kitchens",
+    "title": "Cocinas exteriores",
+    "summary": "Colección residencial de chapa metálica",
+    "body": "Esta página presenta una familia de productos. Los modelos, materiales, dimensiones y acabados se añadirán posteriormente. Al consultar, indique la aplicación y las dimensiones. Las cocinas exteriores utilizan módulos de armario estándar.",
+    "cover": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+        "caption": "Cocinas exteriores — 1",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 31,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/094add1a-3ad4-4c62-be80-c602ddb42205.png",
+        "caption": "Cocinas exteriores — 2",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 32,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/7e504797-2178-423f-832f-d32b702fab90.png",
+        "caption": "Cocinas exteriores — 3",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 33,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/495c7610-cffe-4df7-8f7d-57ac98252777.png",
+        "caption": "Cocinas exteriores — 4",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 13,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/ced7b7d4-37c3-4b52-8fd9-10237afd37e2.png",
+        "caption": "Cocinas exteriores — 5",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 25,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "display-stands",
+    "category": "display-stands",
+    "title": "Expositores",
+    "summary": "Colección comercial de chapa metálica",
+    "body": "Esta página presenta una familia de productos. Los modelos, materiales, dimensiones y acabados se añadirán posteriormente. Al consultar, indique la aplicación y las dimensiones.",
+    "cover": "/profile/cms/b2b319db-0288-4dbe-a7a6-c0a4b6b894bd.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/b2b319db-0288-4dbe-a7a6-c0a4b6b894bd.png",
+        "caption": "Expositores — 1",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 11,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/19bfcdfc-d1d2-4574-9beb-becb9d83e603.png",
+        "caption": "Expositores — 2",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 14,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/1bdca6a6-6178-4993-b6b4-f2e44650e312.png",
+        "caption": "Expositores — 3",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 17,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/779ed6fe-6f6c-4aee-8a21-0efafa30238c.png",
+        "caption": "Expositores — 4",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 24,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/86466c49-84c2-4ebd-a0a1-50fef40c6e96.png",
+        "caption": "Expositores — 5",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 34,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "signage",
+    "category": "signage",
+    "title": "Señalización",
+    "summary": "Colección comercial de chapa metálica",
+    "body": "Esta página presenta una familia de productos. Los modelos, materiales, dimensiones y acabados se añadirán posteriormente. Al consultar, indique la aplicación y las dimensiones.",
+    "cover": "/profile/cms/2c24f069-bcee-4f30-80e9-d2dd2fe6732e.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/2c24f069-bcee-4f30-80e9-d2dd2fe6732e.png",
+        "caption": "Señalización — 1",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/28351cf4-54aa-4a61-96bf-43f4bd92ae13.png",
+        "caption": "Señalización — 2",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 49,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/fd410343-a928-4339-95d1-09ec4578ff77.png",
+        "caption": "Señalización — 3",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 13,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/139ff9cf-6f23-4ee8-a0b3-1decd76e5d41.png",
+        "caption": "Señalización — 4",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 21,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/4b0fd48f-95c1-4425-b7ac-6bd39263c774.png",
+        "caption": "Señalización — 5",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 26,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/1b3cc3ce-ba3d-411b-9bfd-192bbdb41656.png",
+        "caption": "Señalización — 6",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 31,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/471d21a1-665c-40ba-aa60-06d4840b9893.png",
+        "caption": "Señalización — 7",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 55,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "shelving",
+    "category": "shelving",
+    "title": "Estanterías",
+    "summary": "Colección comercial de chapa metálica",
+    "body": "Esta página presenta una familia de productos. Los modelos, materiales, dimensiones y acabados se añadirán posteriormente. Al consultar, indique la aplicación y las dimensiones.",
+    "cover": "",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": []
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "commercial-cabinets",
+    "category": "commercial-cabinets",
+    "title": "Armarios comerciales",
+    "summary": "Colección comercial de chapa metálica",
+    "body": "Esta página presenta una familia de productos. Los modelos, materiales, dimensiones y acabados se añadirán posteriormente. Al consultar, indique la aplicación y las dimensiones.",
+    "cover": "/profile/cms/f3f13a28-7fa6-4fd2-8e33-e11cd859d475.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/f3f13a28-7fa6-4fd2-8e33-e11cd859d475.png",
+        "caption": "Armarios comerciales — 1",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/094add1a-3ad4-4c62-be80-c602ddb42205.png",
+        "caption": "Armarios comerciales — 2",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 32,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+        "caption": "Armarios comerciales — 3",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 31,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "recycling-bins",
+    "category": "recycling-bins",
+    "title": "Contenedores de residuos alimentarios",
+    "summary": "Colección comercial de chapa metálica",
+    "body": "Esta página presenta una familia de productos. Los modelos, materiales, dimensiones y acabados se añadirán posteriormente. Al consultar, indique la aplicación y las dimensiones.",
+    "cover": "/profile/cms/d0e69e59-1a80-4cc1-a1e6-fb60f6c4f06e.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/d0e69e59-1a80-4cc1-a1e6-fb60f6c4f06e.png",
+        "caption": "Contenedores de residuos alimentarios — 1",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 83,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/e4291059-9cbe-44f5-8458-376e387b782f.png",
+        "caption": "Contenedores de residuos alimentarios — 2",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 84,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/9ae8a563-bdb2-4de9-9490-a0ffd9c32479.png",
+        "caption": "Contenedores de residuos alimentarios — 3",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 86,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "kitchen-cabinets",
+    "category": "kitchen-cabinets",
+    "title": "Cocinas de acero inoxidable",
+    "summary": "Armarios de cocina y almacenamiento adaptados al espacio disponible.",
+    "body": "Armarios de cocina y almacenamiento adaptados al espacio disponible.\n\nLas imágenes facilitadas por el cliente muestran el aspecto y las aplicaciones. La calidad del material, las dimensiones, el montaje y los acabados se revisan según el proyecto. Comparta planos, aplicación y cantidad prevista para consultar la fabricación.",
+    "cover": "/profile/cms/6aeee202-a8ca-4373-b020-646cd0b51cb8.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/6aeee202-a8ca-4373-b020-646cd0b51cb8.png",
+        "caption": "Cocinas de acero inoxidable — 1",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/2d70df04-33f3-4325-b9a7-7f26c66c98d0.png",
+        "caption": "Cocinas de acero inoxidable — 2",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/872a9299-4a71-44f1-bf98-a24176c8a78d.png",
+        "caption": "Cocinas de acero inoxidable — 3",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "floor-drains",
+    "category": "floor-drains",
+    "title": "Sumideros",
+    "summary": "Componentes de drenaje lineal según el acabado del suelo y la posición del desagüe.",
+    "body": "Componentes de drenaje lineal según el acabado del suelo y la posición del desagüe.\n\nLas imágenes facilitadas por el cliente muestran el aspecto y las aplicaciones. La calidad del material, las dimensiones, el montaje y los acabados se revisan según el proyecto. Comparta planos, aplicación y cantidad prevista para consultar la fabricación.",
+    "cover": "/profile/cms/d1a76e5c-0b17-4c9f-a1bf-d36374b70013.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/d1a76e5c-0b17-4c9f-a1bf-d36374b70013.png",
+        "caption": "Sumideros — 1",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/965708fa-de01-4cc4-9aa1-86aa3b2e0378.png",
+        "caption": "Sumideros — 2",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "wall-niches",
+    "category": "wall-niches",
+    "title": "Nichos de pared",
+    "summary": "Almacenamiento empotrado según las medidas de la pared y las necesidades de estantes.",
+    "body": "Almacenamiento empotrado según las medidas de la pared y las necesidades de estantes.\n\nLas imágenes facilitadas por el cliente muestran el aspecto y las aplicaciones. La calidad del material, las dimensiones, el montaje y los acabados se revisan según el proyecto. Comparta planos, aplicación y cantidad prevista para consultar la fabricación.",
+    "cover": "/profile/cms/1e7710d3-7226-4852-9ff2-311f8a4d1a15.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/1e7710d3-7226-4852-9ff2-311f8a4d1a15.png",
+        "caption": "Nichos de pared — 1",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/b90bb1ae-4231-4266-8776-4f7da50fc4a4.png",
+        "caption": "Nichos de pared — 2",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "mirror-frames",
+    "category": "mirror-frames",
+    "title": "Marcos de espejo de baño",
+    "summary": "Marcos metálicos de espejo con dimensiones y acabados según el proyecto.",
+    "body": "Marcos metálicos de espejo con dimensiones y acabados según el proyecto.\n\nLas imágenes facilitadas por el cliente muestran el aspecto y las aplicaciones. La calidad del material, las dimensiones, el montaje y los acabados se revisan según el proyecto. Comparta planos, aplicación y cantidad prevista para consultar la fabricación.",
+    "cover": "/profile/cms/5fc96af2-69d4-4ce1-99c5-4d9838f16b3f.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/5fc96af2-69d4-4ce1-99c5-4d9838f16b3f.png",
+        "caption": "Marcos de espejo de baño — 1",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/9b0340c1-845b-45ca-9889-e1b1af9cdc66.png",
+        "caption": "Marcos de espejo de baño — 2",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "lighting-profiles",
+    "category": "lighting-profiles",
+    "title": "Perfiles de iluminación",
+    "summary": "Perfiles metálicos para iluminación, según la sección y el montaje.",
+    "body": "Perfiles metálicos para iluminación, según la sección y el montaje.\n\nLas imágenes facilitadas por el cliente muestran el aspecto y las aplicaciones. La calidad del material, las dimensiones, el montaje y los acabados se revisan según el proyecto. Comparta planos, aplicación y cantidad prevista para consultar la fabricación.",
+    "cover": "/profile/cms/a1c31d42-0d5a-4aa8-8a67-a73e8426ef86.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/a1c31d42-0d5a-4aa8-8a67-a73e8426ef86.png",
+        "caption": "Perfiles de iluminación",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "metal-doors",
+    "category": "metal-doors",
+    "title": "Puertas y marcos metálicos",
+    "summary": "Paneles, marcos y configuraciones correderas para distintos huecos.",
+    "body": "Paneles, marcos y configuraciones correderas para distintos huecos.\n\nLas imágenes facilitadas por el cliente muestran el aspecto y las aplicaciones. La calidad del material, las dimensiones, el montaje y los acabados se revisan según el proyecto. Comparta planos, aplicación y cantidad prevista para consultar la fabricación.",
+    "cover": "/profile/cms/8a6d32b1-08de-465c-882b-8150e5542ffe.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/8a6d32b1-08de-465c-882b-8150e5542ffe.png",
+        "caption": "Puertas y marcos metálicos — 1",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/ba896233-65f9-4120-ad59-531410ddace0.png",
+        "caption": "Puertas y marcos metálicos — 2",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/25be2ff8-80ed-41b5-8d40-2dcc62faee5f.png",
+        "caption": "Puertas y marcos metálicos — 3",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/5b6ef19a-104c-4dde-85b0-eedb278e662e.png",
+        "caption": "Puertas y marcos metálicos — 4",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/aa57e114-492b-42c8-a575-8aad609306ef.png",
+        "caption": "Puertas y marcos metálicos — 5",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "es",
+    "slug": "decorative-trims",
+    "category": "decorative-trims",
+    "title": "Remates decorativos",
+    "summary": "Perfiles metálicos para remates arquitectónicos y detalles decorativos.",
+    "body": "Perfiles metálicos para remates arquitectónicos y detalles decorativos.\n\nLas imágenes facilitadas por el cliente muestran el aspecto y las aplicaciones. La calidad del material, las dimensiones, el montaje y los acabados se revisan según el proyecto. Comparta planos, aplicación y cantidad prevista para consultar la fabricación.",
+    "cover": "/profile/cms/14a0650d-aa17-4e98-b888-82f7538a3dde.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/14a0650d-aa17-4e98-b888-82f7538a3dde.png",
+        "caption": "Remates decorativos",
+        "source": "Material facilitado por el cliente",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "case",
+    "locale": "ko",
+    "slug": "frame-handle-finish-coordination",
+    "category": null,
+    "title": "하나의 외관을 만드는 프레임, 손잡이, 표면",
+    "summary": "선의 방향, 하드웨어 위치, 표면 느낌을 함께 살펴보며 유리와 금속의 조화를 논의합니다.",
+    "body": "전체 윤곽뿐 아니라 프레임, 손잡이, 가로 부재도 관찰할 수 있습니다. 두 사진은 모서리 구조에 맞춘 수직선과 손잡이, 직선 개구부 안의 뚜렷한 가로선을 각각 보여 줍니다. 원하는 외관을 이야기하는 구체적인 출발점입니다.\n\n손잡이는 프레임과 함께 선택할 수 있습니다. 선의 방향, 시각적 두께, 위치를 비교하고 사용 방식과 주변 공간도 논의합니다. 이런 관계를 함께 보면 목표하는 효과를 더 정확히 설명할 수 있습니다.\n\n표면 마감은 별도 확인이 필요합니다. 사진의 따뜻한 금속색은 조명과 촬영 조건에 영향을 받으므로 화면만으로 정확한 색상이나 마감 공법을 정할 수 없습니다. 실물 샘플로 색, 광택, 질감을 기록하고 프레임, 손잡이, 노출 부속을 함께 확인할 수 있습니다.\n\n가공 협의에서는 보이는 면, 이음 위치, 관련 부품을 도면에 표시합니다. 어느 선을 맞출지, 어느 상세를 샘플로 확인할지 정하면 막연한 정교함을 함께 점검할 수 있는 요구로 바꿀 수 있습니다.\n\n사진은 고객 문서의 가공 사례에서 가져왔으며 기존 표기를 유지합니다. 관찰 가능한 상세를 다룰 뿐 사진 속 색이나 표기를 확정 사양 또는 공정 보증으로 간주하지 않습니다.",
+    "cover": "/profile/cms/cfb729cc-6f0e-4534-860f-f2b3ac58d5de.png",
+    "status": "published",
+    "publishedAt": "2026-12-04 09:50:51",
+    "gallery": [
+      {
+        "url": "/profile/cms/cfb729cc-6f0e-4534-860f-f2b3ac58d5de.png",
+        "caption": "하나의 외관을 만드는 프레임, 손잡이, 표면 — 1",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/482350a8-f1c2-4a2f-852b-aa9f9c417cea.png",
+        "caption": "하나의 외관을 만드는 프레임, 손잡이, 표면 — 2",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "case",
+    "locale": "ko",
+    "slug": "corner-enclosure-profile-connections",
+    "category": null,
+    "title": "모서리를 잇는 형재와 연결 상세",
+    "summary": "두 모서리형 샘플에서 상부 윤곽, 수직 접합부, 하부 마감을 살펴보고 맞춤 제작 전 논의할 지점을 정리합니다.",
+    "body": "직선 칸막이에서 모서리형 구조로 바뀌면 주목할 부분도 달라집니다. 샘플은 여러 유리면과 금속 프레임으로 구성됩니다. 상부는 공간을 따라 꺾이고 수직 형재는 각 면을 연결합니다. 단순한 외관 안에도 개별 검토가 필요한 접합부가 있습니다.\n\n평면부터 확인합니다. 둘러싸는 범위와 입구, 벽에 닿는 면, 별도 연결이 필요한 위치를 정리합니다. 관계를 그려 보면 각 형재가 어느 유리와 부품에 연결되는지, 서로 다른 시점의 이해가 일치하는지 확인하기 쉽습니다.\n\n다음은 상부, 수직 모서리, 하부입니다. 상부 선은 어떻게 이어질지, 모서리 이음은 어떻게 보일지, 바닥과는 어떻게 연결할지 논의합니다. 사진은 출발점일 뿐 실제 각도, 연결 구조, 치수 도면을 대신할 수 없습니다.\n\n주석을 단 스케치, 번호가 있는 부품 목록, 샘플로 가공 부위와 맞춤 부속, 함께 확인할 외관 면을 구체화할 수 있습니다. 상세를 다듬기 전에 연결 관계를 명확히 하면 요구 사항을 공유하기 수월합니다.\n\n사진은 고객 문서의 가공 사례 부분에서 가져왔습니다. 보이는 구조와 요구 정리를 다루며 사진만으로 하중, 방수 등급, 가공 공차를 추정하지 않습니다.",
+    "cover": "/profile/cms/c4c177b7-f886-47dd-be15-21d094a725d6.png",
+    "status": "published",
+    "publishedAt": "2026-12-04 09:50:51",
+    "gallery": [
+      {
+        "url": "/profile/cms/c4c177b7-f886-47dd-be15-21d094a725d6.png",
+        "caption": "모서리를 잇는 형재와 연결 상세 — 1",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/1db9a581-e40f-4de4-bdda-0627b33ceee2.png",
+        "caption": "모서리를 잇는 형재와 연결 상세 — 2",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "case",
+    "locale": "ko",
+    "slug": "shower-enclosure-opening-and-frame",
+    "category": null,
+    "title": "프레임에서 시작하는 샤워부스 개구부 맞춤",
+    "summary": "직선 배치의 전시 샘플로 프레임, 유리, 개구부의 관계를 살펴보고 부품 맞춤을 구체적으로 논의합니다.",
+    "body": "샤워부스의 윤곽은 몇 개의 프레임 선에서 시작됩니다. 문서의 두 샘플은 유리와 수직 형재를 직선으로 배치하여 벽과 바닥과의 관계를 쉽게 보여 줍니다.\n\n제작 전에 설치 위치부터 명확히 해야 합니다. 개구부 치수, 주변 벽 상태, 통행 공간, 원하는 개폐 방식을 함께 정리합니다. 사진은 외관을 표현할 수 있지만 실제 치수와 연결 상세는 별도로 확인해야 합니다.\n\n이어 프레임과 유리의 결합, 고정부와 가동부의 구분, 손잡이 위치를 검토합니다. 단순히 얇거나 간결하다는 표현보다 이러한 질문이 구체적인 방안을 만드는 데 도움이 됩니다. 도면과 샘플은 맞춤 형재와 부속을 정하는 데도 유용합니다.\n\nHUAMEILUN 자료에는 샤워부스 하드웨어에서 스테인리스 형재와 판금으로 확장한 과정이 기록되어 있습니다. 부품 맞춤에 대한 관심은 외관, 구조, 조립을 하나의 요구 사항으로 연결하는 출발점입니다.\n\n사진은 고객 문서의 가공 사례 전시 부분에서 가져왔습니다. 재료, 치수, 개폐 방식, 설치 상세는 프로젝트별 확인이 필요하며 특정 준공 현장을 의미하지 않습니다.",
+    "cover": "/profile/cms/c6abdbc4-21de-4f49-a45f-f5759dc0ea88.png",
+    "status": "published",
+    "publishedAt": "2026-12-04 09:50:51",
+    "gallery": [
+      {
+        "url": "/profile/cms/c6abdbc4-21de-4f49-a45f-f5759dc0ea88.png",
+        "caption": "프레임에서 시작하는 샤워부스 개구부 맞춤 — 1",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/0de7df39-e235-4a0f-b0c1-933e68c2bc44.png",
+        "caption": "프레임에서 시작하는 샤워부스 개구부 맞춤 — 2",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "locale": "ko",
+    "slug": "from-hardware-to-sheet-metal",
+    "category": null,
+    "title": "하드웨어에서 더 넓은 판금 활용으로",
+    "summary": "2017년 설립부터 2023년 주거용 금속 제품 생산 확대까지 HUAMEILUN의 흐름을 살펴봅니다.",
+    "body": "HUAMEILUN은 2017년 광둥성 포산에서 샤워부스 하드웨어로 출발했습니다. 작은 부품도 재료, 성형, 표면, 조립의 조화가 필요합니다. 제조 과정에서 얻은 경험은 더 넓은 제품군으로 나아가는 기반이 되었습니다.\n\n고객 요구와 산업 발전에 따라 스테인리스 형재로 확장했고, 자체 하드웨어를 기반으로 판금 가공을 핵심 사업으로 삼았습니다. 주거용과 상업용은 활용 공간이 달라도 구조, 치수, 부품 맞춤을 중시한다는 점에서 연결됩니다.\n\n2023년에는 주거용 금속 제품 사업을 확대하고 세계 고객을 위한 전체 생산 라인을 구축했습니다. 설계, 샘플, 절단, 가공, 조립이 제품 요구와 연결되는 과정은 회사 이야기의 중요한 부분입니다.\n\n성장에는 경험 공유도 포함됩니다. HUAMEILUN은 판금 업계와 재료 및 가공 경험을 나누고 협력을 통해 배우고자 합니다. 주제 이미지는 하드웨어, 형재, 성형 부품을 함께 보여 주며 이러한 발전을 표현합니다.",
+    "cover": "/profile/cms/f3929413-2d35-463d-a5f2-599beddd3ba4.png",
+    "status": "published",
+    "publishedAt": "2026-12-03 17:47:29",
+    "gallery": [
+      {
+        "url": "/profile/cms/f3929413-2d35-463d-a5f2-599beddd3ba4.png",
+        "caption": "하드웨어에서 더 넓은 판금 활용으로",
+        "source": "형재와 판금 활용 주제 이미지",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "locale": "ko",
+    "slug": "factory-scale-and-teamwork",
+    "category": null,
+    "title": "8,000m² 공간을 움직이는 사람과 공정",
+    "summary": "사업장과 인력 자료를 통해 HUAMEILUN의 설계, 가공, 조립을 잇는 제조 기반을 살펴봅니다.",
+    "body": "기업 자료에는 광둥성 포산의 사업장 면적 8,000m², 직원 86명, 그중 기술 인력 11명으로 기록되어 있습니다. 숫자는 규모를 보여 주지만 제조를 실제로 움직이는 것은 각 직무와 생산 단계 사이의 협력입니다.\n\n판금 제품은 설계, 샘플 제작, 판재 준비, 가공, 조립을 거칩니다. 초기에 용도, 구조, 치수를 논의하면 재료와 공정을 정하는 데 도움이 됩니다. 가공 중 세부 확인도 부품 맞춤과 관련됩니다. 공간, 장비, 인력은 같은 제품 요구에 맞춰 움직여야 합니다.\n\nHUAMEILUN은 주거용·상업용 제품을 위해 스테인리스, 아연도금 강판, 철을 가공합니다. 고객 요구를 명확히 하고 구조 및 결합 조건을 개별 부품에 반영하여 이후 조립과 연결합니다.\n\n사진에는 자재 선반, 금속 부품, 작업장 통로가 보입니다. 보관 공간은 자재 출고와 공정 간 이동, 조립을 지원합니다. 제조사를 이해하려면 규모뿐 아니라 사람과 공정이 제품을 중심으로 어떻게 연결되는지도 살펴볼 수 있습니다.",
+    "cover": "/profile/cms/cbeeaf6d-10f9-4627-bc65-56e8a2b32d14.png",
+    "status": "published",
+    "publishedAt": "2026-12-03 17:47:29",
+    "gallery": [
+      {
+        "url": "/profile/cms/cbeeaf6d-10f9-4627-bc65-56e8a2b32d14.png",
+        "caption": "8,000m² 공간을 움직이는 사람과 공정",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "locale": "ko",
+    "slug": "people-behind-manufacturing",
+    "category": null,
+    "title": "제조를 함께 만드는 사람들",
+    "summary": "자료에 남은 팀 사진을 통해 제조 현장의 사람들과 소통, 함께하는 기대를 살펴봅니다.",
+    "body": "붉은 봉투와 편안한 미소가 눈에 띄는 팀 사진입니다. 장비의 사양이나 특정 제품을 설명하는 대신 동료들이 함께 선 순간을 담고 있습니다. 사람 사이의 연결도 제조 기업의 이야기에서 중요한 부분입니다.\n\nHUAMEILUN은 샤워부스 하드웨어로 시작해 재료, 성형, 부품 맞춤 경험을 쌓았습니다. 요구 사항 이해부터 가공과 조립까지 사람들은 소통하고 판단하며 일을 진행합니다. 명확한 인계와 세부 확인은 제품 요구를 실제 작업으로 옮기는 데 도움이 됩니다.\n\n제조에 대한 정성, 일관된 품질, 실용적인 맞춤, 신뢰하는 협력이 우리의 방향입니다. 제품과 공정에 집중하는 동시에 함께 일하는 동료를 소중히 여깁니다.\n\n이 사진은 역사 자료로 보관되며 제공 문서에 촬영 날짜는 명시되어 있지 않습니다. 제품과 공정 너머 제조 현장의 따뜻한 모습을 전합니다.",
+    "cover": "/profile/cms/10204eb8-9a0c-4a45-91b4-f91b923cccd5.png",
+    "status": "published",
+    "publishedAt": "2026-12-03 17:47:29",
+    "gallery": [
+      {
+        "url": "/profile/cms/10204eb8-9a0c-4a45-91b4-f91b923cccd5.png",
+        "caption": "제조를 함께 만드는 사람들",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "shower-rooms",
+    "category": "shower-rooms",
+    "title": "샤워부스",
+    "summary": "주거용 판금 제품군",
+    "body": "제품군을 소개하는 페이지입니다. 모델, 재질, 치수, 표면 마감은 추후 보완됩니다. 문의 시 용도와 치수를 알려 주세요.",
+    "cover": "/profile/cms/46c78151-90f3-49d7-a7b0-99545e821797.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/46c78151-90f3-49d7-a7b0-99545e821797.png",
+        "caption": "샤워부스 — 1",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/b9ed89a7-1d9c-4547-a7c8-802e0a893927.png",
+        "caption": "샤워부스 — 2",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "wardrobes",
+    "category": "wardrobes",
+    "title": "옷장",
+    "summary": "주거용 판금 제품군",
+    "body": "제품군을 소개하는 페이지입니다. 모델, 재질, 치수, 표면 마감은 추후 보완됩니다. 문의 시 용도와 치수를 알려 주세요.",
+    "cover": "",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": []
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "wine-cabinets",
+    "category": "wine-cabinets",
+    "title": "와인장",
+    "summary": "주거용 판금 제품군",
+    "body": "제품군을 소개하는 페이지입니다. 모델, 재질, 치수, 표면 마감은 추후 보완됩니다. 문의 시 용도와 치수를 알려 주세요.",
+    "cover": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+        "caption": "와인장 — 1",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 31,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/094add1a-3ad4-4c62-be80-c602ddb42205.png",
+        "caption": "와인장 — 2",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 32,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "bookcases",
+    "category": "bookcases",
+    "title": "책장",
+    "summary": "주거용 판금 제품군",
+    "body": "제품군을 소개하는 페이지입니다. 모델, 재질, 치수, 표면 마감은 추후 보완됩니다. 문의 시 용도와 치수를 알려 주세요.",
+    "cover": "",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": []
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "outdoor-kitchens",
+    "category": "outdoor-kitchens",
+    "title": "야외 주방",
+    "summary": "주거용 판금 제품군",
+    "body": "제품군을 소개하는 페이지입니다. 모델, 재질, 치수, 표면 마감은 추후 보완됩니다. 문의 시 용도와 치수를 알려 주세요. 야외 주방은 표준 모듈형 캐비닛을 사용합니다.",
+    "cover": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+        "caption": "야외 주방 — 1",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 31,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/094add1a-3ad4-4c62-be80-c602ddb42205.png",
+        "caption": "야외 주방 — 2",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 32,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/7e504797-2178-423f-832f-d32b702fab90.png",
+        "caption": "야외 주방 — 3",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 33,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/495c7610-cffe-4df7-8f7d-57ac98252777.png",
+        "caption": "야외 주방 — 4",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 13,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/ced7b7d4-37c3-4b52-8fd9-10237afd37e2.png",
+        "caption": "야외 주방 — 5",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 25,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "display-stands",
+    "category": "display-stands",
+    "title": "진열대",
+    "summary": "상업용 판금 제품군",
+    "body": "제품군을 소개하는 페이지입니다. 모델, 재질, 치수, 표면 마감은 추후 보완됩니다. 문의 시 용도와 치수를 알려 주세요.",
+    "cover": "/profile/cms/b2b319db-0288-4dbe-a7a6-c0a4b6b894bd.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/b2b319db-0288-4dbe-a7a6-c0a4b6b894bd.png",
+        "caption": "진열대 — 1",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 11,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/19bfcdfc-d1d2-4574-9beb-becb9d83e603.png",
+        "caption": "진열대 — 2",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 14,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/1bdca6a6-6178-4993-b6b4-f2e44650e312.png",
+        "caption": "진열대 — 3",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 17,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/779ed6fe-6f6c-4aee-8a21-0efafa30238c.png",
+        "caption": "진열대 — 4",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 24,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/86466c49-84c2-4ebd-a0a1-50fef40c6e96.png",
+        "caption": "진열대 — 5",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 34,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "signage",
+    "category": "signage",
+    "title": "표지판",
+    "summary": "상업용 판금 제품군",
+    "body": "제품군을 소개하는 페이지입니다. 모델, 재질, 치수, 표면 마감은 추후 보완됩니다. 문의 시 용도와 치수를 알려 주세요.",
+    "cover": "/profile/cms/2c24f069-bcee-4f30-80e9-d2dd2fe6732e.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/2c24f069-bcee-4f30-80e9-d2dd2fe6732e.png",
+        "caption": "표지판 — 1",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/28351cf4-54aa-4a61-96bf-43f4bd92ae13.png",
+        "caption": "표지판 — 2",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 49,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/fd410343-a928-4339-95d1-09ec4578ff77.png",
+        "caption": "표지판 — 3",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 13,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/139ff9cf-6f23-4ee8-a0b3-1decd76e5d41.png",
+        "caption": "표지판 — 4",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 21,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/4b0fd48f-95c1-4425-b7ac-6bd39263c774.png",
+        "caption": "표지판 — 5",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 26,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/1b3cc3ce-ba3d-411b-9bfd-192bbdb41656.png",
+        "caption": "표지판 — 6",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 31,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/471d21a1-665c-40ba-aa60-06d4840b9893.png",
+        "caption": "표지판 — 7",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 55,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "shelving",
+    "category": "shelving",
+    "title": "선반",
+    "summary": "상업용 판금 제품군",
+    "body": "제품군을 소개하는 페이지입니다. 모델, 재질, 치수, 표면 마감은 추후 보완됩니다. 문의 시 용도와 치수를 알려 주세요.",
+    "cover": "",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": []
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "commercial-cabinets",
+    "category": "commercial-cabinets",
+    "title": "상업용 캐비닛",
+    "summary": "상업용 판금 제품군",
+    "body": "제품군을 소개하는 페이지입니다. 모델, 재질, 치수, 표면 마감은 추후 보완됩니다. 문의 시 용도와 치수를 알려 주세요.",
+    "cover": "/profile/cms/f3f13a28-7fa6-4fd2-8e33-e11cd859d475.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/f3f13a28-7fa6-4fd2-8e33-e11cd859d475.png",
+        "caption": "상업용 캐비닛 — 1",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/094add1a-3ad4-4c62-be80-c602ddb42205.png",
+        "caption": "상업용 캐비닛 — 2",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 32,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+        "caption": "상업용 캐비닛 — 3",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 31,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "recycling-bins",
+    "category": "recycling-bins",
+    "title": "음식물 재활용 수거함",
+    "summary": "상업용 판금 제품군",
+    "body": "제품군을 소개하는 페이지입니다. 모델, 재질, 치수, 표면 마감은 추후 보완됩니다. 문의 시 용도와 치수를 알려 주세요.",
+    "cover": "/profile/cms/d0e69e59-1a80-4cc1-a1e6-fb60f6c4f06e.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/d0e69e59-1a80-4cc1-a1e6-fb60f6c4f06e.png",
+        "caption": "음식물 재활용 수거함 — 1",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 83,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/e4291059-9cbe-44f5-8458-376e387b782f.png",
+        "caption": "음식물 재활용 수거함 — 2",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 84,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/9ae8a563-bdb2-4de9-9490-a0ffd9c32479.png",
+        "caption": "음식물 재활용 수거함 — 3",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 86,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "kitchen-cabinets",
+    "category": "kitchen-cabinets",
+    "title": "스테인리스 주방",
+    "summary": "사용 가능한 공간에 맞춘 주방 캐비닛과 수납 배치.",
+    "body": "사용 가능한 공간에 맞춘 주방 캐비닛과 수납 배치.\n\n고객이 제공한 이미지는 제품 외관과 활용을 보여 줍니다. 재질 등급, 치수, 설치, 표면 마감은 프로젝트별 검토가 필요합니다. 도면, 용도, 예상 수량을 알려 주시면 제조 방안을 상담할 수 있습니다.",
+    "cover": "/profile/cms/6aeee202-a8ca-4373-b020-646cd0b51cb8.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/6aeee202-a8ca-4373-b020-646cd0b51cb8.png",
+        "caption": "스테인리스 주방 — 1",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/2d70df04-33f3-4325-b9a7-7f26c66c98d0.png",
+        "caption": "스테인리스 주방 — 2",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/872a9299-4a71-44f1-bf98-a24176c8a78d.png",
+        "caption": "스테인리스 주방 — 3",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "floor-drains",
+    "category": "floor-drains",
+    "title": "바닥 배수구",
+    "summary": "바닥 마감과 배수 위치에 따라 계획하는 선형 배수 부품.",
+    "body": "바닥 마감과 배수 위치에 따라 계획하는 선형 배수 부품.\n\n고객이 제공한 이미지는 제품 외관과 활용을 보여 줍니다. 재질 등급, 치수, 설치, 표면 마감은 프로젝트별 검토가 필요합니다. 도면, 용도, 예상 수량을 알려 주시면 제조 방안을 상담할 수 있습니다.",
+    "cover": "/profile/cms/d1a76e5c-0b17-4c9f-a1bf-d36374b70013.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/d1a76e5c-0b17-4c9f-a1bf-d36374b70013.png",
+        "caption": "바닥 배수구 — 1",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/965708fa-de01-4cc4-9aa1-86aa3b2e0378.png",
+        "caption": "바닥 배수구 — 2",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "wall-niches",
+    "category": "wall-niches",
+    "title": "벽 매립 선반",
+    "summary": "벽 치수와 선반 요구에 맞춰 구성하는 매립형 수납.",
+    "body": "벽 치수와 선반 요구에 맞춰 구성하는 매립형 수납.\n\n고객이 제공한 이미지는 제품 외관과 활용을 보여 줍니다. 재질 등급, 치수, 설치, 표면 마감은 프로젝트별 검토가 필요합니다. 도면, 용도, 예상 수량을 알려 주시면 제조 방안을 상담할 수 있습니다.",
+    "cover": "/profile/cms/1e7710d3-7226-4852-9ff2-311f8a4d1a15.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/1e7710d3-7226-4852-9ff2-311f8a4d1a15.png",
+        "caption": "벽 매립 선반 — 1",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/b90bb1ae-4231-4266-8776-4f7da50fc4a4.png",
+        "caption": "벽 매립 선반 — 2",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "mirror-frames",
+    "category": "mirror-frames",
+    "title": "욕실 거울 프레임",
+    "summary": "프로젝트별 치수와 표면 마감을 적용하는 금속 거울 프레임.",
+    "body": "프로젝트별 치수와 표면 마감을 적용하는 금속 거울 프레임.\n\n고객이 제공한 이미지는 제품 외관과 활용을 보여 줍니다. 재질 등급, 치수, 설치, 표면 마감은 프로젝트별 검토가 필요합니다. 도면, 용도, 예상 수량을 알려 주시면 제조 방안을 상담할 수 있습니다.",
+    "cover": "/profile/cms/5fc96af2-69d4-4ce1-99c5-4d9838f16b3f.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/5fc96af2-69d4-4ce1-99c5-4d9838f16b3f.png",
+        "caption": "욕실 거울 프레임 — 1",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/9b0340c1-845b-45ca-9889-e1b1af9cdc66.png",
+        "caption": "욕실 거울 프레임 — 2",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "lighting-profiles",
+    "category": "lighting-profiles",
+    "title": "조명용 형재",
+    "summary": "단면과 설치 조건에 따라 협의하는 조명용 금속 형재.",
+    "body": "단면과 설치 조건에 따라 협의하는 조명용 금속 형재.\n\n고객이 제공한 이미지는 제품 외관과 활용을 보여 줍니다. 재질 등급, 치수, 설치, 표면 마감은 프로젝트별 검토가 필요합니다. 도면, 용도, 예상 수량을 알려 주시면 제조 방안을 상담할 수 있습니다.",
+    "cover": "/profile/cms/a1c31d42-0d5a-4aa8-8a67-a73e8426ef86.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/a1c31d42-0d5a-4aa8-8a67-a73e8426ef86.png",
+        "caption": "조명용 형재",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "metal-doors",
+    "category": "metal-doors",
+    "title": "금속 도어 및 프레임",
+    "summary": "다양한 개구부에 맞춘 도어 패널, 프레임, 슬라이딩 구성.",
+    "body": "다양한 개구부에 맞춘 도어 패널, 프레임, 슬라이딩 구성.\n\n고객이 제공한 이미지는 제품 외관과 활용을 보여 줍니다. 재질 등급, 치수, 설치, 표면 마감은 프로젝트별 검토가 필요합니다. 도면, 용도, 예상 수량을 알려 주시면 제조 방안을 상담할 수 있습니다.",
+    "cover": "/profile/cms/8a6d32b1-08de-465c-882b-8150e5542ffe.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/8a6d32b1-08de-465c-882b-8150e5542ffe.png",
+        "caption": "금속 도어 및 프레임 — 1",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/ba896233-65f9-4120-ad59-531410ddace0.png",
+        "caption": "금속 도어 및 프레임 — 2",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/25be2ff8-80ed-41b5-8d40-2dcc62faee5f.png",
+        "caption": "금속 도어 및 프레임 — 3",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/5b6ef19a-104c-4dde-85b0-eedb278e662e.png",
+        "caption": "금속 도어 및 프레임 — 4",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/aa57e114-492b-42c8-a575-8aad609306ef.png",
+        "caption": "금속 도어 및 프레임 — 5",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ko",
+    "slug": "decorative-trims",
+    "category": "decorative-trims",
+    "title": "장식 마감재",
+    "summary": "건축 모서리와 장식 상세를 위한 금속 형재.",
+    "body": "건축 모서리와 장식 상세를 위한 금속 형재.\n\n고객이 제공한 이미지는 제품 외관과 활용을 보여 줍니다. 재질 등급, 치수, 설치, 표면 마감은 프로젝트별 검토가 필요합니다. 도면, 용도, 예상 수량을 알려 주시면 제조 방안을 상담할 수 있습니다.",
+    "cover": "/profile/cms/14a0650d-aa17-4e98-b888-82f7538a3dde.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/14a0650d-aa17-4e98-b888-82f7538a3dde.png",
+        "caption": "장식 마감재",
+        "source": "고객 제공 자료",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "case",
+    "locale": "ar",
+    "slug": "frame-handle-finish-coordination",
+    "category": null,
+    "title": "مظهر متناسق: الإطارات والمقابض والتشطيبات",
+    "summary": "يقدم اتجاه الخطوط ومواضع الإكسسوارات ومظهر السطح طرقًا مختلفة للجمع بين الزجاج والمعدن.",
+    "body": "إلى جانب الشكل العام يمكن تتبع الإطارات والمقابض والعناصر الأفقية. تعرض الصورتان تركيبين: خطوطًا ومقابض رأسية في كابينة زاوية، وخطًا أفقيًا واضحًا داخل فتحة مستقيمة. وكلاهما بداية عملية لنقاش المظهر.\n\nيمكن اختيار المقبض مع الإطار بدلًا من عزله. قارن اتجاه الخط والسماكة البصرية والموضع، ثم ناقش الاستخدام والمساحة المحيطة. ويساعد جمع هذه العلاقات على التعبير عن النتيجة المطلوبة.\n\nتستحق التشطيبات نقاشًا مستقلًا. يتأثر اللون المعدني الدافئ بالإضاءة وظروف التصوير، لذلك لا تؤكد الشاشة درجة لون أو طريقة تشطيب محددة. ويمكن للنماذج المادية توثيق اللون واللمعان والملمس لمراجعة الإطار والمقبض والملحقات الظاهرة معًا.\n\nلربط المظهر بالتصنيع، حدد الأسطح المرئية والوصلات والأجزاء ذات الصلة في الرسم. وضح الخطوط المطلوب محاذاتها والتفاصيل التي تحتاج نموذجًا. بذلك تتحول الرغبة العامة في الدقة إلى نقاط قابلة للمراجعة.\n\nالصور من قسم حالات التصنيع مع الاحتفاظ بعلاماتها الأصلية. يناقش النص التفاصيل المرئية ولا يعد الألوان أو الملصقات أو المظهر مواصفات مؤكدة أو تعهدًا بعملية معينة.",
+    "cover": "/profile/cms/cfb729cc-6f0e-4534-860f-f2b3ac58d5de.png",
+    "status": "published",
+    "publishedAt": "2026-12-04 09:50:51",
+    "gallery": [
+      {
+        "url": "/profile/cms/cfb729cc-6f0e-4534-860f-f2b3ac58d5de.png",
+        "caption": "مظهر متناسق: الإطارات والمقابض والتشطيبات — 1",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/482350a8-f1c2-4a2f-852b-aa9f9c417cea.png",
+        "caption": "مظهر متناسق: الإطارات والمقابض والتشطيبات — 2",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "case",
+    "locale": "ar",
+    "slug": "corner-enclosure-profile-connections",
+    "category": null,
+    "title": "وصل الزوايا: المقاطع وتفاصيل الالتقاء",
+    "summary": "نموذجان لكبائن زاوية يفتحان النقاش حول الحدود العلوية والوصلات الرأسية والحواف السفلية قبل التخصيص.",
+    "body": "يغيّر الانتقال من حاجز مستقيم إلى كابينة زاوية مواضع الاهتمام. تجمع النماذج عدة أوجه زجاجية بإطارات معدنية. يتبع الخط العلوي انعطاف المساحة وتصل المقاطع الرأسية بين الأوجه. وقد يتضمن المظهر البسيط وصلات تحتاج إلى نقاش منفصل.\n\nابدأ بالمخطط: حدد المساحة والمدخل والأوجه الملاصقة للجدران ومواضع الاتصال المستقل. يساعد رسم هذه العلاقات على معرفة الزجاج والمكوّن المجاور لكل مقطع ومقارنة الفهم من زوايا النظر المختلفة.\n\nناقش بعد ذلك الأعلى والزوايا الرأسية والحواف السفلية. ما الاستمرارية البصرية المطلوبة؟ كيف يبدو فاصل الزاوية؟ وكيف تتصل القاعدة بالموقع؟ تطرح الصورة الأسئلة لكنها لا تستبدل الزوايا والتفاصيل والرسوم ذات الأبعاد المؤكدة.\n\nتجعل المخططات المشروحة وقوائم الأجزاء المرقمة والنماذج النقاش محددًا. عيّن الأجزاء المطلوب تصنيعها والملحقات المتوافقة والأسطح الظاهرة التي تُراجع معًا. ويساعد توضيح الوصلات على توحيد المتطلبات.\n\nالصور من قسم حالات التصنيع في وثيقة العميل. يتناول النص الهيكل المرئي وجمع المتطلبات، ولا يستنتج قدرة التحمل أو مقاومة الماء أو تفاوتات التصنيع من الصور.",
+    "cover": "/profile/cms/c4c177b7-f886-47dd-be15-21d094a725d6.png",
+    "status": "published",
+    "publishedAt": "2026-12-04 09:50:51",
+    "gallery": [
+      {
+        "url": "/profile/cms/c4c177b7-f886-47dd-be15-21d094a725d6.png",
+        "caption": "وصل الزوايا: المقاطع وتفاصيل الالتقاء — 1",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/1db9a581-e40f-4de4-bdda-0627b33ceee2.png",
+        "caption": "وصل الزوايا: المقاطع وتفاصيل الالتقاء — 2",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "case",
+    "locale": "ar",
+    "slug": "shower-enclosure-opening-and-frame",
+    "category": null,
+    "title": "من الإطار: ملاءمة كابينة الدش للفتحة",
+    "summary": "تساعد نماذج العرض المستقيمة على فهم علاقة الإطار والزجاج والفتحة وتوضيح متطلبات توافق الأجزاء.",
+    "body": "يبدأ شكل كابينة الدش ببضعة خطوط للإطار. ويعرض النموذجان ترتيبًا مستقيمًا للزجاج والمقاطع الرأسية، بحيث تتضح العلاقة بالجدران والأرضية.\n\nقبل التصنيع ينبغي تحديد مكان التركيب: أبعاد الفتحة، حالة الجدران المحيطة، الممر المطلوب وطريقة فتح الباب. تعبّر الصورة عن المظهر، لكنها لا تغني عن تأكيد الأبعاد وتفاصيل التوصيل.\n\nثم تُناقش الأجزاء: كيف يلتقي الإطار بالزجاج؟ أي الأجزاء ثابت أو متحرك؟ وأين يوضع المقبض؟ هذه الأسئلة أدق من الاكتفاء بعبارات مثل «رفيع» أو «بسيط». وتساعد الرسوم والنماذج على تحديد المقاطع والملحقات المخصصة.\n\nتسجل مواد HUAMEILUN انطلاقها من إكسسوارات الدش ثم التوسع في المقاطع غير القابلة للصدأ والصفائح. ويتيح الاهتمام بملاءمة المكونات ربط المظهر والهيكل والتجميع بمتطلبات واحدة.\n\nالصور من قسم عرض حالات التصنيع في وثيقة العميل، لمناقشة شكل النماذج وهيكلها. يلزم تأكيد المواد والأبعاد وطريقة الفتح والتركيب لكل مشروع، ولا يُنسب إليها مشروع منفذ بعينه.",
+    "cover": "/profile/cms/c6abdbc4-21de-4f49-a45f-f5759dc0ea88.png",
+    "status": "published",
+    "publishedAt": "2026-12-04 09:50:51",
+    "gallery": [
+      {
+        "url": "/profile/cms/c6abdbc4-21de-4f49-a45f-f5759dc0ea88.png",
+        "caption": "من الإطار: ملاءمة كابينة الدش للفتحة — 1",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/0de7df39-e235-4a0f-b0c1-933e68c2bc44.png",
+        "caption": "من الإطار: ملاءمة كابينة الدش للفتحة — 2",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "locale": "ar",
+    "slug": "from-hardware-to-sheet-metal",
+    "category": null,
+    "title": "من الإكسسوارات إلى تطبيقات أوسع للصفائح المعدنية",
+    "summary": "نظرة على تأسيس HUAMEILUN عام 2017 وتوسيع الإنتاج المنزلي عام 2023.",
+    "body": "تأسست HUAMEILUN في فوشان بغوانغدونغ عام 2017 وبدأت بإكسسوارات الدش. حتى القطع الصغيرة تجمع بين المواد والتشكيل والمظهر والتجميع. وقد وفرت خبرة تصنيعها أساسًا للتوسع في المنتجات.\n\nمع تغير احتياجات العملاء وتطور القطاع، توسعت الشركة في مقاطع الفولاذ المقاوم للصدأ. وأصبح تصنيع الصفائح محور العمل، تدعمه إكسسواراتنا الخاصة. تختلف الاستخدامات المنزلية والتجارية، لكن الاهتمام بالهيكل والأبعاد وتوافق المكونات يجمعها.\n\nفي عام 2023 وسعت HUAMEILUN عمليات المنتجات المعدنية المنزلية وأنشأت خط إنتاج متكاملًا لخدمة العملاء عالميًا. ويظل الربط بين المتطلبات والتصميم والنماذج والقطع والتصنيع والتجميع أساسًا في مسيرتها.\n\nيشمل النمو أيضًا تبادل الخبرات. نطمح إلى مشاركة معرفة المواد والتصنيع مع زملاء القطاع والتعلم بالتعاون. ويجمع الرسم التوضيحي الإكسسوارات والمقاطع والأجزاء المشكلة للتعبير عن هذا التطور.",
+    "cover": "/profile/cms/f3929413-2d35-463d-a5f2-599beddd3ba4.png",
+    "status": "published",
+    "publishedAt": "2026-12-03 17:47:29",
+    "gallery": [
+      {
+        "url": "/profile/cms/f3929413-2d35-463d-a5f2-599beddd3ba4.png",
+        "caption": "من الإكسسوارات إلى تطبيقات أوسع للصفائح المعدنية",
+        "source": "رسم موضوعي للمقاطع وتطبيقات الصفائح المعدنية",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "locale": "ar",
+    "slug": "factory-scale-and-teamwork",
+    "category": null,
+    "title": "وراء مساحة 8,000 م²: الأشخاص والعمليات",
+    "summary": "تعرّف بيانات الموقع والفريق بالأساس الذي يربط التصميم والتصنيع والتجميع لدى HUAMEILUN.",
+    "body": "تسجل وثائق الشركة موقعًا بمساحة 8,000 م² في فوشان بغوانغدونغ، و86 موظفًا بينهم 11 فنيًا. تصف هذه الأرقام الحجم، لكن التعاون بين الوظائف ومراحل الإنتاج هو ما يمنح هذا الأساس قيمة عملية.\n\nيمر منتج الصفائح بالتصميم والنموذج وإعداد المادة والتصنيع والتجميع. وتوجه مناقشة الاستخدام والهيكل والأبعاد مبكرًا اختيار المواد والعمليات. كما يؤثر التحقق من التفاصيل في توافق الأجزاء. لذلك ينبغي أن تعمل المساحة والمعدات والأشخاص وفق متطلبات واحدة.\n\nتعمل HUAMEILUN بالفولاذ المقاوم للصدأ والصفائح المجلفنة والحديد للاستخدامات المنزلية والتجارية. نوضح احتياجات العميل ونحول المتطلبات الهيكلية ومتطلبات التوافق إلى مكونات ثم نربطها بالتجميع.\n\nتُظهر الصورة رفوفًا ومكونات معدنية وممرًا في الورشة. يدعم التخزين سحب المواد ونقلها بين العمليات. وفهم الشركة يتجاوز حجمها ليشمل طريقة اتصال الأشخاص والعمليات حول المنتج.",
+    "cover": "/profile/cms/cbeeaf6d-10f9-4627-bc65-56e8a2b32d14.png",
+    "status": "published",
+    "publishedAt": "2026-12-03 17:47:29",
+    "gallery": [
+      {
+        "url": "/profile/cms/cbeeaf6d-10f9-4627-bc65-56e8a2b32d14.png",
+        "caption": "وراء مساحة 8,000 م²: الأشخاص والعمليات",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "locale": "ar",
+    "slug": "people-behind-manufacturing",
+    "category": null,
+    "title": "الأشخاص وراء التصنيع",
+    "summary": "تُظهر صورة أرشيفية للفريق الأشخاص والروابط والتطلعات المشتركة وراء العمل الصناعي.",
+    "body": "تبرز المظاريف الحمراء والابتسامات الهادئة في صورة الفريق. فهي لا تعرض مواصفات آلة أو منتج بعينه، بل تحفظ لحظة تجمع الزملاء، وتذكّر بأن العلاقات بين الناس تستحق مكانًا في قصة الشركة.\n\nبدأت HUAMEILUN بإكسسوارات الدش واكتسبت خبرة في المواد والتشكيل وتوافق المكونات. من فهم المتطلبات إلى التصنيع والتجميع، يتواصل العاملون ويتخذون القرارات وينجزون العمل. ويساعد التسليم الواضح بين المراحل والتحقق من التفاصيل على تحويل المتطلبات إلى خطوات عملية.\n\nالعناية بالتصنيع والجودة المتسقة والملاءمة العملية والشراكات الصادقة توجه تعاوننا. وإلى جانب المنتجات والعمليات، نقدر الزملاء الذين يجمعون هذه الجهود.\n\nتُحفظ الصورة ضمن المواد التاريخية، ولم يُذكر تاريخ التقاطها في الوثائق المقدمة. نشاركها لإظهار الجانب الإنساني من التصنيع.",
+    "cover": "/profile/cms/10204eb8-9a0c-4a45-91b4-f91b923cccd5.png",
+    "status": "published",
+    "publishedAt": "2026-12-03 17:47:29",
+    "gallery": [
+      {
+        "url": "/profile/cms/10204eb8-9a0c-4a45-91b4-f91b923cccd5.png",
+        "caption": "الأشخاص وراء التصنيع",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "shower-rooms",
+    "category": "shower-rooms",
+    "title": "كبائن الدش",
+    "summary": "مجموعة الصفائح المعدنية المنزلية",
+    "body": "تقدم الصفحة مجموعة منتجات. ستُضاف الطرازات والمواد والأبعاد والتشطيبات لاحقًا. يرجى ذكر الاستخدام والأبعاد عند الاستفسار.",
+    "cover": "/profile/cms/46c78151-90f3-49d7-a7b0-99545e821797.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/46c78151-90f3-49d7-a7b0-99545e821797.png",
+        "caption": "كبائن الدش — 1",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/b9ed89a7-1d9c-4547-a7c8-802e0a893927.png",
+        "caption": "كبائن الدش — 2",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "wardrobes",
+    "category": "wardrobes",
+    "title": "خزائن الملابس",
+    "summary": "مجموعة الصفائح المعدنية المنزلية",
+    "body": "تقدم الصفحة مجموعة منتجات. ستُضاف الطرازات والمواد والأبعاد والتشطيبات لاحقًا. يرجى ذكر الاستخدام والأبعاد عند الاستفسار.",
+    "cover": "",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": []
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "wine-cabinets",
+    "category": "wine-cabinets",
+    "title": "خزائن النبيذ",
+    "summary": "مجموعة الصفائح المعدنية المنزلية",
+    "body": "تقدم الصفحة مجموعة منتجات. ستُضاف الطرازات والمواد والأبعاد والتشطيبات لاحقًا. يرجى ذكر الاستخدام والأبعاد عند الاستفسار.",
+    "cover": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+        "caption": "خزائن النبيذ — 1",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 31,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/094add1a-3ad4-4c62-be80-c602ddb42205.png",
+        "caption": "خزائن النبيذ — 2",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 32,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "bookcases",
+    "category": "bookcases",
+    "title": "خزائن الكتب",
+    "summary": "مجموعة الصفائح المعدنية المنزلية",
+    "body": "تقدم الصفحة مجموعة منتجات. ستُضاف الطرازات والمواد والأبعاد والتشطيبات لاحقًا. يرجى ذكر الاستخدام والأبعاد عند الاستفسار.",
+    "cover": "",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": []
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "outdoor-kitchens",
+    "category": "outdoor-kitchens",
+    "title": "المطابخ الخارجية",
+    "summary": "مجموعة الصفائح المعدنية المنزلية",
+    "body": "تقدم الصفحة مجموعة منتجات. ستُضاف الطرازات والمواد والأبعاد والتشطيبات لاحقًا. يرجى ذكر الاستخدام والأبعاد عند الاستفسار. تستخدم المطابخ الخارجية وحدات خزائن معيارية.",
+    "cover": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+        "caption": "المطابخ الخارجية — 1",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 31,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/094add1a-3ad4-4c62-be80-c602ddb42205.png",
+        "caption": "المطابخ الخارجية — 2",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 32,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/7e504797-2178-423f-832f-d32b702fab90.png",
+        "caption": "المطابخ الخارجية — 3",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 33,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/495c7610-cffe-4df7-8f7d-57ac98252777.png",
+        "caption": "المطابخ الخارجية — 4",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 13,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/ced7b7d4-37c3-4b52-8fd9-10237afd37e2.png",
+        "caption": "المطابخ الخارجية — 5",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 25,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "display-stands",
+    "category": "display-stands",
+    "title": "وحدات العرض",
+    "summary": "مجموعة الصفائح المعدنية التجارية",
+    "body": "تقدم الصفحة مجموعة منتجات. ستُضاف الطرازات والمواد والأبعاد والتشطيبات لاحقًا. يرجى ذكر الاستخدام والأبعاد عند الاستفسار.",
+    "cover": "/profile/cms/b2b319db-0288-4dbe-a7a6-c0a4b6b894bd.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/b2b319db-0288-4dbe-a7a6-c0a4b6b894bd.png",
+        "caption": "وحدات العرض — 1",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 11,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/19bfcdfc-d1d2-4574-9beb-becb9d83e603.png",
+        "caption": "وحدات العرض — 2",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 14,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/1bdca6a6-6178-4993-b6b4-f2e44650e312.png",
+        "caption": "وحدات العرض — 3",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 17,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/779ed6fe-6f6c-4aee-8a21-0efafa30238c.png",
+        "caption": "وحدات العرض — 4",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 24,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/86466c49-84c2-4ebd-a0a1-50fef40c6e96.png",
+        "caption": "وحدات العرض — 5",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 34,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "signage",
+    "category": "signage",
+    "title": "اللافتات",
+    "summary": "مجموعة الصفائح المعدنية التجارية",
+    "body": "تقدم الصفحة مجموعة منتجات. ستُضاف الطرازات والمواد والأبعاد والتشطيبات لاحقًا. يرجى ذكر الاستخدام والأبعاد عند الاستفسار.",
+    "cover": "/profile/cms/2c24f069-bcee-4f30-80e9-d2dd2fe6732e.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/2c24f069-bcee-4f30-80e9-d2dd2fe6732e.png",
+        "caption": "اللافتات — 1",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/28351cf4-54aa-4a61-96bf-43f4bd92ae13.png",
+        "caption": "اللافتات — 2",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 49,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/fd410343-a928-4339-95d1-09ec4578ff77.png",
+        "caption": "اللافتات — 3",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 13,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/139ff9cf-6f23-4ee8-a0b3-1decd76e5d41.png",
+        "caption": "اللافتات — 4",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 21,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/4b0fd48f-95c1-4425-b7ac-6bd39263c774.png",
+        "caption": "اللافتات — 5",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 26,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/1b3cc3ce-ba3d-411b-9bfd-192bbdb41656.png",
+        "caption": "اللافتات — 6",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 31,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/471d21a1-665c-40ba-aa60-06d4840b9893.png",
+        "caption": "اللافتات — 7",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 55,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "shelving",
+    "category": "shelving",
+    "title": "الأرفف",
+    "summary": "مجموعة الصفائح المعدنية التجارية",
+    "body": "تقدم الصفحة مجموعة منتجات. ستُضاف الطرازات والمواد والأبعاد والتشطيبات لاحقًا. يرجى ذكر الاستخدام والأبعاد عند الاستفسار.",
+    "cover": "",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": []
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "commercial-cabinets",
+    "category": "commercial-cabinets",
+    "title": "الخزائن التجارية",
+    "summary": "مجموعة الصفائح المعدنية التجارية",
+    "body": "تقدم الصفحة مجموعة منتجات. ستُضاف الطرازات والمواد والأبعاد والتشطيبات لاحقًا. يرجى ذكر الاستخدام والأبعاد عند الاستفسار.",
+    "cover": "/profile/cms/f3f13a28-7fa6-4fd2-8e33-e11cd859d475.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/f3f13a28-7fa6-4fd2-8e33-e11cd859d475.png",
+        "caption": "الخزائن التجارية — 1",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/094add1a-3ad4-4c62-be80-c602ddb42205.png",
+        "caption": "الخزائن التجارية — 2",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 32,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+        "caption": "الخزائن التجارية — 3",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 31,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "recycling-bins",
+    "category": "recycling-bins",
+    "title": "حاويات تدوير مخلفات الطعام",
+    "summary": "مجموعة الصفائح المعدنية التجارية",
+    "body": "تقدم الصفحة مجموعة منتجات. ستُضاف الطرازات والمواد والأبعاد والتشطيبات لاحقًا. يرجى ذكر الاستخدام والأبعاد عند الاستفسار.",
+    "cover": "/profile/cms/d0e69e59-1a80-4cc1-a1e6-fb60f6c4f06e.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/d0e69e59-1a80-4cc1-a1e6-fb60f6c4f06e.png",
+        "caption": "حاويات تدوير مخلفات الطعام — 1",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 83,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/e4291059-9cbe-44f5-8458-376e387b782f.png",
+        "caption": "حاويات تدوير مخلفات الطعام — 2",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 84,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/9ae8a563-bdb2-4de9-9490-a0ffd9c32479.png",
+        "caption": "حاويات تدوير مخلفات الطعام — 3",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 86,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "kitchen-cabinets",
+    "category": "kitchen-cabinets",
+    "title": "مطابخ الفولاذ المقاوم للصدأ",
+    "summary": "خزائن مطبخ وتوزيع تخزين يناسب المساحة المتاحة.",
+    "body": "خزائن مطبخ وتوزيع تخزين يناسب المساحة المتاحة.\n\nتوضح الصور المقدمة من العميل المظهر والاستخدامات. تخضع درجات المواد والأبعاد والتركيب والتشطيبات لمراجعة المشروع. شارك الرسوم والاستخدام والكمية المتوقعة لمناقشة التصنيع.",
+    "cover": "/profile/cms/6aeee202-a8ca-4373-b020-646cd0b51cb8.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/6aeee202-a8ca-4373-b020-646cd0b51cb8.png",
+        "caption": "مطابخ الفولاذ المقاوم للصدأ — 1",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/2d70df04-33f3-4325-b9a7-7f26c66c98d0.png",
+        "caption": "مطابخ الفولاذ المقاوم للصدأ — 2",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/872a9299-4a71-44f1-bf98-a24176c8a78d.png",
+        "caption": "مطابخ الفولاذ المقاوم للصدأ — 3",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "floor-drains",
+    "category": "floor-drains",
+    "title": "مصارف الأرضيات",
+    "summary": "مكونات صرف خطية تُخطط وفق تشطيب الأرضية وموضع الصرف.",
+    "body": "مكونات صرف خطية تُخطط وفق تشطيب الأرضية وموضع الصرف.\n\nتوضح الصور المقدمة من العميل المظهر والاستخدامات. تخضع درجات المواد والأبعاد والتركيب والتشطيبات لمراجعة المشروع. شارك الرسوم والاستخدام والكمية المتوقعة لمناقشة التصنيع.",
+    "cover": "/profile/cms/d1a76e5c-0b17-4c9f-a1bf-d36374b70013.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/d1a76e5c-0b17-4c9f-a1bf-d36374b70013.png",
+        "caption": "مصارف الأرضيات — 1",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/965708fa-de01-4cc4-9aa1-86aa3b2e0378.png",
+        "caption": "مصارف الأرضيات — 2",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "wall-niches",
+    "category": "wall-niches",
+    "title": "تجاويف الجدران",
+    "summary": "تخزين غائر يتناسب مع أبعاد الجدار واحتياجات الأرفف.",
+    "body": "تخزين غائر يتناسب مع أبعاد الجدار واحتياجات الأرفف.\n\nتوضح الصور المقدمة من العميل المظهر والاستخدامات. تخضع درجات المواد والأبعاد والتركيب والتشطيبات لمراجعة المشروع. شارك الرسوم والاستخدام والكمية المتوقعة لمناقشة التصنيع.",
+    "cover": "/profile/cms/1e7710d3-7226-4852-9ff2-311f8a4d1a15.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/1e7710d3-7226-4852-9ff2-311f8a4d1a15.png",
+        "caption": "تجاويف الجدران — 1",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/b90bb1ae-4231-4266-8776-4f7da50fc4a4.png",
+        "caption": "تجاويف الجدران — 2",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "mirror-frames",
+    "category": "mirror-frames",
+    "title": "إطارات مرايا الحمام",
+    "summary": "إطارات مرايا معدنية بأبعاد وتشطيبات حسب المشروع.",
+    "body": "إطارات مرايا معدنية بأبعاد وتشطيبات حسب المشروع.\n\nتوضح الصور المقدمة من العميل المظهر والاستخدامات. تخضع درجات المواد والأبعاد والتركيب والتشطيبات لمراجعة المشروع. شارك الرسوم والاستخدام والكمية المتوقعة لمناقشة التصنيع.",
+    "cover": "/profile/cms/5fc96af2-69d4-4ce1-99c5-4d9838f16b3f.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/5fc96af2-69d4-4ce1-99c5-4d9838f16b3f.png",
+        "caption": "إطارات مرايا الحمام — 1",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/9b0340c1-845b-45ca-9889-e1b1af9cdc66.png",
+        "caption": "إطارات مرايا الحمام — 2",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "lighting-profiles",
+    "category": "lighting-profiles",
+    "title": "مقاطع الإضاءة",
+    "summary": "مقاطع معدنية للإضاءة تُناقش وفق المقطع ومتطلبات التركيب.",
+    "body": "مقاطع معدنية للإضاءة تُناقش وفق المقطع ومتطلبات التركيب.\n\nتوضح الصور المقدمة من العميل المظهر والاستخدامات. تخضع درجات المواد والأبعاد والتركيب والتشطيبات لمراجعة المشروع. شارك الرسوم والاستخدام والكمية المتوقعة لمناقشة التصنيع.",
+    "cover": "/profile/cms/a1c31d42-0d5a-4aa8-8a67-a73e8426ef86.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/a1c31d42-0d5a-4aa8-8a67-a73e8426ef86.png",
+        "caption": "مقاطع الإضاءة",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "metal-doors",
+    "category": "metal-doors",
+    "title": "أبواب وإطارات معدنية",
+    "summary": "ألواح أبواب وإطارات وتكوينات منزلقة لمختلف الفتحات.",
+    "body": "ألواح أبواب وإطارات وتكوينات منزلقة لمختلف الفتحات.\n\nتوضح الصور المقدمة من العميل المظهر والاستخدامات. تخضع درجات المواد والأبعاد والتركيب والتشطيبات لمراجعة المشروع. شارك الرسوم والاستخدام والكمية المتوقعة لمناقشة التصنيع.",
+    "cover": "/profile/cms/8a6d32b1-08de-465c-882b-8150e5542ffe.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/8a6d32b1-08de-465c-882b-8150e5542ffe.png",
+        "caption": "أبواب وإطارات معدنية — 1",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/ba896233-65f9-4120-ad59-531410ddace0.png",
+        "caption": "أبواب وإطارات معدنية — 2",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/25be2ff8-80ed-41b5-8d40-2dcc62faee5f.png",
+        "caption": "أبواب وإطارات معدنية — 3",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/5b6ef19a-104c-4dde-85b0-eedb278e662e.png",
+        "caption": "أبواب وإطارات معدنية — 4",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/aa57e114-492b-42c8-a575-8aad609306ef.png",
+        "caption": "أبواب وإطارات معدنية — 5",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "ar",
+    "slug": "decorative-trims",
+    "category": "decorative-trims",
+    "title": "شرائح الزينة",
+    "summary": "مقاطع معدنية للحواف المعمارية والتفاصيل الزخرفية.",
+    "body": "مقاطع معدنية للحواف المعمارية والتفاصيل الزخرفية.\n\nتوضح الصور المقدمة من العميل المظهر والاستخدامات. تخضع درجات المواد والأبعاد والتركيب والتشطيبات لمراجعة المشروع. شارك الرسوم والاستخدام والكمية المتوقعة لمناقشة التصنيع.",
+    "cover": "/profile/cms/14a0650d-aa17-4e98-b888-82f7538a3dde.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/14a0650d-aa17-4e98-b888-82f7538a3dde.png",
+        "caption": "شرائح الزينة",
+        "source": "مواد مقدمة من العميل",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "case",
+    "locale": "hi",
+    "slug": "frame-handle-finish-coordination",
+    "category": null,
+    "title": "सुसंगत रूप: फ़्रेम, हैंडल और दिखाई देने वाली फ़िनिश",
+    "summary": "रेखाओं की दिशा, हार्डवेयर की जगह और सतह का रूप काँच तथा धातु को अलग तरीकों से जोड़ते हैं।",
+    "body": "पूरी रूपरेखा के अलावा फ़्रेम, हैंडल और क्षैतिज हिस्से भी देखें। दो तस्वीरों में अलग संयोजन हैं: कॉर्नर संरचना के साथ खड़ी रेखाएँ और हैंडल, तथा सीधे ओपनिंग में स्पष्ट क्षैतिज रेखा। दोनों अपेक्षित रूप पर बातचीत के ठोस आधार हैं।\n\nहैंडल को अकेले चुनने के बजाय फ़्रेम के साथ देखें। रेखा की दिशा, दिखने वाली मोटाई और स्थान की तुलना करके उपयोग और आसपास की जगह पर चर्चा करें। संबंधों को साथ देखने से अपेक्षित परिणाम अधिक स्पष्ट होता है।\n\nफ़िनिश पर अलग बातचीत ज़रूरी है। तस्वीर में धातु का गर्म रंग प्रकाश और फ़ोटोग्राफ़ी से प्रभावित होता है; केवल स्क्रीन से सटीक रंग या फ़िनिश प्रक्रिया तय नहीं की जा सकती। भौतिक सैंपल से रंग, चमक और बनावट तय करके फ़्रेम, हैंडल और अन्य खुले हिस्से साथ जाँचे जा सकते हैं।\n\nनिर्माण चर्चा के लिए दिखाई देने वाली सतहें, जोड़ और संबंधित हिस्से ड्रॉइंग पर चिह्नित करें। कौन-सी रेखाएँ मिलनी चाहिए और किस विवरण का सैंपल चाहिए, यह तय करें। इससे «बारीकी» की सामान्य अपेक्षा जाँच योग्य बिंदुओं में बदलती है।\n\nचित्र ग्राहक के निर्माण उदाहरण भाग से हैं और मूल निशान बनाए रखे गए हैं। लेख दिखाई देने वाले विवरण पर है; रंग, लेबल या रूप को पुष्टि किए विनिर्देश या प्रक्रिया का वादा नहीं माना गया है।",
+    "cover": "/profile/cms/cfb729cc-6f0e-4534-860f-f2b3ac58d5de.png",
+    "status": "published",
+    "publishedAt": "2026-12-04 09:50:51",
+    "gallery": [
+      {
+        "url": "/profile/cms/cfb729cc-6f0e-4534-860f-f2b3ac58d5de.png",
+        "caption": "सुसंगत रूप: फ़्रेम, हैंडल और दिखाई देने वाली फ़िनिश — 1",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/482350a8-f1c2-4a2f-852b-aa9f9c417cea.png",
+        "caption": "सुसंगत रूप: फ़्रेम, हैंडल और दिखाई देने वाली फ़िनिश — 2",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "case",
+    "locale": "hi",
+    "slug": "corner-enclosure-profile-connections",
+    "category": null,
+    "title": "कोनों को जोड़ना: प्रोफ़ाइल और जंक्शन का विवरण",
+    "summary": "दो कॉर्नर केबिन सैंपल कस्टम निर्माण से पहले ऊपर की रूपरेखा, खड़े जोड़ और निचले किनारों पर चर्चा का आधार हैं।",
+    "body": "सीधे पार्टिशन से कॉर्नर केबिन पर आने पर ध्यान देने वाली बातें बदलती हैं। इन सैंपल में कई काँच के हिस्से धातु के फ़्रेम से जुड़े हैं। ऊपर की रूपरेखा जगह के साथ मुड़ती है और खड़ी प्रोफ़ाइल अलग सतहों को जोड़ती है। सरल रूप में भी कई अलग जंक्शन हो सकते हैं।\n\nप्लान से शुरू करें: घिरा क्षेत्र, प्रवेश, दीवार से लगने वाले हिस्से और स्वतंत्र जोड़ तय करें। इनके संबंध चित्रित करने से हर प्रोफ़ाइल के साथ जुड़े काँच और पुर्जे स्पष्ट होते हैं और अलग दृष्टिकोण मिलाए जा सकते हैं।\n\nफिर ऊपर, खड़े कोनों और निचले किनारों पर चर्चा करें। ऊपर की रेखा कैसी होगी, कोने का जोड़ कैसे दिखेगा और नीचे का हिस्सा साइट से कैसे जुड़ेगा? तस्वीर इन सवालों को उठाती है, लेकिन पुष्टि किए कोण, जोड़ और माप वाले ड्रॉइंग की जगह नहीं लेती।\n\nटिप्पणी वाले स्केच, क्रमांकित पुर्जों की सूची और सैंपल से तय करें कि क्या बनाना है, कौन-सी फिटिंग साथ चाहिए और कौन-सी दिखाई देने वाली सतहें साथ जाँचनी हैं। पहले जोड़ स्पष्ट करना साझा समझ में मदद करता है।\n\nचित्र ग्राहक के निर्माण उदाहरण भाग से हैं। लेख दिखाई देने वाली संरचना और आवश्यकताओं तक सीमित है; तस्वीरों से भार क्षमता, जलरोधक स्तर या निर्माण टॉलरेंस नहीं निकाले गए हैं।",
+    "cover": "/profile/cms/c4c177b7-f886-47dd-be15-21d094a725d6.png",
+    "status": "published",
+    "publishedAt": "2026-12-04 09:50:51",
+    "gallery": [
+      {
+        "url": "/profile/cms/c4c177b7-f886-47dd-be15-21d094a725d6.png",
+        "caption": "कोनों को जोड़ना: प्रोफ़ाइल और जंक्शन का विवरण — 1",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/1db9a581-e40f-4de4-bdda-0627b33ceee2.png",
+        "caption": "कोनों को जोड़ना: प्रोफ़ाइल और जंक्शन का विवरण — 2",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "case",
+    "locale": "hi",
+    "slug": "shower-enclosure-opening-and-frame",
+    "category": null,
+    "title": "फ़्रेम से शुरुआत: शावर केबिन को ओपनिंग के अनुरूप बनाना",
+    "summary": "सीधी व्यवस्था वाले शोरूम सैंपल फ़्रेम, काँच और ओपनिंग के संबंध से पुर्जों के फिट को समझाते हैं।",
+    "body": "शावर केबिन की रूपरेखा अक्सर फ़्रेम की कुछ रेखाओं से बनती है। दस्तावेज़ के इन दो सैंपल में काँच और खड़ी प्रोफ़ाइल सीधी व्यवस्था में हैं, जिससे दीवार और फ़र्श के साथ उनका संबंध समझ आता है।\n\nनिर्माण से पहले जगह स्पष्ट करें: ओपनिंग का माप, आसपास की दीवारें, आने-जाने की जगह और दरवाज़े के खुलने का तरीका। तस्वीर रूप समझा सकती है, लेकिन माप और जोड़ की पुष्टि अलग करनी होती है।\n\nफिर पुर्जों पर चर्चा करें: फ़्रेम काँच से कैसे जुड़ेगा, कौन-सा हिस्सा स्थिर या चलने वाला है और हैंडल कहाँ होगा। ये बातें केवल «पतला» या «सरल» कहने से अधिक उपयोगी हैं। ड्रॉइंग और सैंपल कस्टम प्रोफ़ाइल व फिटिंग तय करने में भी मदद करते हैं।\n\nHUAMEILUN के दस्तावेज़ शावर हार्डवेयर से स्टेनलेस स्टील प्रोफ़ाइल और शीट मेटल तक विकास बताते हैं। पुर्जों के फिट पर ध्यान देकर रूप, संरचना और असेंबली एक आवश्यकता से जोड़े जा सकते हैं।\n\nतस्वीरें ग्राहक के दस्तावेज़ के निर्माण उदाहरण भाग से हैं। सामग्री, माप, खुलने का तरीका और इंस्टॉलेशन विवरण प्रोजेक्ट के अनुसार तय होंगे; किसी विशिष्ट पूरे हो चुके इंस्टॉलेशन का दावा नहीं है।",
+    "cover": "/profile/cms/c6abdbc4-21de-4f49-a45f-f5759dc0ea88.png",
+    "status": "published",
+    "publishedAt": "2026-12-04 09:50:51",
+    "gallery": [
+      {
+        "url": "/profile/cms/c6abdbc4-21de-4f49-a45f-f5759dc0ea88.png",
+        "caption": "फ़्रेम से शुरुआत: शावर केबिन को ओपनिंग के अनुरूप बनाना — 1",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/0de7df39-e235-4a0f-b0c1-933e68c2bc44.png",
+        "caption": "फ़्रेम से शुरुआत: शावर केबिन को ओपनिंग के अनुरूप बनाना — 2",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "locale": "hi",
+    "slug": "from-hardware-to-sheet-metal",
+    "category": null,
+    "title": "हार्डवेयर से व्यापक शीट मेटल उपयोग तक",
+    "summary": "2017 में HUAMEILUN की स्थापना और 2023 में घरेलू धातु उत्पादन के विस्तार की यात्रा।",
+    "body": "HUAMEILUN की स्थापना 2017 में फ़ोशान, गुआंगडोंग में शावर हार्डवेयर से हुई। छोटे हिस्सों में भी सामग्री, आकार, सतह और असेंबली का तालमेल ज़रूरी है। इस काम से मिला अनुभव उत्पादों का दायरा बढ़ाने का आधार बना।\n\nग्राहकों की आवश्यकताओं और उद्योग के विकास के साथ कंपनी स्टेनलेस स्टील प्रोफ़ाइल में आगे बढ़ी। अपने हार्डवेयर के सहयोग से शीट मेटल निर्माण मुख्य व्यवसाय बना। घरेलू और व्यावसायिक उपयोग अलग हैं, लेकिन संरचना, माप और पुर्जों के फिट पर ध्यान दोनों को जोड़ता है।\n\n2023 में घरेलू धातु उत्पादों का विस्तार करके वैश्विक ग्राहकों के लिए संपूर्ण उत्पादन लाइन स्थापित की गई। उत्पाद की आवश्यकता को डिज़ाइन, सैंपल, कटिंग, निर्माण और असेंबली से जोड़ना कंपनी की कहानी का अहम हिस्सा है।\n\nविकास में अनुभव साझा करना भी शामिल है। HUAMEILUN उद्योग के साथ सामग्री और निर्माण का ज्ञान साझा कर सहयोग से सीखना चाहता है। साथ का विषय-चित्र हार्डवेयर, प्रोफ़ाइल और आकार दिए हिस्सों को जोड़कर इस विकास को दर्शाता है।",
+    "cover": "/profile/cms/f3929413-2d35-463d-a5f2-599beddd3ba4.png",
+    "status": "published",
+    "publishedAt": "2026-12-03 17:47:29",
+    "gallery": [
+      {
+        "url": "/profile/cms/f3929413-2d35-463d-a5f2-599beddd3ba4.png",
+        "caption": "हार्डवेयर से व्यापक शीट मेटल उपयोग तक",
+        "source": "प्रोफ़ाइल और शीट मेटल उपयोग का विषय-चित्र",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "locale": "hi",
+    "slug": "factory-scale-and-teamwork",
+    "category": null,
+    "title": "8,000 वर्ग मीटर के पीछे: लोग और प्रक्रियाएँ",
+    "summary": "परिसर और टीम की जानकारी HUAMEILUN में डिज़ाइन, निर्माण और असेंबली को जोड़ने वाले आधार को समझाती है।",
+    "body": "कंपनी के दस्तावेज़ों में फ़ोशान, गुआंगडोंग में 8,000 वर्ग मीटर का परिसर और 86 कर्मचारी बताए गए हैं, जिनमें 11 तकनीकी कर्मचारी हैं। ये आँकड़े आकार बताते हैं; अलग-अलग कामों और उत्पादन चरणों का सहयोग इस आधार को उपयोगी बनाता है।\n\nशीट मेटल उत्पाद डिज़ाइन, सैंपल, शीट की तैयारी, निर्माण और असेंबली से गुज़रता है। उपयोग, संरचना और माप पर शुरुआती बातचीत सामग्री और प्रक्रिया चुनने में मदद करती है। निर्माण में बारीकियों की जाँच भी पुर्जों के फिट से जुड़ी है। स्थान, उपकरण और लोगों को एक ही आवश्यकता के अनुसार काम करना होता है।\n\nHUAMEILUN घरेलू और व्यावसायिक उपयोग के लिए स्टेनलेस स्टील, गैल्वनाइज़्ड शीट और लोहे पर काम करता है। हम ग्राहक की ज़रूरत स्पष्ट करके संरचना और फिट की आवश्यकताओं को अलग पुर्जों में उतारते हैं और असेंबली से जोड़ते हैं।\n\nतस्वीर में रैक, धातु के हिस्से और कार्यशाला का रास्ता दिखता है। भंडारण सामग्री लेने और प्रक्रियाओं के बीच ले जाने में सहायक है। निर्माता को समझना उसके आकार के साथ लोगों और प्रक्रियाओं के संबंध को समझना भी है।",
+    "cover": "/profile/cms/cbeeaf6d-10f9-4627-bc65-56e8a2b32d14.png",
+    "status": "published",
+    "publishedAt": "2026-12-03 17:47:29",
+    "gallery": [
+      {
+        "url": "/profile/cms/cbeeaf6d-10f9-4627-bc65-56e8a2b32d14.png",
+        "caption": "8,000 वर्ग मीटर के पीछे: लोग और प्रक्रियाएँ",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "locale": "hi",
+    "slug": "people-behind-manufacturing",
+    "category": null,
+    "title": "निर्माण के पीछे के लोग",
+    "summary": "टीम की पुरानी तस्वीर निर्माण के पीछे मौजूद लोगों, संबंधों और साझा उम्मीदों की झलक देती है।",
+    "body": "लाल लिफ़ाफ़े और सहज मुस्कान इस टीम तस्वीर में ध्यान खींचते हैं। यह मशीन की क्षमता या किसी उत्पाद का विवरण नहीं दिखाती, बल्कि साथ खड़े सहकर्मियों का एक पल संजोती है। लोगों के आपसी संबंध भी किसी निर्माता की कहानी का हिस्सा हैं।\n\nHUAMEILUN ने शावर हार्डवेयर से शुरुआत करके सामग्री, आकार देने और पुर्जों के फिट का अनुभव अर्जित किया। आवश्यकताएँ समझने से लेकर निर्माण और असेंबली तक लोग संवाद करते हैं, निर्णय लेते हैं और काम आगे बढ़ाते हैं। स्पष्ट हैंडओवर और बारीकियों की जाँच उत्पाद की आवश्यकताओं को व्यवहार में उतारने में सहायक हैं।\n\nसावधानीपूर्ण निर्माण, एकसमान गुणवत्ता, उपयुक्त फिट और ईमानदार साझेदारी हमारे सहयोग की दिशा हैं। उत्पादों और प्रक्रियाओं के साथ हम उन्हें पूरा करने वाले सहकर्मियों को भी महत्व देते हैं।\n\nयह तस्वीर ऐतिहासिक सामग्री के रूप में सुरक्षित है; दिए गए दस्तावेज़ों में इसकी तारीख़ नहीं बताई गई है। यह निर्माण के मानवीय पक्ष की एक झलक है।",
+    "cover": "/profile/cms/10204eb8-9a0c-4a45-91b4-f91b923cccd5.png",
+    "status": "published",
+    "publishedAt": "2026-12-03 17:47:29",
+    "gallery": [
+      {
+        "url": "/profile/cms/10204eb8-9a0c-4a45-91b4-f91b923cccd5.png",
+        "caption": "निर्माण के पीछे के लोग",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "shower-rooms",
+    "category": "shower-rooms",
+    "title": "शावर केबिन",
+    "summary": "घरेलू शीट मेटल श्रेणी",
+    "body": "यह पृष्ठ एक उत्पाद श्रेणी प्रस्तुत करता है। मॉडल, सामग्री, माप और फ़िनिश बाद में जोड़े जाएँगे। पूछताछ करते समय उपयोग और माप बताएँ।",
+    "cover": "/profile/cms/46c78151-90f3-49d7-a7b0-99545e821797.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/46c78151-90f3-49d7-a7b0-99545e821797.png",
+        "caption": "शावर केबिन — 1",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/b9ed89a7-1d9c-4547-a7c8-802e0a893927.png",
+        "caption": "शावर केबिन — 2",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "wardrobes",
+    "category": "wardrobes",
+    "title": "वार्डरोब",
+    "summary": "घरेलू शीट मेटल श्रेणी",
+    "body": "यह पृष्ठ एक उत्पाद श्रेणी प्रस्तुत करता है। मॉडल, सामग्री, माप और फ़िनिश बाद में जोड़े जाएँगे। पूछताछ करते समय उपयोग और माप बताएँ।",
+    "cover": "",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": []
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "wine-cabinets",
+    "category": "wine-cabinets",
+    "title": "वाइन कैबिनेट",
+    "summary": "घरेलू शीट मेटल श्रेणी",
+    "body": "यह पृष्ठ एक उत्पाद श्रेणी प्रस्तुत करता है। मॉडल, सामग्री, माप और फ़िनिश बाद में जोड़े जाएँगे। पूछताछ करते समय उपयोग और माप बताएँ।",
+    "cover": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+        "caption": "वाइन कैबिनेट — 1",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 31,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/094add1a-3ad4-4c62-be80-c602ddb42205.png",
+        "caption": "वाइन कैबिनेट — 2",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 32,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "bookcases",
+    "category": "bookcases",
+    "title": "बुककेस",
+    "summary": "घरेलू शीट मेटल श्रेणी",
+    "body": "यह पृष्ठ एक उत्पाद श्रेणी प्रस्तुत करता है। मॉडल, सामग्री, माप और फ़िनिश बाद में जोड़े जाएँगे। पूछताछ करते समय उपयोग और माप बताएँ।",
+    "cover": "",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": []
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "outdoor-kitchens",
+    "category": "outdoor-kitchens",
+    "title": "आउटडोर किचन",
+    "summary": "घरेलू शीट मेटल श्रेणी",
+    "body": "यह पृष्ठ एक उत्पाद श्रेणी प्रस्तुत करता है। मॉडल, सामग्री, माप और फ़िनिश बाद में जोड़े जाएँगे। पूछताछ करते समय उपयोग और माप बताएँ। आउटडोर किचन में मानक मॉड्यूलर कैबिनेट यूनिट उपयोग होती हैं।",
+    "cover": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+        "caption": "आउटडोर किचन — 1",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 31,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/094add1a-3ad4-4c62-be80-c602ddb42205.png",
+        "caption": "आउटडोर किचन — 2",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 32,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/7e504797-2178-423f-832f-d32b702fab90.png",
+        "caption": "आउटडोर किचन — 3",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 33,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/495c7610-cffe-4df7-8f7d-57ac98252777.png",
+        "caption": "आउटडोर किचन — 4",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 13,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/ced7b7d4-37c3-4b52-8fd9-10237afd37e2.png",
+        "caption": "आउटडोर किचन — 5",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 25,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "display-stands",
+    "category": "display-stands",
+    "title": "डिस्प्ले स्टैंड",
+    "summary": "व्यावसायिक शीट मेटल श्रेणी",
+    "body": "यह पृष्ठ एक उत्पाद श्रेणी प्रस्तुत करता है। मॉडल, सामग्री, माप और फ़िनिश बाद में जोड़े जाएँगे। पूछताछ करते समय उपयोग और माप बताएँ।",
+    "cover": "/profile/cms/b2b319db-0288-4dbe-a7a6-c0a4b6b894bd.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/b2b319db-0288-4dbe-a7a6-c0a4b6b894bd.png",
+        "caption": "डिस्प्ले स्टैंड — 1",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 11,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/19bfcdfc-d1d2-4574-9beb-becb9d83e603.png",
+        "caption": "डिस्प्ले स्टैंड — 2",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 14,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/1bdca6a6-6178-4993-b6b4-f2e44650e312.png",
+        "caption": "डिस्प्ले स्टैंड — 3",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 17,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/779ed6fe-6f6c-4aee-8a21-0efafa30238c.png",
+        "caption": "डिस्प्ले स्टैंड — 4",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 24,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/86466c49-84c2-4ebd-a0a1-50fef40c6e96.png",
+        "caption": "डिस्प्ले स्टैंड — 5",
+        "source": "前沿-北曲星产品手册.pdf",
+        "sourcePage": 34,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "signage",
+    "category": "signage",
+    "title": "साइनबोर्ड",
+    "summary": "व्यावसायिक शीट मेटल श्रेणी",
+    "body": "यह पृष्ठ एक उत्पाद श्रेणी प्रस्तुत करता है। मॉडल, सामग्री, माप और फ़िनिश बाद में जोड़े जाएँगे। पूछताछ करते समय उपयोग और माप बताएँ।",
+    "cover": "/profile/cms/2c24f069-bcee-4f30-80e9-d2dd2fe6732e.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/2c24f069-bcee-4f30-80e9-d2dd2fe6732e.png",
+        "caption": "साइनबोर्ड — 1",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/28351cf4-54aa-4a61-96bf-43f4bd92ae13.png",
+        "caption": "साइनबोर्ड — 2",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 49,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/fd410343-a928-4339-95d1-09ec4578ff77.png",
+        "caption": "साइनबोर्ड — 3",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 13,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/139ff9cf-6f23-4ee8-a0b3-1decd76e5d41.png",
+        "caption": "साइनबोर्ड — 4",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 21,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/4b0fd48f-95c1-4425-b7ac-6bd39263c774.png",
+        "caption": "साइनबोर्ड — 5",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 26,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/1b3cc3ce-ba3d-411b-9bfd-192bbdb41656.png",
+        "caption": "साइनबोर्ड — 6",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 31,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/471d21a1-665c-40ba-aa60-06d4840b9893.png",
+        "caption": "साइनबोर्ड — 7",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 55,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "shelving",
+    "category": "shelving",
+    "title": "रैक",
+    "summary": "व्यावसायिक शीट मेटल श्रेणी",
+    "body": "यह पृष्ठ एक उत्पाद श्रेणी प्रस्तुत करता है। मॉडल, सामग्री, माप और फ़िनिश बाद में जोड़े जाएँगे। पूछताछ करते समय उपयोग और माप बताएँ।",
+    "cover": "",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": []
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "commercial-cabinets",
+    "category": "commercial-cabinets",
+    "title": "व्यावसायिक कैबिनेट",
+    "summary": "व्यावसायिक शीट मेटल श्रेणी",
+    "body": "यह पृष्ठ एक उत्पाद श्रेणी प्रस्तुत करता है। मॉडल, सामग्री, माप और फ़िनिश बाद में जोड़े जाएँगे। पूछताछ करते समय उपयोग और माप बताएँ।",
+    "cover": "/profile/cms/f3f13a28-7fa6-4fd2-8e33-e11cd859d475.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/f3f13a28-7fa6-4fd2-8e33-e11cd859d475.png",
+        "caption": "व्यावसायिक कैबिनेट — 1",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/094add1a-3ad4-4c62-be80-c602ddb42205.png",
+        "caption": "व्यावसायिक कैबिनेट — 2",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 32,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/bdfd9e69-c202-4ffd-934c-12d073db5240.png",
+        "caption": "व्यावसायिक कैबिनेट — 3",
+        "source": "Outdoor and Kitchen Modern Furniture Product Catalog Booklet（1）.pdf",
+        "sourcePage": 31,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "recycling-bins",
+    "category": "recycling-bins",
+    "title": "खाद्य अपशिष्ट रीसाइक्लिंग डिब्बे",
+    "summary": "व्यावसायिक शीट मेटल श्रेणी",
+    "body": "यह पृष्ठ एक उत्पाद श्रेणी प्रस्तुत करता है। मॉडल, सामग्री, माप और फ़िनिश बाद में जोड़े जाएँगे। पूछताछ करते समय उपयोग और माप बताएँ।",
+    "cover": "/profile/cms/d0e69e59-1a80-4cc1-a1e6-fb60f6c4f06e.png",
+    "status": "published",
+    "publishedAt": "2026-11-26 14:40:35",
+    "gallery": [
+      {
+        "url": "/profile/cms/d0e69e59-1a80-4cc1-a1e6-fb60f6c4f06e.png",
+        "caption": "खाद्य अपशिष्ट रीसाइक्लिंग डिब्बे — 1",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 83,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/e4291059-9cbe-44f5-8458-376e387b782f.png",
+        "caption": "खाद्य अपशिष्ट रीसाइक्लिंग डिब्बे — 2",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 84,
+        "reference": true
+      },
+      {
+        "url": "/profile/cms/9ae8a563-bdb2-4de9-9490-a0ffd9c32479.png",
+        "caption": "खाद्य अपशिष्ट रीसाइक्लिंग डिब्बे — 3",
+        "source": "前沿-环艺产品手册.pdf",
+        "sourcePage": 86,
+        "reference": true
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "kitchen-cabinets",
+    "category": "kitchen-cabinets",
+    "title": "स्टेनलेस स्टील किचन",
+    "summary": "उपलब्ध जगह के अनुरूप किचन कैबिनेट और भंडारण व्यवस्था।",
+    "body": "उपलब्ध जगह के अनुरूप किचन कैबिनेट और भंडारण व्यवस्था।\n\nग्राहक द्वारा दी तस्वीरें उत्पाद का रूप और उपयोग दिखाती हैं। सामग्री का ग्रेड, माप, इंस्टॉलेशन और फ़िनिश प्रोजेक्ट के अनुसार तय होंगे। निर्माण पर चर्चा के लिए ड्रॉइंग, उपयोग और अपेक्षित मात्रा साझा करें।",
+    "cover": "/profile/cms/6aeee202-a8ca-4373-b020-646cd0b51cb8.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/6aeee202-a8ca-4373-b020-646cd0b51cb8.png",
+        "caption": "स्टेनलेस स्टील किचन — 1",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/2d70df04-33f3-4325-b9a7-7f26c66c98d0.png",
+        "caption": "स्टेनलेस स्टील किचन — 2",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/872a9299-4a71-44f1-bf98-a24176c8a78d.png",
+        "caption": "स्टेनलेस स्टील किचन — 3",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "floor-drains",
+    "category": "floor-drains",
+    "title": "फ़्लोर ड्रेन",
+    "summary": "फ़र्श की फ़िनिश और निकास स्थान के अनुसार लीनियर ड्रेनेज पुर्जे।",
+    "body": "फ़र्श की फ़िनिश और निकास स्थान के अनुसार लीनियर ड्रेनेज पुर्जे।\n\nग्राहक द्वारा दी तस्वीरें उत्पाद का रूप और उपयोग दिखाती हैं। सामग्री का ग्रेड, माप, इंस्टॉलेशन और फ़िनिश प्रोजेक्ट के अनुसार तय होंगे। निर्माण पर चर्चा के लिए ड्रॉइंग, उपयोग और अपेक्षित मात्रा साझा करें।",
+    "cover": "/profile/cms/d1a76e5c-0b17-4c9f-a1bf-d36374b70013.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/d1a76e5c-0b17-4c9f-a1bf-d36374b70013.png",
+        "caption": "फ़्लोर ड्रेन — 1",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/965708fa-de01-4cc4-9aa1-86aa3b2e0378.png",
+        "caption": "फ़्लोर ड्रेन — 2",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "wall-niches",
+    "category": "wall-niches",
+    "title": "दीवार के निच",
+    "summary": "दीवार के माप और शेल्फ की ज़रूरत के अनुसार दीवार में धँसा भंडारण।",
+    "body": "दीवार के माप और शेल्फ की ज़रूरत के अनुसार दीवार में धँसा भंडारण।\n\nग्राहक द्वारा दी तस्वीरें उत्पाद का रूप और उपयोग दिखाती हैं। सामग्री का ग्रेड, माप, इंस्टॉलेशन और फ़िनिश प्रोजेक्ट के अनुसार तय होंगे। निर्माण पर चर्चा के लिए ड्रॉइंग, उपयोग और अपेक्षित मात्रा साझा करें।",
+    "cover": "/profile/cms/1e7710d3-7226-4852-9ff2-311f8a4d1a15.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/1e7710d3-7226-4852-9ff2-311f8a4d1a15.png",
+        "caption": "दीवार के निच — 1",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/b90bb1ae-4231-4266-8776-4f7da50fc4a4.png",
+        "caption": "दीवार के निच — 2",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "mirror-frames",
+    "category": "mirror-frames",
+    "title": "बाथरूम मिरर फ़्रेम",
+    "summary": "प्रोजेक्ट के माप और फ़िनिश के अनुसार धातु मिरर फ़्रेम।",
+    "body": "प्रोजेक्ट के माप और फ़िनिश के अनुसार धातु मिरर फ़्रेम।\n\nग्राहक द्वारा दी तस्वीरें उत्पाद का रूप और उपयोग दिखाती हैं। सामग्री का ग्रेड, माप, इंस्टॉलेशन और फ़िनिश प्रोजेक्ट के अनुसार तय होंगे। निर्माण पर चर्चा के लिए ड्रॉइंग, उपयोग और अपेक्षित मात्रा साझा करें।",
+    "cover": "/profile/cms/5fc96af2-69d4-4ce1-99c5-4d9838f16b3f.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/5fc96af2-69d4-4ce1-99c5-4d9838f16b3f.png",
+        "caption": "बाथरूम मिरर फ़्रेम — 1",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/9b0340c1-845b-45ca-9889-e1b1af9cdc66.png",
+        "caption": "बाथरूम मिरर फ़्रेम — 2",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "lighting-profiles",
+    "category": "lighting-profiles",
+    "title": "लाइटिंग प्रोफ़ाइल",
+    "summary": "सेक्शन और लगाने की आवश्यकताओं के अनुसार लाइटिंग की धातु प्रोफ़ाइल।",
+    "body": "सेक्शन और लगाने की आवश्यकताओं के अनुसार लाइटिंग की धातु प्रोफ़ाइल।\n\nग्राहक द्वारा दी तस्वीरें उत्पाद का रूप और उपयोग दिखाती हैं। सामग्री का ग्रेड, माप, इंस्टॉलेशन और फ़िनिश प्रोजेक्ट के अनुसार तय होंगे। निर्माण पर चर्चा के लिए ड्रॉइंग, उपयोग और अपेक्षित मात्रा साझा करें।",
+    "cover": "/profile/cms/a1c31d42-0d5a-4aa8-8a67-a73e8426ef86.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/a1c31d42-0d5a-4aa8-8a67-a73e8426ef86.png",
+        "caption": "लाइटिंग प्रोफ़ाइल",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "metal-doors",
+    "category": "metal-doors",
+    "title": "धातु के दरवाज़े और फ़्रेम",
+    "summary": "अलग ओपनिंग के लिए डोर पैनल, फ़्रेम और स्लाइडिंग व्यवस्था।",
+    "body": "अलग ओपनिंग के लिए डोर पैनल, फ़्रेम और स्लाइडिंग व्यवस्था।\n\nग्राहक द्वारा दी तस्वीरें उत्पाद का रूप और उपयोग दिखाती हैं। सामग्री का ग्रेड, माप, इंस्टॉलेशन और फ़िनिश प्रोजेक्ट के अनुसार तय होंगे। निर्माण पर चर्चा के लिए ड्रॉइंग, उपयोग और अपेक्षित मात्रा साझा करें।",
+    "cover": "/profile/cms/8a6d32b1-08de-465c-882b-8150e5542ffe.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/8a6d32b1-08de-465c-882b-8150e5542ffe.png",
+        "caption": "धातु के दरवाज़े और फ़्रेम — 1",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/ba896233-65f9-4120-ad59-531410ddace0.png",
+        "caption": "धातु के दरवाज़े और फ़्रेम — 2",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/25be2ff8-80ed-41b5-8d40-2dcc62faee5f.png",
+        "caption": "धातु के दरवाज़े और फ़्रेम — 3",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/5b6ef19a-104c-4dde-85b0-eedb278e662e.png",
+        "caption": "धातु के दरवाज़े और फ़्रेम — 4",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      },
+      {
+        "url": "/profile/cms/aa57e114-492b-42c8-a575-8aad609306ef.png",
+        "caption": "धातु के दरवाज़े और फ़्रेम — 5",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "locale": "hi",
+    "slug": "decorative-trims",
+    "category": "decorative-trims",
+    "title": "सजावटी ट्रिम",
+    "summary": "वास्तु संबंधी किनारों और सजावटी विवरणों के लिए धातु प्रोफ़ाइल।",
+    "body": "वास्तु संबंधी किनारों और सजावटी विवरणों के लिए धातु प्रोफ़ाइल।\n\nग्राहक द्वारा दी तस्वीरें उत्पाद का रूप और उपयोग दिखाती हैं। सामग्री का ग्रेड, माप, इंस्टॉलेशन और फ़िनिश प्रोजेक्ट के अनुसार तय होंगे। निर्माण पर चर्चा के लिए ड्रॉइंग, उपयोग और अपेक्षित मात्रा साझा करें।",
+    "cover": "/profile/cms/14a0650d-aa17-4e98-b888-82f7538a3dde.png",
+    "status": "published",
+    "publishedAt": "2026-12-01 18:29:18",
+    "gallery": [
+      {
+        "url": "/profile/cms/14a0650d-aa17-4e98-b888-82f7538a3dde.png",
+        "caption": "सजावटी ट्रिम",
+        "source": "ग्राहक द्वारा दी गई सामग्री",
+        "sourcePage": null,
+        "reference": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+# 华美伦网关：全部 HTTPS 流量入口。
+# 注意：本工程的 Nuxt site 自带 /api 与 /profile 的服务端代理路由（server/routes），
+# 因此网关无需向 backend 转发，只需把官网流量交给 site，管理端静态文件单独分流。
+{
+	email {$TLS_EMAIL}
+}
+
+https://{$DOMAIN} {
+	# 管理端（RuoYi SPA，vite base=/admin/，需去前缀后落盘）
+	handle /admin/* {
+		uri strip_prefix /admin
+		root * /srv/admin
+		try_files {path} /index.html
+		header +X-Robots-Tag "noindex, nofollow"
+		file_server
+	}
+
+	# 官网（Nuxt SSR，含语言重定向、/api、/profile 代理与 sitemap）
+	handle {
+		reverse_proxy site:3000
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options nosniff
+		X-Frame-Options SAMEORIGIN
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+	encode zstd gzip
+}
+
+http://{$DOMAIN} {
+	redir https://{$DOMAIN}{uri} permanent
+}

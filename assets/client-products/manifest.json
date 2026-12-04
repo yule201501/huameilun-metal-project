@@ -1,0 +1,302 @@
+[
+  {
+    "category": "commercial-cabinets",
+    "file": "commercial-cabinets-01.png",
+    "sourcePath": "不锈钢商橱\\微信图片_20261029160145_88_5.jpg",
+    "sourceSha256": "65a47897fb3ed94b9ddec07d5ca898c19d3917e295a433f542115e509464f945",
+    "sha256": "17226a6200ca41f58445b019e4999cc11c491006d99eb2baf8bb560e66ce1e30",
+    "width": 1200,
+    "height": 1600,
+    "originalSize": [
+      3072,
+      4096
+    ],
+    "captionZh": "烤炉与水槽组合柜，具体应用配置需沟通",
+    "captionEn": "Grill and sink cabinet layout; application and fittings to be discussed"
+  },
+  {
+    "category": "signage",
+    "file": "signage-02.png",
+    "sourcePath": "不锈钢标识标牌\\20261029-155438.png",
+    "sourceSha256": "bdfe5d714fd03a497fdf9a4a318fe20702355c7111bbc61c769817102b5b91a6",
+    "sha256": "be77976f65dec9535a234db912361b3cfe6d98bcfea236358010ab04473e0be3",
+    "width": 800,
+    "height": 800,
+    "originalSize": [
+      800,
+      800
+    ],
+    "captionZh": "壁挂式金属标识牌",
+    "captionEn": "Wall-mounted metal sign"
+  },
+  {
+    "category": "kitchen-cabinets",
+    "file": "kitchen-cabinets-03.png",
+    "sourcePath": "不锈钢橱柜\\20261029-155412.png",
+    "sourceSha256": "100895a087e476e1c34ddb6f67a758f5c45e56e69c4634732f22c386348cb1a5",
+    "sha256": "563379c54a648a2dddf81bb19aeac16b2e46516abfcbb422b47666caf40feee7",
+    "width": 600,
+    "height": 600,
+    "originalSize": [
+      600,
+      600
+    ],
+    "captionZh": "抽屉式不锈钢橱柜组合",
+    "captionEn": "Stainless steel kitchen cabinet and drawer layout"
+  },
+  {
+    "category": "kitchen-cabinets",
+    "file": "kitchen-cabinets-04.png",
+    "sourcePath": "不锈钢橱柜\\20261029-155422.png",
+    "sourceSha256": "7fd0067910cdd182f08e3041d61e8dfbf2d889ffdcfe45b3ca576dae5ec6323b",
+    "sha256": "564b51b3b93bab20df6e240b2f1b3710fc67747777fe0bad48323c95086f7019",
+    "width": 800,
+    "height": 800,
+    "originalSize": [
+      800,
+      800
+    ],
+    "captionZh": "一字形不锈钢厨房柜体",
+    "captionEn": "Linear stainless steel kitchen cabinetry"
+  },
+  {
+    "category": "kitchen-cabinets",
+    "file": "kitchen-cabinets-05.png",
+    "sourcePath": "不锈钢橱柜\\微信图片_20261029160147_89_5.jpg",
+    "sourceSha256": "a32fc8e7e906a5f4dda4e2a9ccfb21e768092f0007f6f09cb65566beb678358a",
+    "sha256": "ac7cba1e60e4f4a93777fee7d2634ca2a8cef23b360c8963bf732695e644406a",
+    "width": 1600,
+    "height": 1103,
+    "originalSize": [
+      4096,
+      2824
+    ],
+    "captionZh": "厨房柜体与岛台搭配",
+    "captionEn": "Kitchen cabinetry and island arrangement"
+  },
+  {
+    "category": "floor-drains",
+    "file": "floor-drains-06.png",
+    "sourcePath": "地漏\\20261029-155329.png",
+    "sourceSha256": "640b9d7652536b8d584817fd8577a4e1aa3102d0715369d4f60a6176943c849f",
+    "sha256": "3791c23181cf8ce78b588a23323c61dc5feb0dee6eef2486bae2fabb86ed0f91",
+    "width": 640,
+    "height": 640,
+    "originalSize": [
+      640,
+      640
+    ],
+    "captionZh": "条形地漏铺装效果",
+    "captionEn": "Linear floor drain in a tiled setting"
+  },
+  {
+    "category": "floor-drains",
+    "file": "floor-drains-07.png",
+    "sourcePath": "地漏\\20261029-155343.png",
+    "sourceSha256": "93bce0b46a8bcc29962d7cc28edc1adefd3c57e8c178cdda34bd636b5325f4d4",
+    "sha256": "d3d225c9bd8c272a25b5d51f500152a7dbd4311a2bf37cc2469cd5dd6c3f3815",
+    "width": 800,
+    "height": 800,
+    "originalSize": [
+      800,
+      800
+    ],
+    "captionZh": "条形地漏结构展示",
+    "captionEn": "Linear floor drain detail"
+  },
+  {
+    "category": "wall-niches",
+    "file": "wall-niches-08.png",
+    "sourcePath": "壁龛\\20261029-155447.png",
+    "sourceSha256": "6cf4b740088bf9e18fb36f050ba4acd35c0a3d7107bac96d61720924effc718b",
+    "sha256": "dd9878eae839b5dd3c9ebc654fd643829d68baead085179c6d1753f941d33006",
+    "width": 800,
+    "height": 800,
+    "originalSize": [
+      800,
+      800
+    ],
+    "captionZh": "分层浴室壁龛",
+    "captionEn": "Shelved bathroom niche"
+  },
+  {
+    "category": "wall-niches",
+    "file": "wall-niches-09.png",
+    "sourcePath": "壁龛\\20261029-155457.png",
+    "sourceSha256": "872d38ea0c14a83d393b82b649370adf9180aabb79d7528c63e8bf475fcb2454",
+    "sha256": "2e220e0cd936ba41cd4bf2a90eb86d6255bda1b9bc8db6e5c7f965aaf7b1fddc",
+    "width": 800,
+    "height": 800,
+    "originalSize": [
+      800,
+      800
+    ],
+    "captionZh": "嵌入式壁龛收纳",
+    "captionEn": "Recessed niche storage"
+  },
+  {
+    "category": "mirror-frames",
+    "file": "mirror-frames-10.png",
+    "sourcePath": "浴室镜框\\微信图片_20261029161258_93_5.jpg",
+    "sourceSha256": "49f69c90fff291ab9fa99445d90a6e16317fb2a0f0a4254a9c24ee1603dc2151",
+    "sha256": "88a4471a3e6aa320d857f2baf4c2d18d152aade17fc0bfb2cc1afa5fd2dee2b0",
+    "width": 750,
+    "height": 750,
+    "originalSize": [
+      750,
+      750
+    ],
+    "captionZh": "弧形与矩形金属镜框",
+    "captionEn": "Curved and rectangular metal mirror frames"
+  },
+  {
+    "category": "mirror-frames",
+    "file": "mirror-frames-11.png",
+    "sourcePath": "浴室镜框\\微信图片_20261029161258_94_5.jpg",
+    "sourceSha256": "15d79576832e0860a6b983408254df38f0fda21a9224243901873895f7fed89f",
+    "sha256": "a96235f238f3aac527c0c33198819a49dd95e07e3177047611e0fe9e41d17f78",
+    "width": 612,
+    "height": 748,
+    "originalSize": [
+      612,
+      748
+    ],
+    "captionZh": "矩形金属镜框",
+    "captionEn": "Rectangular metal mirror frame"
+  },
+  {
+    "category": "shower-rooms",
+    "file": "shower-rooms-12.png",
+    "sourcePath": "淋浴房\\20261029-155303.png",
+    "sourceSha256": "94ddc586bfde92d1b78d981bf6b8cf505921042588f35e773f610027ccbaa6ae",
+    "sha256": "fed4271017c6b748a1ac8293ccc0c4ec9054abcc24afa87ff854a57646d377d2",
+    "width": 800,
+    "height": 800,
+    "originalSize": [
+      800,
+      800
+    ],
+    "captionZh": "黑色边框淋浴房",
+    "captionEn": "Black-framed shower enclosure"
+  },
+  {
+    "category": "shower-rooms",
+    "file": "shower-rooms-13.png",
+    "sourcePath": "淋浴房\\20261029-155318.png",
+    "sourceSha256": "f7353ce86432211e605fe418edae6677c20d38caed90c5356da24655e3bebde5",
+    "sha256": "3d6050473a78ffc45392d3c688036c2f728a76a944f8e0b9d7aa1460ab3ac5f7",
+    "width": 800,
+    "height": 800,
+    "originalSize": [
+      800,
+      800
+    ],
+    "captionZh": "淋浴隔断与门框搭配",
+    "captionEn": "Shower partition and frame arrangement"
+  },
+  {
+    "category": "lighting-profiles",
+    "file": "lighting-profiles-14.png",
+    "sourcePath": "灯饰\\微信图片_20261029161256_91_5.jpg",
+    "sourceSha256": "929621ddebf8517ab85d27582d1c244fdc7918a81d84d4f7136157330cfad77a",
+    "sha256": "a5b6f9b70b04972a88d69d542064da1dbb42d521d928025838ecb0ee86d7373a",
+    "width": 1280,
+    "height": 870,
+    "originalSize": [
+      1280,
+      870
+    ],
+    "captionZh": "灯饰配套金属型材截面与表面效果",
+    "captionEn": "Sections and finishes of metal profiles for lighting"
+  },
+  {
+    "category": "metal-doors",
+    "file": "metal-doors-15.png",
+    "sourcePath": "装饰\\20261029-155228.png",
+    "sourceSha256": "e68462ec705088da45e8fadd1f20971616453b123bd7d7489b07316732313f31",
+    "sha256": "b478f44bde58066ee1b3fd3e97520c2109e10dc161d60cdd27a2759e33ea5389",
+    "width": 1000,
+    "height": 750,
+    "originalSize": [
+      1000,
+      750
+    ],
+    "captionZh": "多扇玻璃推拉门与金属门框",
+    "captionEn": "Multi-panel sliding glass door with metal frame"
+  },
+  {
+    "category": "decorative-trims",
+    "file": "decorative-trims-16.png",
+    "sourcePath": "装饰\\微信图片_20261029161255_90_5.jpg",
+    "sourceSha256": "fac51cbcaa101511b6a15d3e736c67777dfc814100fb5eb93218defeecdbfb16",
+    "sha256": "9fb1a4d2999d07ff9799f758d43294d799a49a1a45de6fd5d8918160f95e1aa5",
+    "width": 1280,
+    "height": 720,
+    "originalSize": [
+      1280,
+      720
+    ],
+    "captionZh": "金属收边与装饰型材",
+    "captionEn": "Metal edge and decorative trim profiles"
+  },
+  {
+    "category": "metal-doors",
+    "file": "metal-doors-17.png",
+    "sourcePath": "门\\微信图片_20261029161257_92_5.jpg",
+    "sourceSha256": "83751d0588ca188a0124e65a77cacd76129ad056baef078a26faa8e0a8cc5b89",
+    "sha256": "6085f0bb54bbcdc725a16309c298302105157f5455b40eb0cf88265bb78bf0bc",
+    "width": 500,
+    "height": 500,
+    "originalSize": [
+      500,
+      500
+    ],
+    "captionZh": "竖向格栅双开门",
+    "captionEn": "Double gate with vertical slats"
+  },
+  {
+    "category": "metal-doors",
+    "file": "metal-doors-18.png",
+    "sourcePath": "门\\微信图片_20261029161259_95_5.jpg",
+    "sourceSha256": "54b485b6b17882a37e05f54492fea660a139164e4ccedb92c5550c864c62774c",
+    "sha256": "ddce9a8b6b106fa25213a4c754af3c11168ca8b732c5de2d5967e5bdaba8c971",
+    "width": 844,
+    "height": 667,
+    "originalSize": [
+      844,
+      667
+    ],
+    "captionZh": "金属入户门外观",
+    "captionEn": "Metal entrance door design"
+  },
+  {
+    "category": "metal-doors",
+    "file": "metal-doors-19.png",
+    "sourcePath": "门\\微信图片_20261029161300_96_5.jpg",
+    "sourceSha256": "f563257b2648bed277d8dc7764f670c0a8ecb9ceb3b4027b2b5a63e68a2703d7",
+    "sha256": "bb527bfc1b58118090a11610435383161b0761ebc30b3c535f9d0c20146e4af4",
+    "width": 1080,
+    "height": 889,
+    "originalSize": [
+      1080,
+      889
+    ],
+    "captionZh": "双开门门扇与装饰细节",
+    "captionEn": "Double door panels and decorative details"
+  },
+  {
+    "category": "metal-doors",
+    "file": "metal-doors-20.png",
+    "sourcePath": "门\\微信图片_20261029161301_97_5.jpg",
+    "sourceSha256": "1a8259079caa3f19eba2c9364692a701f71d0f360a0c33d0a592115be92a9146",
+    "sha256": "1a2d7f60e258b6f4b097ca95d56674ea261176933d6537e222006640f0f2882a",
+    "width": 500,
+    "height": 383,
+    "originalSize": [
+      500,
+      383
+    ],
+    "captionZh": "庭院格栅门",
+    "captionEn": "Slatted courtyard gate"
+  }
+]

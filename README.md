@@ -20,7 +20,7 @@ runtime/            本地上传、日志、凭证与验证结果，不入 Git
 
 需要 PowerShell 7、Java 17、Maven 3.8+、Docker Desktop，以及 **Node 24.15+（推荐 24 LTS）或 Node 22.22.3+**。旧版 Node 22.20 不满足本项目 Nuxt 依赖要求。各前端有独立 `package-lock.json`，请在对应目录运行 npm。
 
-本机已完成依赖与数据初始化，后续在根目录执行 `./scripts/start-local.ps1` 即可启动三个开发服务；执行 `./scripts/stop-local.ps1 -WithInfrastructure` 停止本项目服务并保留数据。脚本优先读取忽略文件 `runtime/node-path.txt` 中本机可用的 Node 24 路径，也可通过 `-NodePath 'C:/path/to/node.exe'` 指定。迁移到新电脑时按下列步骤首次初始化。
+本机已完成依赖与数据初始化，后续在根目录执行 `./scripts/start-local.ps1` 即可启动三个开发服务；执行 `./scripts/stop-local.ps1 -WithInfrastructure` 停止本项目服务并保留数据。脚本会检查忽略文件 `runtime/node-path.txt` 中的 Node 路径；缓存失效或版本不兼容时，自动检查本机 Codex 运行时缓存路径及 PATH 中的 Node，使用首个符合版本要求的程序。也可通过 `-NodePath 'C:/path/to/node.exe'` 指定。迁移到新电脑时按下列步骤首次初始化。
 
 首次运行，在项目根目录打开 PowerShell：
 
@@ -79,7 +79,8 @@ python scripts/check-api.py
 ## 当前内容与范围
 
 - 十个产品类别，中英文各一条系列介绍，共二十条；不冒充已确认型号或规格。
-- 产品、资讯、案例支持草稿/发布、语言、标题、摘要、纯文本正文、封面、业务发布时间与删除。
+- 产品、资讯、案例支持草稿/发布、语言、标题、摘要、纯文本正文、封面、图片相册与来源、业务发布时间与删除。
+- 已整理19张客户手册参考图，用于户外橱柜、展架、标识牌、垃圾桶结构参考，以及商橱布局、酒柜嵌入式应用参考，共6类23个图片条目，中英文均注明来源与适用范围；分类、页码及恢复方式见 [产品图片清单](docs/PRODUCT-IMAGES.md)。已有数据库升级前先执行04号相册迁移。
 - 询盘真实入库，后台查看、处理状态及内部备注；未接邮件或短信通知。
 - 资讯、案例默认空，不生成虚构客户项目。
 - 首页、关于页与导航文案由源码维护；联系方式、最终 Logo、英文商标、产品参数和实拍素材待补充。

@@ -1,0 +1,94 @@
+[
+  {
+    "sourceFile": "钣金网站.docx",
+    "section": "工厂规模",
+    "sourceImage": "word/media/image3.jpeg",
+    "sourceSha256": "bbe9edaf49562458da4690824af1bb9e167b2b52404732540ff350c5005cca09",
+    "originalSize": [
+      5120,
+      2720
+    ],
+    "file": "factory-3.png",
+    "width": 1600,
+    "height": 850,
+    "sha256": "48cd21b05e7d110b5c78135f668e1058e00bbfb97d6ce8293b3953fc7de51a77",
+    "publicUsage": "excluded-reference-only",
+    "usageConfirmedAt": "2026-12-03"
+  },
+  {
+    "sourceFile": "钣金网站.docx",
+    "section": "工厂规模",
+    "sourceImage": "word/media/image4.jpeg",
+    "sourceSha256": "e43b8db58ce79ac84f9239c1cfdd43521428ecf69d2301869b8430ffda5cc96a",
+    "originalSize": [
+      1269,
+      951
+    ],
+    "file": "factory-4.png",
+    "width": 1269,
+    "height": 951,
+    "sha256": "ce52e2d1c61588fdde12f81d438e5daa431d2b5a335f723f11601486f1eef5de",
+    "publicUsage": "archived-original",
+    "usageConfirmedAt": "2026-12-03"
+  },
+  {
+    "sourceFile": "钣金网站.docx",
+    "section": "所有生产设备 / 仓位区",
+    "sourceImage": "word/media/image10.jpeg",
+    "sourceSha256": "d7c55796257cb6cba720947b461e3f3df717adb2027605a6dc0fcf9eaa940994",
+    "originalSize": [
+      2276,
+      1280
+    ],
+    "file": "material-storage.png",
+    "width": 1600,
+    "height": 900,
+    "sha256": "7818f8cefd10e6b5b6170d6b5e55c8e6e828a09dfac32eb5354f12e31439110b",
+    "publicUsage": "archived-original",
+    "usageConfirmedAt": "2026-12-03"
+  },
+  {
+    "file": "factory-history-ai.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f64458fbc98abfb8c64603ba78fdeb6acd9d81d52e7eb1e8e29b04b44c7940f6",
+    "publicUsage": "ai-illustration",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-03",
+    "generatedFile": "exec-40677e9e-d9ab-4ea7-9c5e-3334172fb117.png",
+    "referenceFiles": [
+      "assets/client-products/lighting-profiles-14.png",
+      "assets/client-products/decorative-trims-16.png",
+      "frontend/site/public/media/equipment/press-brake.webp"
+    ],
+    "source": "Built-in image_gen; based on supplied profile and workshop materials"
+  },
+  {
+    "file": "factory-team-3x2-ai.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3979d367e6be09b41e7dc314c7e61c6d8f83fc70fb70713011333df1ffbb11bf",
+    "publicUsage": "ai-illustration",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-03",
+    "referenceFiles": [
+      "assets/factory-news/factory-4.png"
+    ],
+    "promptFile": "docs/NEWS-IMAGE-SIZES.md",
+    "source": "Built-in image_gen; canvas extension of supplied photograph"
+  },
+  {
+    "file": "material-storage-3x2-ai.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e58d73cea3d787ead0eea5b682b07674571ce4abb0bd7b2db66bf512c32202bb",
+    "publicUsage": "ai-illustration",
+    "aiGenerated": true,
+    "generatedAt": "2026-12-03",
+    "referenceFiles": [
+      "assets/factory-news/material-storage.png"
+    ],
+    "promptFile": "docs/NEWS-IMAGE-SIZES.md",
+    "source": "Built-in image_gen; canvas extension of supplied photograph"
+  }
+]

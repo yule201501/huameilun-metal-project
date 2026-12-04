@@ -3,13 +3,36 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
 $registry = Join-Path $root 'runtime/processes.json'
 if (Test-Path -LiteralPath $registry) { throw 'Local process registry exists. Run scripts/stop-local.ps1 before starting again.' }
-if (!$NodePath) {
-    $localNode = Join-Path $root 'runtime/node-path.txt'
-    $NodePath = if (Test-Path -LiteralPath $localNode) { (Get-Content -LiteralPath $localNode -Raw).Trim() } else { (Get-Command node).Source }
+# Cached runtime locations may disappear after a runtime update. Validate every candidate.
+$localNode = Join-Path $root 'runtime/node-path.txt'
+$explicitNode = ![string]::IsNullOrWhiteSpace($NodePath)
+$nodeCandidates = @()
+if ($explicitNode) {
+    $nodeCandidates += $NodePath
+} else {
+    if (Test-Path -LiteralPath $localNode) { $nodeCandidates += (Get-Content -LiteralPath $localNode -Raw).Trim() }
+    $nodeCandidates += (Join-Path $env:USERPROFILE '.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe')
+    $nodeCandidates += @(Get-Command node -CommandType Application -All -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source)
 }
-$nodeVersion = [version]((& $NodePath --version).Trim().TrimStart('v'))
-$supported = ($nodeVersion.Major -eq 22 -and $nodeVersion -ge [version]'22.22.3') -or ($nodeVersion.Major -eq 24 -and $nodeVersion -ge [version]'24.15.0') -or $nodeVersion.Major -ge 26
-if (!$supported) { throw "Node $nodeVersion is unsupported. Pass -NodePath with a Node 24.15+ executable." }
+$nodeVersion = $null
+foreach ($candidate in ($nodeCandidates | Select-Object -Unique)) {
+    if ([string]::IsNullOrWhiteSpace($candidate) -or !(Test-Path -LiteralPath $candidate -PathType Leaf)) { continue }
+    try {
+        $versionText = (& $candidate --version 2>$null | Out-String).Trim()
+        if ($LASTEXITCODE -ne 0 -or $versionText -notmatch '^v\d+\.\d+\.\d+$') { continue }
+        $version = [version]$versionText.Substring(1)
+        $supported = ($version.Major -eq 22 -and $version -ge [version]'22.22.3') -or ($version.Major -eq 24 -and $version -ge [version]'24.15.0') -or $version.Major -ge 26
+        if (!$supported) { continue }
+        $NodePath = (Resolve-Path -LiteralPath $candidate).Path
+        $nodeVersion = $version
+        break
+    } catch { continue }
+}
+if (!$nodeVersion) {
+    if ($explicitNode) { throw "The specified Node executable is missing, cannot run, or is unsupported: $NodePath. Use Node 24.15+ (24 LTS) or 22.22.3+." }
+    throw 'No supported Node executable found. Install Node 24 LTS or pass -NodePath with a Node 24.15+ executable. Cached missing/unsupported paths have been skipped.'
+}
+Write-Host "Using Node $nodeVersion ($NodePath)"
 foreach ($port in @(3000,5173,8081)) {
     if (Get-NetTCPConnection -LocalPort $port -State Listen -ErrorAction SilentlyContinue) { throw "Port $port is occupied. Stop that service or adjust the project configuration." }
 }

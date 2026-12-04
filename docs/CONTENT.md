@@ -10,11 +10,14 @@
 | category | 产品分类 | 必须选已有分类；资讯/案例为空 |
 | title / summary / body | 列表与详情文案 | 200 / 600 / 20000 字符；正文为纯文本 |
 | cover | 上传封面 | JPEG/PNG ≤5MB，单边≤8000px，总像素≤2000万；服务器验证解码并重新编码 PNG |
+| gallery | 编辑内容 → 图片相册 | 最多12张；每张 url、caption（≤300字，当前语言）、source（≤300字）、sourcePage、reference；参考图必须有来源与页码 |
 | status | 草稿/已发布 | 仅已发布且发布时间已到可公开 |
 | publishedAt | 展示发布时间 | Asia/Shanghai；可修改；倒序，同时间按 ID 倒序 |
 | created_at / updated_at | 数据库审计时间 | 自动维护，不承担业务排序 |
 
-封面按 3:2 容器 contain 展示，不拉伸、不裁切。无封面时使用明确标注的系列示意；本期不支持正文图片/画廊/视频。上传路径为 `/profile/cms/{uuid}.png`，持久目录由 HML_UPLOAD_PATH 决定。封面文件是公开资源，草稿撤回只隐藏内容记录，**不会收回已知图片直链**，不得上传私密图片。替图不立即删除旧文件，后续需设计引用清理任务。
+封面、详情大图和缩略图按 3:2 容器 contain 展示，不拉伸、不裁切。无图时使用明确标注的系列示意；本期不支持正文富文本图片/视频。上传路径为 `/profile/cms/{uuid}.png`，持久目录由 HML_UPLOAD_PATH 决定。图片是公开资源，草稿撤回只隐藏内容记录，**不会收回已知图片直链**，不得上传私密图片。替图不立即删除旧文件，后续需设计引用清理任务。
+
+相册保存在 cms_content.gallery_json，与内容的语言和发布状态一起读取。详情优先显示封面，再显示相册其余图片；后台上移/下移控制相册顺序。列表封面与相册同 URL 时读取该图片的来源与参考标记。参考图请从相册添加并设为封面。删除当前封面的相册项时，封面自动改为剩余首图；替换相册图片会清空旧说明/来源/参考标记，要求重新填写。上传期间禁止保存和相册排序，关闭编辑器后旧上传结果不会回写到另一条记录。管理权限沿用 cms:content:edit 和 cms:media:upload。
 
 首页系列入口、导航、企业介绍属于源码配置；CMS 修改产品正文不会覆盖这些固定文案。
 
@@ -36,3 +39,11 @@
 | PUT /cms/inquiries/{id} | status、note | cms:inquiry:edit |
 
 询盘字段为 requestId、locale、name、email、company、product、message、consent 和空蜜罐 website。后台状态 new/contacted/closed，内部备注最多2000字符。原始联系方式及需求不通过任何公开 GET 接口返回。表单失败保留输入；重复同一内容重试沿用 requestId，编辑后生成新 ID；成功仅代表数据库保存，不代表邮件已送达。
+
+## 公开联系方式（2026-12-01确认）
+
+WhatsApp：+8613929168076（https://wa.me/8613929168076）；微信：13929168076（展示号码供搜索添加）；邮箱：export_service@163.com（mailto链接）。统一配置位于 frontend/site/app/utils/companyContact.ts，由 CompanyContacts.vue 展示在中英文联系页及全站页脚；属于源码维护内容，不受后台文章编辑覆盖。邮箱链接不代表SMTP已接入；询盘表单保持原有后台保存逻辑，不自动发送邮件。
+
+## 技术分享栏目（2026-12-02）
+
+按用户要求，将原“客户案例”改名“技术分享 / Technical insights”，同步导航、页脚、栏目标题、介绍、SEO与后台入口。保留 /cases 路由及 case 数据类型，现有内容和权限沿用；后台入口为“技术分享管理”。已有环境应用 deploy/sql/06_technical_sharing_label.sql，新环境随初始化自动应用。

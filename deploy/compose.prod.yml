@@ -1,0 +1,100 @@
+# 华美伦生产栈：mysql / redis / backend / site / gateway
+# 项目名 huameilun 与其他客户的栈完全隔离（各自独立的卷、网络、容器）。
+# 使用：cd deploy && docker compose -f compose.prod.yml up -d
+# 密码与域名从同目录 .env 读取（先填好 .env 再执行）。
+name: huameilun
+
+services:
+  mysql:
+    image: mysql:8.0
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${HML_DB_ROOT_PASSWORD:?请在 deploy/.env 填写}
+      MYSQL_DATABASE: huameilun
+      MYSQL_USER: huameilun
+      MYSQL_PASSWORD: ${HML_DB_PASSWORD:?请在 deploy/.env 填写}
+      TZ: Asia/Shanghai
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    volumes:
+      - huameilun_mysql:/var/lib/mysql
+      - ./sql:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "MYSQL_PWD=$$MYSQL_PASSWORD mysql -uhuameilun huameilun -e 'SELECT version FROM cms_schema_version' >/dev/null 2>&1"]
+      interval: 5s
+      timeout: 5s
+      retries: 40
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    environment:
+      HML_REDIS_PASSWORD: ${HML_REDIS_PASSWORD:?请在 deploy/.env 填写}
+    command: ["sh", "-c", "exec redis-server --appendonly yes --requirepass $$HML_REDIS_PASSWORD"]
+    volumes:
+      - huameilun_redis:/data
+
+  backend:
+    build: ../backend
+    restart: unless-stopped
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    environment:
+      HML_BIND_ADDRESS: 0.0.0.0
+      HML_PORT: 8081
+      HML_DB_URL: jdbc:mysql://mysql:3306/huameilun?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+      HML_DB_USER: huameilun
+      HML_DB_PASSWORD: ${HML_DB_PASSWORD:?}
+      HML_REDIS_HOST: redis
+      HML_REDIS_PORT: 6379
+      HML_REDIS_PASSWORD: ${HML_REDIS_PASSWORD:?}
+      HML_TOKEN_SECRET: ${HML_TOKEN_SECRET:?}
+      HML_UPLOAD_PATH: /app/data/uploads
+      HML_CORS_ORIGINS: https://${DOMAIN:?请在 deploy/.env 填写域名}
+    volumes:
+      - huameilun_uploads:/app/data/uploads
+      - huameilun_backend_logs:/runtime/logs
+
+  site:
+    build:
+      context: ../frontend
+      target: site
+    restart: unless-stopped
+    depends_on:
+      - backend
+    environment:
+      # Nuxt 运行时配置覆盖（runtimeConfig）：
+      # SSR 服务端直连容器内的 backend；站点对外地址用于 sitemap/canonical；
+      # indexable 生产必须为 true（源码默认 false 是本地不收录开关）。
+      NUXT_API_BASE: http://backend:8081
+      NUXT_PUBLIC_SITE_URL: https://${DOMAIN:?}
+      NUXT_PUBLIC_INDEXABLE: "true"
+
+  gateway:
+    build:
+      context: ../frontend
+      target: gateway
+    restart: unless-stopped
+    depends_on:
+      - site
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      DOMAIN: ${DOMAIN:?}
+      TLS_EMAIL: ${TLS_EMAIL:?}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - huameilun_caddy_data:/data
+      - huameilun_caddy_config:/config
+
+volumes:
+  huameilun_mysql:
+  huameilun_redis:
+  huameilun_uploads:
+  huameilun_backend_logs:
+  huameilun_caddy_data:
+  huameilun_caddy_config:

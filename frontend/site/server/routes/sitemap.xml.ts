@@ -1,7 +1,8 @@
+import languages from '../../../shared/locales.json'
 export default defineEventHandler(async event => {
   const config = useRuntimeConfig(event)
   const urls: string[] = []
-  for (const locale of ['zh-CN','en']) {
+  for (const { code: locale } of languages) {
     for (const page of ['', '/products','/about','/news','/cases','/contact','/privacy']) urls.push(`/${locale}${page}`)
     for (const [kind,section] of [['product','products'],['news','news'],['case','cases']]) {
       let page = 1, total = 0

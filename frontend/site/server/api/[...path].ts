@@ -1,4 +1,5 @@
-const allowed = /^(public\/categories|public\/contents(?:\/(product|news|case)\/(zh-CN|en)\/[a-z0-9-]+)?|public\/inquiries)$/
+import languages from '../../../shared/locales.json'
+const allowed = new RegExp(`^(public/categories|public/contents(?:/(product|news|case)/(${languages.map(item => item.code).join('|')})/[a-z0-9-]+)?|public/inquiries)$`)
 export default defineEventHandler(async event => {
   const path = getRouterParam(event, 'path') || ''
   const method = getMethod(event)

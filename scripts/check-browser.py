@@ -33,7 +33,7 @@ with sync_playwright() as p:
         expect(page).to_have_url(SITE+'/en/products')
         ok('language switch retains section')
         page.goto(SITE+'/en/products?family=home',wait_until='networkidle')
-        expect(page.locator('.content-card')).to_have_count(5)
+        expect(page.locator('.content-card')).to_have_count(min(12,api.request('/public/contents?kind=product&locale=en&family=home')['data']['total']))
         page.get_by_label('Search content').fill('no-such-product')
         page.get_by_role('button',name='Search',exact=True).click()
         expect(page.get_by_role('heading',name='No content yet')).to_be_visible()
@@ -91,7 +91,7 @@ with sync_playwright() as p:
         dialog.get_by_label('摘要',exact=True).fill('Browser QA summary')
         dialog.get_by_label('正文（纯文本）').fill('Browser QA body saved through the form.')
         with page.expect_response(lambda r:'/api/cms/media' in r.url and r.request.method=='POST') as uploaded:
-            dialog.locator('input[type=file]').set_input_files(str(ROOT/'frontend/site/public/media/headquarters.png'))
+            dialog.locator('input[type=file]').first.set_input_files(str(ROOT/'frontend/site/public/media/headquarters-ai-refined.png'))
         upload_result=uploaded.value.json()
         assert upload_result['code']==200,upload_result
         expect(dialog.locator('.el-image img')).to_be_visible()
@@ -113,7 +113,7 @@ with sync_playwright() as p:
         page.screenshot(path=str(ROOT/'runtime/admin-products.png'),full_page=True)
         page.goto(SITE+'/zh-CN/products/'+slug,wait_until='networkidle')
         expect(page.get_by_role('heading',name='Browser QA product')).to_be_visible()
-        image=page.locator('.detail-media img')
+        image=page.locator('.gallery-main img')
         expect(image).to_be_visible()
         assert image.evaluate('(img)=>img.complete && img.naturalWidth > 0')
         ok('admin create, upload, save, reopen and publish reach public SSR detail')
