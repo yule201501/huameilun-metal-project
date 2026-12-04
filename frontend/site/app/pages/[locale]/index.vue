@@ -15,6 +15,7 @@ const productionCapabilities = computed(() => [
 <template>
   <section class="hero hero-process"><img class="hero-scene" src="/media/bending-worker-hero-ai.png" :alt="t('工人在红灰色折弯机前定位金属板材','Worker positioning sheet metal at a red and gray press brake')" width="1904" height="832" fetchpriority="high" decoding="async"/><div class="container hero-grid"><div class="hero-copy"><p class="eyebrow light">{{ t('钣金制造',"SHEET METAL MANUFACTURING") }}</p><h1>{{ t('以金属工艺','Precision in metal.') }}<br/><span>{{ t('构筑生活与商业空间','Possibilities in every space.') }}</span></h1><p class="hero-lead">{{ t('从家用柜体到商业配套，华美伦专注钣金制造，将产品设计与加工需求连接起来。','From residential cabinets to commercial fittings, HUAMEILUN brings product design and sheet metal manufacturing together.') }}</p><div class="actions"><NuxtLink class="button" :to="link('/products')">{{ t('探索产品系列','Explore our products') }}</NuxtLink><NuxtLink class="button outline" :to="link('/contact')">{{ t('沟通定制需求','Discuss your project') }}</NuxtLink></div><p class="hero-note">{{ t('家用钣金 / 商用钣金 / 标品单元柜','Residential / Commercial / Modular cabinetry') }}</p></div></div></section>
   <div class="container capabilities"><div v-for="[label,value] in [[t('材料方向','Materials'),t('不锈钢 · 镀锌板 · 铁','Stainless steel · Galvanized steel · Iron')],[t('产品应用','Applications'),t('家用空间与商业配套','Residential & commercial spaces')],[t('加工流程','Process'),t('设计 · 打样 · 加工 · 组装','Design · Sampling · Fabrication · Assembly')]]" :key="label"><span>{{ label }}</span><strong>{{ value }}</strong></div></div>
+  <HomeProcessing/>
   <section class="section container"><div class="section-heading"><div><p class="eyebrow">{{ t('产品系列',"OUR COLLECTIONS") }}</p><h2>{{ t('两大系列，多元应用','Two collections. Many applications.') }}</h2></div><p>{{ t('围绕空间用途选择产品，再根据材质、尺寸与表面效果细化需求。','Start with your application, then define materials, dimensions and finishes.') }}</p></div><div class="collection-grid"><NuxtLink v-for="group in groups" :key="group.family" :to="{ path: link('/products'), query: { family: group.family } }" class="collection"><div class="collection-top"><span class="eyebrow">{{ group.en }}</span><span class="pill">{{ group.label }}</span></div><h3>{{ group.title }}</h3><p>{{ group.text }}</p><div class="collection-line"></div><span class="text-link">{{ t('查看系列','View collection') }}</span></NuxtLink></div></section>
   <section class="about-band"><div class="container about-grid"><div class="factory-image"><img src="/media/headquarters-ai-refined.png" :alt="t('华美伦厂房外观','HUAMEILUN premises')" loading="lazy"/><span>{{ t('华美伦 · 佛山','HUAMEILUN · Foshan') }}</span></div><div><p class="eyebrow">{{ t('关于华美伦',"ABOUT HUAMEILUN") }}</p><h2>{{ t('深耕钣金制造','Grounded in manufacturing.') }}<br/>{{ t('关注每一处适配','Focused on fit.') }}</h2><p>{{ t('华美伦2017年创立于广东佛山，从淋浴房五金配件起步，逐步拓展不锈钢型材与钣金加工。2023年扩建家用金属产品项目，以自有配件配套支撑家用与商用产品，将设计、打样、加工与组装衔接起来。','Founded in Foshan in 2017, HUAMEILUN grew from shower hardware into stainless steel profiles and sheet metal fabrication. In 2023, we expanded residential metal product production. Our own hardware components support residential and commercial products, connecting design, sampling, fabrication and assembly.') }}</p><NuxtLink class="button dark" :to="link('/about')">{{ t('了解华美伦','Meet HUAMEILUN') }}</NuxtLink></div></div></section>
   <section class="home-equipment" aria-labelledby="home-equipment-heading">
@@ -36,6 +37,7 @@ const productionCapabilities = computed(() => [
       </div>
     </div>
   </section>
+  <HomeServices/>
   <section class="section container"><div class="section-heading"><div><p class="eyebrow">{{ t('从构想到生产',"FROM IDEA TO PRODUCTION") }}</p><h2>{{ t('从需求开始，让制造有据可循','A clear path from idea to production.') }}</h2></div></div><div class="process-grid"><article v-for="[heading,body] in [[t('需求沟通','Define'),t('提供用途、尺寸、材质与预计数量。','Share the application, dimensions, materials and quantity.')],[t('方案确认','Develop'),t('沟通结构设计、工艺与表面处理。','Discuss construction, fabrication and surface finishes.')],[t('打样评估','Sample'),t('通过样品核对外观、结构与装配。','Review appearance, structure and assembly with a sample.')],[t('生产交付','Produce'),t('按双方确认的方案安排加工与组装。','Manufacture and assemble to the agreed specification.')]]" :key="heading"><h3>{{ heading }}</h3><p>{{ body }}</p></article></div></section>
   <section class="cta"><div class="container"><p class="eyebrow light">{{ t('携手合作',"LET’S BUILD SOMETHING") }}</p><h2>{{ t('有一个金属产品想法？','Have a metal product in mind?') }}</h2><p>{{ t('从一份需求开始，一起讨论合适的制造方案。','Let’s start with your requirements and explore the right manufacturing approach.') }}</p><NuxtLink class="button white" :to="link('/contact')">{{ t('提交项目询盘','Start an enquiry') }}</NuxtLink></div></section>
 </template>
@@ -59,7 +61,7 @@ const productionCapabilities = computed(() => [
 .about-band .factory-image img{display:block}
 }
 
-.home-equipment{padding:48px 0 0}
+.home-equipment{padding:48px 0 56px}
 .home-equipment-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;margin-bottom:24px}
 .home-equipment-heading .eyebrow{margin-bottom:10px}
 .home-equipment-heading h2{font-size:clamp(1.6rem,2.3vw,2rem)}
@@ -85,7 +87,7 @@ const productionCapabilities = computed(() => [
 .home-storage{grid-template-columns:144px minmax(0,1fr);gap:0 20px;padding-right:20px}
 }
 @media(max-width:600px){
-.home-equipment{padding-top:32px}
+.home-equipment{padding:32px 0 40px}
 .home-equipment-heading{margin-bottom:18px}
 .home-equipment-grid{gap:12px}
 .home-equipment-copy{padding:12px}

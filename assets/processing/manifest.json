@@ -1,0 +1,146 @@
+[
+  {
+    "code": "machinery",
+    "titleZh": "机械类钣金",
+    "titleEn": "Machinery sheet metal",
+    "sourceFile": "frontend/site/public/media/equipment/laser-cutting-ai-refined.png",
+    "sourceSha256": "b5403d47b53998ba3d956b19af1812b5f76bb2b9898e43901f6dfde0f57a79d3",
+    "crop": [
+      740,
+      0,
+      1252,
+      1024
+    ],
+    "url": "/media/processing/machinery.webp",
+    "width": 512,
+    "height": 1024,
+    "sha256": "b48a19d219133a19669cc7d8bed662af351105643282fe8ab8bd44a22003a342",
+    "usage": "过渡配图：取自客户车间设备照片，不代表该类别实物；客户提供对应类别照片后按同名文件替换"
+  },
+  {
+    "code": "components",
+    "titleZh": "零配件钣金",
+    "titleEn": "Component sheet metal",
+    "sourceFile": "frontend/site/public/media/equipment/wire-cutting-ai-refined.png",
+    "sourceSha256": "3d845e62697bca70ed917c2d04a39cb54d9d4387bbd2784d26dac3d45c734665",
+    "crop": [
+      650,
+      0,
+      1162,
+      1024
+    ],
+    "url": "/media/processing/components.webp",
+    "width": 512,
+    "height": 1024,
+    "sha256": "c2d435c82be55eaed84092acfcb66fd57f93791b2a8b60e0a88055a2b9c54740",
+    "usage": "过渡配图：取自客户车间设备照片，不代表该类别实物；客户提供对应类别照片后按同名文件替换"
+  },
+  {
+    "code": "electric-machines",
+    "titleZh": "电机类钣金",
+    "titleEn": "Electric machine sheet metal",
+    "sourceFile": "frontend/site/public/media/equipment/grooving-ai-refined.png",
+    "sourceSha256": "c9350f0a0777ea1f39bdff58fbd3d3d28196612d590f0c4897e41a305dd908ad",
+    "crop": [
+      120,
+      0,
+      632,
+      1024
+    ],
+    "url": "/media/processing/electric-machines.webp",
+    "width": 512,
+    "height": 1024,
+    "sha256": "cc962083ccf3bbf836155605d304f229e84eb13de990eaaefd018f0654f64ed7",
+    "usage": "过渡配图：取自客户车间设备照片，不代表该类别实物；客户提供对应类别照片后按同名文件替换"
+  },
+  {
+    "code": "apparatus",
+    "titleZh": "器械类钣金",
+    "titleEn": "Apparatus sheet metal",
+    "sourceFile": "frontend/site/public/media/equipment/material-storage-ai-refined.png",
+    "sourceSha256": "770d065b7e97e4a86aa3ba31708a55297360c5e3e23d443486a5a0458f4377fb",
+    "crop": [
+      550,
+      0,
+      1062,
+      1024
+    ],
+    "url": "/media/processing/apparatus.webp",
+    "width": 512,
+    "height": 1024,
+    "sha256": "5ccff5b4a8fc54401bfb4e975955bdb0d0c82a4d56a90cceaf3815c6b7c0e5d3",
+    "usage": "过渡配图：取自客户车间设备照片，不代表该类别实物；客户提供对应类别照片后按同名文件替换"
+  },
+  {
+    "code": "telecom",
+    "titleZh": "电信设备类钣金",
+    "titleEn": "Telecom equipment sheet metal",
+    "sourceFile": "frontend/site/public/media/equipment/wire-cutting-ai-refined.png",
+    "sourceSha256": "3d845e62697bca70ed917c2d04a39cb54d9d4387bbd2784d26dac3d45c734665",
+    "crop": [
+      230,
+      0,
+      742,
+      1024
+    ],
+    "url": "/media/processing/telecom.webp",
+    "width": 512,
+    "height": 1024,
+    "sha256": "8fef9b81cab205a4332058f4b589e4e7f9be28f79e4761881cd8677a68e4fcc1",
+    "usage": "过渡配图：取自客户车间设备照片，不代表该类别实物；客户提供对应类别照片后按同名文件替换"
+  },
+  {
+    "code": "food-medical",
+    "titleZh": "食品医疗类钣金",
+    "titleEn": "Food & medical sheet metal",
+    "sourceFile": "frontend/site/public/media/bending-worker-hero-ai.png",
+    "sourceSha256": "fd627af229df75e15a1c7168cc30f9255d8e8e8961c91709a16e661d0f14de0a",
+    "crop": [
+      1490,
+      0,
+      1903,
+      826
+    ],
+    "url": "/media/processing/food-medical.webp",
+    "width": 413,
+    "height": 826,
+    "sha256": "5a70f6372c10edfe0ce07c9bf5654be6dbeee1159be8524a81b017145df7d893",
+    "usage": "过渡配图：取自客户车间设备照片，不代表该类别实物；客户提供对应类别照片后按同名文件替换"
+  },
+  {
+    "code": "electronic-enclosures",
+    "titleZh": "电子外壳钣金/不断电设备",
+    "titleEn": "Electronic enclosures / UPS equipment",
+    "sourceFile": "frontend/site/public/media/equipment/press-brake-ai-refined.png",
+    "sourceSha256": "6522d27558f6faf621aa81928bfa99f0ef65fc0087e836d678ff413f188c58fe",
+    "crop": [
+      20,
+      0,
+      532,
+      1024
+    ],
+    "url": "/media/processing/electronic-enclosures.webp",
+    "width": 512,
+    "height": 1024,
+    "sha256": "e64768c0f3d85da8f8a68d349eb469242035fa26b31bd363c41c3c20a5fe53e9",
+    "usage": "过渡配图：取自客户车间设备照片，不代表该类别实物；客户提供对应类别照片后按同名文件替换"
+  },
+  {
+    "code": "bent-enclosures",
+    "titleZh": "各式金属曲折外壳",
+    "titleEn": "Bent metal enclosures",
+    "sourceFile": "assets/factory-news/factory-history-ai.png",
+    "sourceSha256": "f64458fbc98abfb8c64603ba78fdeb6acd9d81d52e7eb1e8e29b04b44c7940f6",
+    "crop": [
+      930,
+      0,
+      1442,
+      1024
+    ],
+    "url": "/media/processing/bent-enclosures.webp",
+    "width": 512,
+    "height": 1024,
+    "sha256": "ec0573da004b178db15f41656f9e2a449611ea739dd702593488afae1a20ffb6",
+    "usage": "主题配图（AI生成，素材来源见 docs/FACTORY-HISTORY-IMAGE.md），不是客户产品实拍"
+  }
+]
