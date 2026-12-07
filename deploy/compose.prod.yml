@@ -1,7 +1,8 @@
 # 华美伦生产栈：mysql / redis / backend / site / gateway
 # 项目名 huameilun 与其他客户的栈完全隔离（各自独立的卷、网络、容器）。
-# 使用：cd deploy && docker compose -f compose.prod.yml up -d
-# 密码与域名从同目录 .env 读取（先填好 .env 再执行）。
+# 使用：cd deploy && docker compose -f compose.prod.yml up -d（首次部署步骤见 docs/DEPLOYMENT.md）
+# 密码与域名从同目录 .env 读取（参照 .env.example 填写后再执行）。
+# 数据卷实际名称为 huameilun_<键名>（如 huameilun_uploads），备份与迁移命令直接使用该名称。
 name: huameilun
 
 services:
@@ -16,7 +17,7 @@ services:
       TZ: Asia/Shanghai
     command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
     volumes:
-      - huameilun_mysql:/var/lib/mysql
+      - mysql:/var/lib/mysql
       - ./sql:/docker-entrypoint-initdb.d:ro
     healthcheck:
       test: ["CMD-SHELL", "MYSQL_PWD=$$MYSQL_PASSWORD mysql -uhuameilun huameilun -e 'SELECT version FROM cms_schema_version' >/dev/null 2>&1"]
@@ -31,7 +32,7 @@ services:
       HML_REDIS_PASSWORD: ${HML_REDIS_PASSWORD:?请在 deploy/.env 填写}
     command: ["sh", "-c", "exec redis-server --appendonly yes --requirepass $$HML_REDIS_PASSWORD"]
     volumes:
-      - huameilun_redis:/data
+      - redis:/data
 
   backend:
     build: ../backend
@@ -54,8 +55,8 @@ services:
       HML_UPLOAD_PATH: /app/data/uploads
       HML_CORS_ORIGINS: https://${DOMAIN:?请在 deploy/.env 填写域名}
     volumes:
-      - huameilun_uploads:/app/data/uploads
-      - huameilun_backend_logs:/runtime/logs
+      - uploads:/app/data/uploads
+      - backend_logs:/runtime/logs
 
   site:
     build:
@@ -67,10 +68,11 @@ services:
     environment:
       # Nuxt 运行时配置覆盖（runtimeConfig）：
       # SSR 服务端直连容器内的 backend；站点对外地址用于 sitemap/canonical；
-      # indexable 生产必须为 true（源码默认 false 是本地不收录开关）。
+      # indexable 由 deploy/.env 的 HML_INDEXABLE 控制：源码默认 false 是本地不收录开关，
+      # 内容与隐私说明审核通过后在线上设为 true，才输出可收录的 robots 与 index 元信息。
       NUXT_API_BASE: http://backend:8081
       NUXT_PUBLIC_SITE_URL: https://${DOMAIN:?}
-      NUXT_PUBLIC_INDEXABLE: "true"
+      NUXT_PUBLIC_INDEXABLE: ${HML_INDEXABLE:-false}
 
   gateway:
     build:
@@ -88,13 +90,14 @@ services:
       TLS_EMAIL: ${TLS_EMAIL:?}
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
-      - huameilun_caddy_data:/data
-      - huameilun_caddy_config:/config
+      - ./conf.d:/etc/caddy/conf.d:ro
+      - caddy_data:/data
+      - caddy_config:/config
 
 volumes:
-  huameilun_mysql:
-  huameilun_redis:
-  huameilun_uploads:
-  huameilun_backend_logs:
-  huameilun_caddy_data:
-  huameilun_caddy_config:
+  mysql:
+  redis:
+  uploads:
+  backend_logs:
+  caddy_data:
+  caddy_config:

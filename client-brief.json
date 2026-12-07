@@ -24,11 +24,18 @@
   ],
   "contentSource": "../客户资料",
   "reference": "https://huitongcranes.com/zh-Hant",
+  "hosting": {
+    "provider": "腾讯云",
+    "region": "新加坡",
+    "ip": "43.163.3.67",
+    "confirmedAt": "2026-12-05",
+    "usage": "生产部署目标；域名、登录方式与机器配置待确认，尚未上线"
+  },
   "pending": [
     "最终英文商标拼写",
     "产品型号/规格/图片",
     "客户案例和资讯",
-    "域名/服务器",
+    "域名",
     "正式发布文案审核"
   ],
   "contentManagement": [

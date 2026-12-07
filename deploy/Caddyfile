@@ -1,11 +1,27 @@
 # 华美伦网关：全部 HTTPS 流量入口。
-# 注意：本工程的 Nuxt site 自带 /api 与 /profile 的服务端代理路由（server/routes），
-# 因此网关无需向 backend 转发，只需把官网流量交给 site，管理端静态文件单独分流。
+# 路由约定（后台生产包 VITE_APP_BASE_API=/prod-api，见 frontend/admin/.env.production）：
+#   /prod-api/*  去掉前缀后转发 Java：后台全部接口及其 /profile 媒体。
+#                后台不与官网共用 /api：官网 useFetch('/api/public/*') 读取代理解包后的数据，
+#                后台同一路径读若依 {code,msg,data} 包装，同源同路径只能二选一。
+#   /api/*       交给 Nuxt，仅白名单公开接口可用，其余 404。
+#   /admin/*     管理端静态文件；其余路径（含 /profile/cms 图片代理、sitemap）交给 Nuxt SSR。
 {
 	email {$TLS_EMAIL}
 }
 
 https://{$DOMAIN} {
+	# 后台业务接口：去掉 /prod-api 后转发 Java
+	handle_path /prod-api/* {
+		# 若依演示接口与已关闭的自助注册、Druid 入口在网关层直接拒绝
+		@blocked path /test/* /register /druid/*
+		respond @blocked 404
+		reverse_proxy backend:8081 {
+			header_up Host {host}
+		}
+	}
+
+	redir /admin /admin/ 308
+
 	# 管理端（RuoYi SPA，vite base=/admin/，需去前缀后落盘）
 	handle /admin/* {
 		uri strip_prefix /admin
@@ -15,7 +31,7 @@ https://{$DOMAIN} {
 		file_server
 	}
 
-	# 官网（Nuxt SSR，含语言重定向、/api、/profile 代理与 sitemap）
+	# 官网（Nuxt SSR，含语言重定向、/api 白名单代理、/profile 图片代理与 sitemap）
 	handle {
 		reverse_proxy site:3000
 	}
@@ -27,9 +43,18 @@ https://{$DOMAIN} {
 		Referrer-Policy strict-origin-when-cross-origin
 		-Server
 	}
+
 	encode zstd gzip
 }
 
 http://{$DOMAIN} {
 	redir https://{$DOMAIN}{uri} permanent
 }
+
+# www 统一跳转到主域名
+https://www.{$DOMAIN}, http://www.{$DOMAIN} {
+	redir https://{$DOMAIN}{uri} permanent
+}
+
+# 额外站点（如旧域名跳转），每个 *.caddy 文件一个
+import /etc/caddy/conf.d/*.caddy

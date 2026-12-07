@@ -103,3 +103,22 @@ SEO 检查覆盖：两种语言的产品内容存在于首个 HTML，canonical/h
 ## 首页服务项目（2026-12-04）
 
 七语言首页在1440/1240/1024/801/768/600/390/320px共56组检查通过：条带位于制造能力与流程区块之间，六项名称与标题正确，图标与名称不出视口、互不重叠，阿拉伯语顺序为从右到左，无横向溢出、页面JS异常和失败请求；设备区块五张图片滚动到可视区后均可加载。服务端直出HTML包含七语言标题与六项名称。官网类型检查通过；未执行生产构建、全量检查脚本和外网部署。截图与结果：runtime/home-services-review/。
+
+## 部署配置本地校验（2026-12-05）
+
+对象：deploy/compose.prod.yml、deploy/Caddyfile、deploy/sql 及内容迁移命令，为腾讯云新加坡节点 43.163.3.67 的首次上线做准备（流程见 DEPLOYMENT.md）。全部在本机完成，未连接服务器，未构建生产镜像，不代表生产验收。
+
+梳理中发现并修正的问题：生产 Caddyfile 把全部非 /admin 流量交给 Nuxt，而 Nuxt 的 /api 代理是公开接口白名单，后台 /api/login 等请求会得到 404；官网与后台同源共用 /api/public/categories 但期望不同响应格式。现改为后台生产包使用 /prod-api 前缀、网关去前缀转发 Java。另补充两处 .dockerignore（原构建上下文会把 Windows 的 node_modules 和本地 target 带进镜像）、前端构建 Node 堆上限、/admin 到 /admin/ 的跳转、生产变量模板 deploy/.env.example；数据卷键名去掉重复前缀（原解析为 huameilun_huameilun_uploads）；收录开关改为 deploy/.env 的 HML_INDEXABLE，默认 false。
+
+| 检查 | 结果与证据 |
+| --- | --- |
+| Compose 配置解析 | `docker compose config`（占位变量）通过；缺任一必填变量时退出码 1；数据卷解析为 huameilun_mysql / redis / uploads / backend_logs / caddy_data / caddy_config；HML_INDEXABLE=true 时 site 环境变量为 "true" |
+| Caddyfile 语法 | 生产同款镜像 caddy:2-alpine（v2.11.9）执行 `caddy validate`：Valid configuration |
+| 网关路由 | 同镜像加载 deploy/Caddyfile（仅改内部 TLS 与上游地址，差异已比对）并接两个回显桩：27 项断言全部通过。覆盖 /prod-api 去前缀转发、Host 改写、查询串与请求体透传、/test/* /register /druid/* 返回 404 且后端未收到请求、/api/public/* 与 /profile/cms/* 交给 site、/admin 308 跳转、静态资源与 SPA 回退、noindex、HTTP→HTTPS 301、安全响应头、移除 Server 头 |
+| 管理员密码哈希 | 网关镜像内 `caddy hash-password`（stdin）生成的 $2a$14$ 哈希，用若依登录所用的 Spring BCrypt.checkpw 校验通过，错误密码被拒绝 |
+| 新库初始化与内容导入 | 本地 MySQL 临时库 hml_deploy_check_tmp：按文件名顺序执行 deploy/sql/00–06 全部成功，得到 schema 001–004、17 个分类、20 条种子产品、仅 admin 一个账号、验证码开启、注册关闭；用 mysqldump --replace 从开发库导出 cms_category、cms_content 并导入成功；管理员密码 UPDATE 影响 1 行。临时库已删除，开发库数据未变 |
+| 上传目录迁入数据卷 | 临时命名卷执行 cp + chown 10001 后，以 uid 10001 可在 cms/ 下新建文件。临时卷已删除 |
+
+未执行：服务器上的任何操作（系统确认、Docker 安装、克隆、构建、启动、证书签发）、三个生产镜像的构建（本机 Docker 无法连接 Docker Hub）、真实域名与 HTTPS、线上功能与询盘、备份恢复演练、内容导入脚本。本机库目前只有 20 条种子产品且没有 runtime/uploads，上线前需先完成本地内容导入再导出。
+
+测试镜像经 DaoCloud 镜像站与 AWS ECR Public 两个来源拉取，摘要一致（sha256:003a97808e78…），测试后已删除；测试容器与网络已清理。

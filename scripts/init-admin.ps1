@@ -1,10 +1,11 @@
+param([string]$MavenRepository = (Join-Path $HOME '.m2/repository'))
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
 $credentialPath = Join-Path $root 'runtime/admin-credentials.txt'
 if (Test-Path -LiteralPath $credentialPath) { throw 'Admin credentials already initialized. Use RuoYi to change the password.' }
 New-Item -ItemType Directory -Force -Path (Join-Path $root 'runtime') | Out-Null
-$cryptoJar = Join-Path $HOME '.m2/repository/org/springframework/security/spring-security-crypto/7.1.2/spring-security-crypto-7.1.2.jar'
-if (!(Test-Path -LiteralPath $cryptoJar)) { throw 'Build the backend first, or update the Maven repository path in this script.' }
+$cryptoJar = Join-Path $MavenRepository 'org/springframework/security/spring-security-crypto/7.1.2/spring-security-crypto-7.1.2.jar'
+if (!(Test-Path -LiteralPath $cryptoJar)) { throw 'Build the backend first, or pass the Maven cache path using -MavenRepository.' }
 $password = 'Hml!' + [Convert]::ToHexString([System.Security.Cryptography.RandomNumberGenerator]::GetBytes(7)).ToLowerInvariant()
 $hash = $password | java --class-path $cryptoJar (Join-Path $PSScriptRoot 'PasswordHash.java')
 if ($LASTEXITCODE -ne 0 -or $hash -notmatch '^\$2a\$') { throw 'Password hashing failed' }

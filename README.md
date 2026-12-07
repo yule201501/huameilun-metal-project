@@ -11,6 +11,7 @@ backend/            官方 RuoYi-Vue Java 多模块工程
   ruoyi-admin/src/main/java/com/ruoyi/web/cms/  官网业务模块
 deploy/sql/         新数据库初始化（若依、业务表、菜单）
 deploy/compose.dev.yml 独立 MySQL / Redis 本地环境
+deploy/compose.prod.yml 生产编排（Caddy 网关 + Nuxt + Java + MySQL + Redis），上线步骤见 docs/DEPLOYMENT.md
 scripts/            启动、密码初始化与集成验证
 docs/               架构、部署、内容契约、验收记录
 runtime/            本地上传、日志、凭证与验证结果，不入 Git

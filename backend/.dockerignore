@@ -1,0 +1,6 @@
+# 构建上下文为 backend/（官方 RuoYi-Vue 多模块工程）。
+# 本机构建产物体积大且可能过期，镜像内由 Maven 重新编译。
+**/target/
+**/.idea/
+**/*.iml
+**/*.log

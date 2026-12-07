@@ -2,7 +2,7 @@
 import { processingIcons, processingLabels } from '~/utils/processing'
 const { zh, t } = useLocale()
 // Pages that show this band pass their own id so each heading stays unique within the page.
-withDefaults(defineProps<{ headingId?: string }>(), { headingId: 'processing-band-heading' })
+withDefaults(defineProps<{ headingId?: string, sideTitle?: boolean }>(), { headingId: 'processing-band-heading' })
 // Two-tone title like the reference: neutral first half, accent second half.
 const title = computed(() => [t('加工','What we'), t('项目','fabricate')])
 // Chinese labels with a slash break after the slash instead of splitting a word mid-way.
@@ -10,7 +10,7 @@ const lines = (name: string) => zh.value ? name.replace('/', '/<br>') : name
 const items = computed(() => processingLabels.map(([code, cn, en]) => ({ code, name: t(cn, en) })))
 </script>
 <template>
-  <section class="processing-band" :aria-labelledby="headingId">
+  <section class="processing-band" :class="{ 'processing-band-side-title': sideTitle }" :aria-labelledby="headingId">
     <div class="processing-band-title"><div class="container"><h2 :id="headingId">{{ title[0] }}<span>{{ zh ? '' : ' ' }}{{ title[1] }}</span></h2></div></div>
     <div class="container">
       <ul class="processing-band-grid">
@@ -28,6 +28,29 @@ const items = computed(() => processingLabels.map(([code, cn, en]) => ({ code, n
 .processing-band{--d:104px;background:var(--dark);color:#fff;padding:44px 0 48px}
 .processing-band-title{padding-bottom:20px;margin-bottom:calc(var(--d)*.207 + 24px);border-bottom:1px solid #ffffff29}
 .processing-band-title h2{text-align:center;font-size:clamp(1.6rem,2.3vw,2rem);font-weight:700;letter-spacing:-.03em}
+.processing-band-side-title .processing-band-title {
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+.processing-band-side-title .processing-band-title h2 {
+  text-align: left;
+  font-size: clamp(1.45rem, 2.2vw, 2rem);
+  overflow-wrap: anywhere;
+}
+@media (min-width: 801px) {
+  .processing-band-side-title {
+    display: grid;
+    grid-template-columns: fit-content(12rem) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(12px, 2vw, 24px);
+    padding-inline: max(40px, calc((100% - 1240px) / 2));
+  }
+  .processing-band-side-title .container { width: 100%; margin: 0; }
+}
+@media (max-width: 800px) {
+  .processing-band-side-title .processing-band-title { margin-bottom: 24px; }
+}
 /* The accent half is the brand red lightened, because the red itself does not read on the dark ground. */
 .processing-band-title h2 span{color:#f39893}
 /* Four per row at every width, so the eight items always form two rows. */

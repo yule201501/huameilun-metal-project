@@ -3,6 +3,9 @@
 # 因此镜像内必须保持 admin/、site/ 与 shared/ 的兄弟目录布局（与仓库一致）。
 FROM node:24-bookworm-slim AS adminbuild
 WORKDIR /workspace
+# 管理端生产构建的 Node 堆需求超过 1GB（见 docs/ACCEPTANCE.md）；不设上限时
+# V8 按整机内存推算，小内存服务器上构建会以堆溢出失败。
+ENV NODE_OPTIONS=--max-old-space-size=2048
 COPY admin/package.json admin/package-lock.json ./admin/
 RUN cd admin && npm ci
 COPY admin/ ./admin/
@@ -13,6 +16,7 @@ RUN cd admin && npm run build:prod
 # 再装依赖会因缺源码而失败，故用 --ignore-scripts（build 阶段会自动 prepare）。
 FROM node:24-bookworm-slim AS sitebuild
 WORKDIR /workspace
+ENV NODE_OPTIONS=--max-old-space-size=1536
 COPY site/package.json site/package-lock.json ./site/
 RUN cd site && npm ci --ignore-scripts
 COPY site/ ./site/

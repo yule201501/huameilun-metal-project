@@ -42,19 +42,23 @@ const services = computed(() => [
 .home-services-title{padding-top:56px;padding-bottom:26px;margin-bottom:48px;border-bottom:1px solid var(--line)}
 .home-services-title h2{text-align:center;font-size:clamp(1.6rem,2.3vw,2rem);font-weight:700;letter-spacing:-.03em}
 .home-services-title h2 span{color:var(--red)}
-/* One row of six; the icon scales with its cell and is capped so it never dominates. */
-.home-services-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));row-gap:36px;margin:0;padding:0 0 64px;list-style:none}
+/* Tracks match the icon width so space-between distributes the visible gaps evenly. */
+.home-services-grid{display:grid;grid-template-columns:repeat(6,min(8.333%,104px));justify-content:space-between;row-gap:36px;margin:0;padding:0 0 64px;list-style:none}
 .home-services-item{min-width:0;text-align:center}
-.home-services-item svg{display:block;width:50%;max-width:104px;height:auto;margin:0 auto;color:var(--ink)}
-.home-services-item h3{margin-top:14px;font-size:1.1rem;line-height:1.4;font-weight:650;letter-spacing:-.02em;text-wrap:balance}
+.home-services-item svg{display:block;width:100%;height:auto;color:var(--ink)}
+.home-services-item h3{margin-top:14px;font-size:1.1rem;line-height:1.4;font-weight:650;letter-spacing:-.02em;text-wrap:balance;overflow-wrap:anywhere}
+@media(min-width:801px){
+.home-services-item:first-child{text-align:left}
+.home-services-item:last-child{text-align:right}
+}
 @media(max-width:800px){
-.home-services-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-.home-services-item svg{width:44%;max-width:96px}
+.home-services-grid{grid-template-columns:repeat(3,min(14.667%,96px))}
+.home-services-item:nth-child(3n + 1){text-align:left}
+.home-services-item:nth-child(3n){text-align:right}
 }
 @media(max-width:600px){
 .home-services-title{padding-top:40px;padding-bottom:20px;margin-bottom:32px}
-.home-services-grid{row-gap:28px;padding-bottom:48px}
-.home-services-item svg{width:56%;max-width:72px}
+.home-services-grid{grid-template-columns:repeat(3,min(18.667%,72px));row-gap:28px;padding-bottom:48px}
 .home-services-item h3{margin-top:10px;font-size:.92rem}
 }
 </style>

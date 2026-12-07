@@ -1,0 +1,5 @@
+# 旧域名：证书首次签发后，所有访问 301 跳转到当前主域名。
+# 主域名由 deploy/.env 的 DOMAIN 决定；不再需要跳转时删除本文件并重启网关。
+https://hmlun.com, http://hmlun.com {
+	redir https://hmlmetal.com{uri} permanent
+}
