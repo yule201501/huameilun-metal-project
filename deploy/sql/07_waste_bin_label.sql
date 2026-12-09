@@ -1,0 +1,12 @@
+SET NAMES utf8mb4;
+START TRANSACTION;
+UPDATE cms_category SET name_zh='垃圾桶',name_en='Waste bins' WHERE code='recycling-bins';
+UPDATE cms_content SET title='垃圾桶' WHERE kind='product' AND slug='recycling-bins' AND locale='zh-CN' AND title='厨余回收垃圾桶';
+UPDATE cms_content SET title='Waste bins' WHERE kind='product' AND slug='recycling-bins' AND locale='en' AND title='Food waste recycling bins';
+UPDATE cms_content SET title='垃圾桶' WHERE kind='product' AND slug='recycling-bins' AND locale='zh-TW' AND title='廚餘回收垃圾桶';
+UPDATE cms_content SET title='Papeleras' WHERE kind='product' AND slug='recycling-bins' AND locale='es' AND title='Contenedores de residuos alimentarios';
+UPDATE cms_content SET title='쓰레기통' WHERE kind='product' AND slug='recycling-bins' AND locale='ko' AND title='음식물 재활용 수거함';
+UPDATE cms_content SET title='حاويات النفايات' WHERE kind='product' AND slug='recycling-bins' AND locale='ar' AND title='حاويات تدوير مخلفات الطعام';
+UPDATE cms_content SET title='कूड़ेदान' WHERE kind='product' AND slug='recycling-bins' AND locale='hi' AND title='खाद्य अपशिष्ट रीसाइक्लिंग डिब्बे';
+INSERT IGNORE INTO cms_schema_version(version) VALUES ('005-waste-bin-label');
+COMMIT;

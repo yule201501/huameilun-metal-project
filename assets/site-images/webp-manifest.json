@@ -1,0 +1,240 @@
+{
+  "generatedBy": "scripts/optimize-site-images.py",
+  "quality": 88,
+  "images": [
+    {
+      "source": "/media/bending-worker-hero-ai.png",
+      "sourceSha256": "fd627af229df75e15a1c7168cc30f9255d8e8e8961c91709a16e661d0f14de0a",
+      "sourceBytes": 2018047,
+      "width": 1903,
+      "height": 826,
+      "renditions": [
+        {
+          "file": "frontend/site/public/media/bending-worker-hero-ai-1903.webp",
+          "width": 1903,
+          "height": 826,
+          "quality": 88,
+          "bytes": 132154,
+          "psnrDb": 39.29,
+          "sha256": "2e1954777d1f2ff06d6ff2a2e423d98199a78ef46678422402816971fe61d1c7"
+        },
+        {
+          "file": "frontend/site/public/media/bending-worker-hero-ai-960.webp",
+          "width": 960,
+          "height": 417,
+          "quality": 88,
+          "bytes": 46642,
+          "psnrDb": 38.04,
+          "sha256": "37e373f3a46a20b045bbc7919f70114656646be999aacb3bebd69da9e465c6b7"
+        }
+      ]
+    },
+    {
+      "source": "/media/headquarters-ai-refined.png",
+      "sourceSha256": "d02318a6a28be89836370dcf8b631ee52e34a0167f754f6b3cf5c1711a500cb5",
+      "sourceBytes": 2404971,
+      "width": 1926,
+      "height": 816,
+      "renditions": [
+        {
+          "file": "frontend/site/public/media/headquarters-ai-refined-1926.webp",
+          "width": 1926,
+          "height": 816,
+          "quality": 88,
+          "bytes": 276244,
+          "psnrDb": 39.34,
+          "sha256": "75c1b9f90da12a399aa826bab79b71e0f13b167432858f394478646ae2956888"
+        },
+        {
+          "file": "frontend/site/public/media/headquarters-ai-refined-1280.webp",
+          "width": 1280,
+          "height": 542,
+          "quality": 88,
+          "bytes": 131704,
+          "psnrDb": 38.22,
+          "sha256": "b35c6e1f3c52f90b598de6689df1679f1b6cc030694b3be9bc60db2d4f8e7157"
+        }
+      ]
+    },
+    {
+      "source": "/media/equipment/laser-cutting-ai-refined.png",
+      "sourceSha256": "b5403d47b53998ba3d956b19af1812b5f76bb2b9898e43901f6dfde0f57a79d3",
+      "sourceBytes": 2393884,
+      "width": 1536,
+      "height": 1024,
+      "renditions": [
+        {
+          "file": "frontend/site/public/media/equipment/laser-cutting-ai-refined-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "quality": 88,
+          "bytes": 224682,
+          "psnrDb": 39.15,
+          "sha256": "58e105f6e83f1700c2598fa59a995faf54c2b2cac9aba6f9393c6cdf20de38b5"
+        },
+        {
+          "file": "frontend/site/public/media/equipment/laser-cutting-ai-refined-1120.webp",
+          "width": 1120,
+          "height": 747,
+          "quality": 88,
+          "bytes": 131202,
+          "psnrDb": 37.98,
+          "sha256": "6be208b94de94472464f397ad35692bdae22790310df813e161f8340b55a8713"
+        },
+        {
+          "file": "frontend/site/public/media/equipment/laser-cutting-ai-refined-640.webp",
+          "width": 640,
+          "height": 427,
+          "quality": 88,
+          "bytes": 49856,
+          "psnrDb": 36.2,
+          "sha256": "f43ecdb6a256b5ae161a15bda0e54ac5423e0bd506946ae29fc136680a33fbb6"
+        }
+      ]
+    },
+    {
+      "source": "/media/equipment/grooving-ai-refined.png",
+      "sourceSha256": "c9350f0a0777ea1f39bdff58fbd3d3d28196612d590f0c4897e41a305dd908ad",
+      "sourceBytes": 2329840,
+      "width": 1536,
+      "height": 1024,
+      "renditions": [
+        {
+          "file": "frontend/site/public/media/equipment/grooving-ai-refined-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "quality": 88,
+          "bytes": 229404,
+          "psnrDb": 37.8,
+          "sha256": "8d57f761478f9b13c184f320b821811cc77aa50bad549dfcc4497ea27e83f8f5"
+        },
+        {
+          "file": "frontend/site/public/media/equipment/grooving-ai-refined-1120.webp",
+          "width": 1120,
+          "height": 747,
+          "quality": 88,
+          "bytes": 135082,
+          "psnrDb": 36.29,
+          "sha256": "b94bd5e5bbd2301adaa8c259034eb088aafd84f6572e5ed1baa5c2f7aec6c642"
+        },
+        {
+          "file": "frontend/site/public/media/equipment/grooving-ai-refined-640.webp",
+          "width": 640,
+          "height": 427,
+          "quality": 88,
+          "bytes": 53494,
+          "psnrDb": 33.97,
+          "sha256": "71c1c429166ec0dba8d6f4655957b9a6063ca994de72b8380eb6436738d948c5"
+        }
+      ]
+    },
+    {
+      "source": "/media/equipment/press-brake-ai-refined.png",
+      "sourceSha256": "6522d27558f6faf621aa81928bfa99f0ef65fc0087e836d678ff413f188c58fe",
+      "sourceBytes": 2400443,
+      "width": 1536,
+      "height": 1024,
+      "renditions": [
+        {
+          "file": "frontend/site/public/media/equipment/press-brake-ai-refined-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "quality": 88,
+          "bytes": 266978,
+          "psnrDb": 36.09,
+          "sha256": "ec6447c81613a184d842a28d1d507cf3c9d8833859e8d9fea842c595358125c8"
+        },
+        {
+          "file": "frontend/site/public/media/equipment/press-brake-ai-refined-1120.webp",
+          "width": 1120,
+          "height": 747,
+          "quality": 88,
+          "bytes": 166928,
+          "psnrDb": 34.54,
+          "sha256": "54759bd25694f8e130de7d042be47e15c9bd8c010689c5432a7ad0289153717a"
+        },
+        {
+          "file": "frontend/site/public/media/equipment/press-brake-ai-refined-640.webp",
+          "width": 640,
+          "height": 427,
+          "quality": 88,
+          "bytes": 69788,
+          "psnrDb": 32.7,
+          "sha256": "7fe66ac95ab7a1a7b314f32a27cedf51d3974072f0a2e2201c9332136a3767b3"
+        }
+      ]
+    },
+    {
+      "source": "/media/equipment/wire-cutting-ai-refined.png",
+      "sourceSha256": "3d845e62697bca70ed917c2d04a39cb54d9d4387bbd2784d26dac3d45c734665",
+      "sourceBytes": 2057203,
+      "width": 1536,
+      "height": 1024,
+      "renditions": [
+        {
+          "file": "frontend/site/public/media/equipment/wire-cutting-ai-refined-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "quality": 88,
+          "bytes": 175602,
+          "psnrDb": 38.48,
+          "sha256": "06cb05904171381cc3e591d6991ca7b591afa11aa26fd0f3d7e380b482837b3e"
+        },
+        {
+          "file": "frontend/site/public/media/equipment/wire-cutting-ai-refined-1120.webp",
+          "width": 1120,
+          "height": 747,
+          "quality": 88,
+          "bytes": 109656,
+          "psnrDb": 37.15,
+          "sha256": "59deb66794614d212937aae761156f5ae9223526fa472f3d4632f1a5dc387187"
+        },
+        {
+          "file": "frontend/site/public/media/equipment/wire-cutting-ai-refined-640.webp",
+          "width": 640,
+          "height": 427,
+          "quality": 88,
+          "bytes": 46288,
+          "psnrDb": 35.3,
+          "sha256": "fa1cd05aa7ff8eef80924b9cb82121f61a936c6054c09261f1c6a57188c896c0"
+        }
+      ]
+    },
+    {
+      "source": "/media/equipment/material-storage-ai-refined.png",
+      "sourceSha256": "770d065b7e97e4a86aa3ba31708a55297360c5e3e23d443486a5a0458f4377fb",
+      "sourceBytes": 2822475,
+      "width": 1536,
+      "height": 1024,
+      "renditions": [
+        {
+          "file": "frontend/site/public/media/equipment/material-storage-ai-refined-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "quality": 88,
+          "bytes": 356434,
+          "psnrDb": 36.11,
+          "sha256": "0ce797b159a8dee5d825f41f95963f5ba9b833e450aa88b65f53dd1389fe9fa0"
+        },
+        {
+          "file": "frontend/site/public/media/equipment/material-storage-ai-refined-1120.webp",
+          "width": 1120,
+          "height": 747,
+          "quality": 88,
+          "bytes": 216734,
+          "psnrDb": 34.36,
+          "sha256": "c0afdb3123b9f2f915585de5f677df81141da86f60af461aece91c0715f343dd"
+        },
+        {
+          "file": "frontend/site/public/media/equipment/material-storage-ai-refined-640.webp",
+          "width": 640,
+          "height": 427,
+          "quality": 88,
+          "bytes": 85644,
+          "psnrDb": 31.99,
+          "sha256": "c03e736976f651f8e61ed3e94f6cc50130e29800797e396fac79d0b9626df407"
+        }
+      ]
+    }
+  ]
+}

@@ -141,7 +141,7 @@
   "Shower rooms / Wardrobes / Wine cabinets / Bookcases / Outdoor kitchens": "淋浴房 / 衣柜 / 酒柜 / 书柜 / 户外橱柜",
   "Commercial": "商用系列",
   "Made for working spaces.": "为商业空间而造",
-  "Display stands / Signage / Shelving / Commercial cabinets / Recycling bins": "展架 / 标识牌 / 货架 / 商橱 / 厨余回收垃圾桶",
+  "Display stands / Signage / Shelving / Commercial cabinets / Waste bins": "展架 / 标识牌 / 货架 / 商橱 / 垃圾桶",
   "Sheet profiles and openings cut to the product drawing.": "按图开料，完成板件轮廓与孔位加工。",
   "Preparing bend locations for corners and folded edges.": "处理折弯位置，为转角与折边做好准备。",
   "Forming flat sheets into components ready for assembly.": "从平面板件到立体结构，衔接后续组装。",
@@ -227,7 +227,7 @@
   "Signage": "标识牌",
   "Shelving": "货架",
   "Commercial cabinets": "商橱",
-  "Food waste recycling bins": "厨余回收垃圾桶",
+  "Waste bins": "垃圾桶",
   "Stainless steel kitchens": "不锈钢橱柜",
   "Floor drains": "地漏",
   "Wall niches": "壁龛",
@@ -273,5 +273,10 @@
   "capabilities": "能力",
   "Our": "服务",
   "services": "项目",
-  "Sample making": "打样制作"
+  "Sample making": "打样制作",
+  "Get directions": "路线导航",
+  "The map could not be loaded. Google Maps may be unreachable on your network.": "地图暂时无法加载，当前网络可能无法访问谷歌地图。",
+  "Open in Amap": "在高德地图中打开",
+  "CONTACT": "联系我们",
+  "ABOUT": "关于华美伦"
 }

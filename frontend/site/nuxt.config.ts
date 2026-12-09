@@ -6,8 +6,8 @@ export default defineNuxtConfig({
     apiBase: 'http://127.0.0.1:8081',
     public: { siteUrl: 'http://127.0.0.1:3000', indexable: false }
   },
-  app: { head: { title: '华美伦 · 钣金制造', meta: [{ name: 'theme-color', content: '#b9272d' }] } },
-  routeRules: { '/': { redirect: '/zh-CN' } },
+  app: { head: { title: 'HUAMEILUN · Sheet Metal Manufacturing', meta: [{ name: 'theme-color', content: '#b9272d' }] } },
+  routeRules: { '/': { redirect: '/en' } },
   typescript: { strict: true },
   nitro: { preset: 'node-server' }
 })

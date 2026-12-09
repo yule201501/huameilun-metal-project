@@ -14,8 +14,14 @@
   cursor: pointer;
 }
 [dir=rtl] .language-select { background-position: left 10px center; }
+.language-select option { color: var(--ink); }
 .language-select:hover { border-color: var(--red); }
 .language-select:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+/* Where the closed selector should read "Language" rather than the language name, the select keeps
+   its size and skin: only its own text is hidden and a non-interactive label sits over the text area. */
+.language-select-wrap { position: relative; display: inline-flex; }
+.language-select.shows-title { color: transparent; }
+.language-select-title { position: absolute; inset-inline-start: 12px; top: 50%; transform: translateY(-50%); pointer-events: none; color: var(--ink); font-size: .9rem; white-space: nowrap; }
 @supports (appearance: base-select) and selector(::picker(select)) {
   .language-select, .language-select::picker(select) { appearance: base-select; }
   .language-select { align-items: center; gap: 8px; padding-inline-end: 12px; background: #fff; }
@@ -63,3 +69,9 @@
 [dir=rtl] .company-facts>div{padding-right:10px}
 }
 
+
+/* Customer-supplied vector artwork; retain its proportions at every breakpoint. */
+.brand-logo{width:152px;height:auto;flex-shrink:0;object-fit:contain}
+.footer-brand{display:inline-flex}
+.footer-brand .brand-logo{width:168px;filter:brightness(0) invert(1)}
+@media(max-width:600px){.brand-logo{width:128px}}

@@ -2,14 +2,16 @@
   "brand": "华美伦",
   "displayEnglish": "HUAMEILUN",
   "languages": [
-    "zh-CN",
     "en",
+    "zh-CN",
     "zh-TW",
     "es",
     "ko",
     "ar",
     "hi"
   ],
+  "defaultLanguage": "en",
+  "defaultLanguageConfirmedAt": "2026-12-09",
   "industry": "钣金制造",
   "purpose": [
     "产品展示",
@@ -66,7 +68,19 @@
     "wechat": "13929168076",
     "email": "export_service@163.com",
     "confirmedAt": "2026-12-01",
-    "usage": "网站公开联系信息；WhatsApp直达、微信号展示、mailto邮箱链接；询盘表单仍保存后台，不自动发邮件"
+    "usage": "网站公开联系信息；WhatsApp直达、微信号展示、mailto邮箱链接；询盘表单仍保存后台，不自动发邮件",
+    "address": "广东省佛山市南海区大沥镇东南大道10号",
+    "addressConfirmedAt": "2026-12-09",
+    "mapLocation": {
+      "amapPlaceId": "B0JUR1B3HI",
+      "amapName": "华美伦展厅",
+      "amapAddress": "佛山市南海区东南大道与广南线交叉口东40米",
+      "longitude": 113.099251,
+      "latitude": 23.080483,
+      "coordinateSystem": "GCJ-02（高德坐标系；谷歌地图对中国大陆同样使用，不换算）",
+      "confirmedAt": "2026-12-09",
+      "usage": "联系页谷歌地图的标记位置，并提供高德地图链接；高德地点名为“华美伦展厅”，与“工厂地址”标题及文字地址是否同一地点待客户确认"
+    }
   },
   "clientProductImages": {
     "confirmedAt": "2026-12-01",
@@ -78,6 +92,8 @@
     "interaction": "列表前后切图；详情缩略图、方向按钮、键盘左右键与触摸滑动"
   },
   "languageNotes": {
+    "default": "User confirmed English as the default on 2026-12-09; English is listed first in the site language menu",
+    "languageMenu": "User asked on 2026-12-09 that the selector read \"Language\"; applied to English and Simplified Chinese, other languages show their own name",
     "hi": "User confirmed Hindi on 2026-12-04",
     "ar": "RTL layout",
     "zh-TW": "Traditional Chinese"

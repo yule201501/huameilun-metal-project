@@ -1,0 +1,98 @@
+[
+  {
+    "code": "furniture",
+    "source": "金属家具钣金.png",
+    "sourceSize": [
+      654,
+      576
+    ],
+    "width": 654,
+    "height": 576,
+    "url": "/media/business/furniture.webp",
+    "bytes": 34642
+  },
+  {
+    "code": "outdoor",
+    "source": "户外用品钣金.png",
+    "sourceSize": [
+      1612,
+      1046
+    ],
+    "width": 960,
+    "height": 623,
+    "url": "/media/business/outdoor.webp",
+    "bytes": 88992
+  },
+  {
+    "code": "packaging",
+    "source": "金属文创钣金.png",
+    "sourceSize": [
+      718,
+      584
+    ],
+    "width": 718,
+    "height": 584,
+    "url": "/media/business/packaging.webp",
+    "bytes": 60182
+  },
+  {
+    "code": "household",
+    "source": "家电日用钣金.png",
+    "sourceSize": [
+      940,
+      698
+    ],
+    "width": 940,
+    "height": 698,
+    "url": "/media/business/household.webp",
+    "bytes": 59264
+  },
+  {
+    "code": "food-medical",
+    "source": "食品医疗钣金.png",
+    "sourceSize": [
+      742,
+      930
+    ],
+    "width": 742,
+    "height": 930,
+    "url": "/media/business/food-medical.webp",
+    "bytes": 51756
+  },
+  {
+    "code": "machinery",
+    "source": "机械设备钣金.png",
+    "sourceSize": [
+      744,
+      720
+    ],
+    "width": 744,
+    "height": 720,
+    "url": "/media/business/machinery.webp",
+    "bytes": 39604
+  },
+  {
+    "code": "enclosures",
+    "source": "机箱外壳钣金.png",
+    "sourceSize": [
+      750,
+      1052
+    ],
+    "width": 730,
+    "height": 1024,
+    "url": "/media/business/enclosures.webp",
+    "bytes": 29558
+  },
+  {
+    "code": "curved",
+    "source": "异形圆弧钣金.png",
+    "sourceSize": [
+      556,
+      558
+    ],
+    "width": 556,
+    "height": 558,
+    "url": "/media/business/curved.webp",
+    "bytes": 33670
+  }
+]
