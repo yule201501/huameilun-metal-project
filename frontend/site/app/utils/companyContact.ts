@@ -1,7 +1,7 @@
 export const companyContact = {
-  whatsapp: '+8613929168076',
-  whatsappUrl: 'https://wa.me/8613929168076',
-  wechat: '13929168076',
+  whatsapp: '+8613630025421',
+  whatsappUrl: 'https://wa.me/8613630025421',
+  wechat: '13630025421',
   email: 'export_service@163.com',
   // Amap place B0JUR1B3HI "华美伦展厅", supplied by the client on 2026-12-09.
   // GCJ-02 degrees, the system Google Maps also uses for mainland China. Do not convert to WGS-84:

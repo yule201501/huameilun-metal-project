@@ -1,6 +1,11 @@
 {
   "brand": "华美伦",
   "displayEnglish": "HUAMEILUN",
+  "logo": {
+    "updatedAt": "2026-12-10",
+    "file": "frontend/site/public/brand/hmlun-logo.svg",
+    "usage": "页头与页脚共用的品牌标志：只保留英文字标与 ®。2026-12-10 按用户要求去掉下方的“华美伦”三个字；最终英文商标拼写仍待确认"
+  },
   "languages": [
     "en",
     "zh-CN",
@@ -64,10 +69,12 @@
     "categoryImagePlacements": 23
   },
   "contact": {
-    "whatsapp": "+8613929168076",
-    "wechat": "13929168076",
+    "whatsapp": "+8613630025421",
+    "wechat": "13630025421",
     "email": "export_service@163.com",
     "confirmedAt": "2026-12-01",
+    "phoneUpdatedAt": "2026-12-10",
+    "phoneNotes": "User asked on 2026-12-10 to replace the phone number everywhere: the WhatsApp number and the WeChat ID both changed to the new number. The user briefly said the WeChat ID would stay, then corrected it the same day",
     "usage": "网站公开联系信息；WhatsApp直达、微信号展示、mailto邮箱链接；询盘表单仍保存后台，不自动发邮件",
     "address": "广东省佛山市南海区大沥镇东南大道10号",
     "addressConfirmedAt": "2026-12-09",

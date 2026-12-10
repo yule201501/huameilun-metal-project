@@ -40,9 +40,11 @@
 
 询盘字段为 requestId、locale、name、email、company、product、message、consent 和空蜜罐 website。后台状态 new/contacted/closed，内部备注最多2000字符。原始联系方式及需求不通过任何公开 GET 接口返回。表单失败保留输入；重复同一内容重试沿用 requestId，编辑后生成新 ID；成功仅代表数据库保存，不代表邮件已送达。
 
-## 公开联系方式（2026-12-01确认）
+## 公开联系方式（2026-12-01确认，电话于2026-12-10更换）
 
-WhatsApp：+8613929168076（https://wa.me/8613929168076）；微信：13929168076（展示号码供搜索添加）；邮箱：export_service@163.com（mailto链接）。统一配置位于 frontend/site/app/utils/companyContact.ts，由 CompanyContacts.vue 展示在中英文联系页及全站页脚；属于源码维护内容，不受后台文章编辑覆盖。邮箱链接不代表SMTP已接入；询盘表单保持原有后台保存逻辑，不自动发送邮件。
+WhatsApp：+8613630025421（https://wa.me/8613630025421）；微信：13630025421（展示号码供搜索添加）；邮箱：export_service@163.com（mailto链接）。统一配置位于 frontend/site/app/utils/companyContact.ts，由 CompanyContacts.vue 展示在各语言联系页及全站页脚；属于源码维护内容，不受后台文章编辑覆盖。邮箱链接不代表SMTP已接入；询盘表单保持原有后台保存逻辑，不自动发送邮件。
+
+2026-12-10 按用户要求“电话都改成”新号码：WhatsApp 由 +8613929168076 换为 +8613630025421，微信号由 13929168076 换为 13630025421（用户中途说过微信号不变，随后更正为也要改）。线上数据库（全部表）未出现旧号码，无需改数据。
 
 ## 技术分享栏目（2026-12-02）
 
