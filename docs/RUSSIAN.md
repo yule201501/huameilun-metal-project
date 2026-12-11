@@ -8,6 +8,7 @@
 - 地址不带语言前缀：首页 `/`，其余为 `/products`、`/products/metal-doors`、`/news`、`/cases`、`/about`、`/contact`、`/privacy`。页面文件仍在 `pages/[locale]/` 下，由 `frontend/site/app/router.options.ts` 去掉路径里的语言段；清单恢复到两种以上语言时，前缀、语言切换和 hreflang 会自动恢复（`utils/locales.ts` 的 `localePrefix`）。
 - 旧地址 `/en`、`/zh-CN`、`/ru/…` 一律返回 404（俄语错误页）。单语言不输出 hreflang，只保留 canonical 与 `lang="ru"`。
 - 后台界面仍是中文；数据库、后台和发布时间沿用上海时间（内容团队在佛山）。
+- 2026-12-11：俄语联系页隐藏询盘表单及表单附属说明，保留各处原有询盘入口、联系方式与地图。桌面采用联系方式和地图双栏，手机单栏；后台与询盘接口不变。已通过类型检查、1440/390 像素布局及产品详情跳转检查。
 - `deploy/sql/02_cms.sql` 的预置内容改为 10 条俄语占位产品，全新数据库从建表起就只有俄语。`deploy/conf.d/` 为空：`main` 上的旧域名跳转属于 .com 站点。
 
 ## 文案与内容
@@ -30,8 +31,12 @@
 
 1. 修改上表中的翻译文件。
 2. `python scripts/build-russian-content.py` 重新生成 `contents.json` 的俄语记录（会校验条数、长度和残留中文）。
-3. 本地环境启动后执行 `python scripts/import-localized-content.py`：只导入 `ru`，已存在的记录不覆盖。**后台里改过的内容以数据库为准**，要改线上内容请在后台操作，或先改翻译文件再在后台同步。
+3. 本地环境启动后执行 `python scripts/import-localized-content.py`：只导入 `ru`，缺少的记录新建；与初始化 SQL 完全一致、且创建后未编辑的占位产品会补齐文案、封面和图库，保留原 ID。其他已存在的记录不覆盖。脚本先备份，再以原内容和时间字段作为更新条件，避免覆盖导入期间的后台修改，并分别输出新增、补齐、保留数量。**后台里改过的内容以数据库为准**，要改线上内容请在后台操作，或先改翻译文件再在后台同步。
 4. 验证：`python scripts/check-api.py`、`python scripts/check-russian.py`。
+
+### 初始化产品导入回归（2026-12-11）
+
+`python -B scripts/test-localized-import.py`：需安装 PyMySQL，使用 `.env.local` 中的本地 MySQL root 凭据连接 `127.0.0.1:13306`，创建并自动清理独立临时数据库，不修改应用库。4 项测试通过：10 条初始化产品均补齐，恢复其中 7 条已有素材的封面；ID 保持不变；重复导入不覆盖；人工编辑、并发编辑及其他语言记录得到保留；导入缓存可重新读取。本次未执行生产导入或部署。
 
 ## 上线准备
 

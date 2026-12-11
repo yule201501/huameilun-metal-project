@@ -263,7 +263,13 @@ curl -s "https://$D/api/public/contents?kind=product&locale=ru" | head -c 200
 docker compose -f compose.prod.yml exec -T mysql sh -c 'MYSQL_PWD="$MYSQL_PASSWORD" mysql -N -uhuameilun huameilun -e "SELECT kind, locale, COUNT(*) FROM cms_content GROUP BY kind, locale"'
 ```
 
-然后打开后台「产品管理」确认显示俄语内容，在官网提交一条测试询盘并到「询盘管理」查看。
+然后打开后台「产品管理」确认显示俄语内容。俄语联系页从 2026-12-11 起只显示联系方式与地图，没有询盘表单；如需确认询盘链路，向公开接口提交一条测试询盘，到「询盘管理」查看后删除该测试记录：
+
+```bash
+curl -s -X POST "https://$D/api/public/inquiries" -H 'Content-Type: application/json' --data '{"requestId":"'"$(cat /proc/sys/kernel/random/uuid)"'","locale":"ru","name":"Проверка","email":"qa@example.invalid","company":"","product":"","message":"Проверка сохранения запроса.","consent":true,"website":""}'
+```
+
+预期返回 `{"receipt":"…"}`。
 
 俄罗斯本地访问需另行确认：联系页嵌入的谷歌地图在俄罗斯网络下能否加载没有测试；加载失败时页面显示文字说明和“在谷歌地图中打开 / 路线导航”链接。
 

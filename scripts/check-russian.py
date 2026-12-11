@@ -124,18 +124,15 @@ try:
         assert page.locator('main button',has_text='На главную').count()==1
         page.locator('main button').click();page.wait_for_url(SITE+'/',timeout=60000);settle()
         assert CYRILLIC.search(page.locator('main h1').first.inner_text())
-        # The public form: fill, consent and submit; the staff view is checked afterwards.
-        page.set_viewport_size({'width':1440,'height':950})
-        page.goto(SITE+'/contact',wait_until='domcontentloaded');settle();page.locator('form.inquiry-form').wait_for()
-        page.fill('input[autocomplete=name]','Иван Петров');page.fill('input[type=email]',FORM_EMAIL);page.fill('input[autocomplete=organization]','ООО Пример')
-        page.fill('textarea','Нужны душевые ограждения по нашим размерам, около 50 штук.')
-        page.check('input[type=checkbox]');page.click('button[type=submit]')
-        page.locator('.success-box').wait_for(timeout=20000)
-        assert 'Номер обращения' in page.locator('.success-box').inner_text() and page.locator('.success-box code').inner_text()
-        staff=api.request('/cms/inquiries',token=token)['data']['rows']
-        lead=next(r for r in staff if r['email']==FORM_EMAIL)
-        assert lead['locale']=='ru' and lead['name']=='Иван Петров' and lead['company']=='ООО Пример' and lead['message'].startswith('Нужны душевые ограждения'),lead
-        print('PASS form submission, search empty state, old language addresses and missing pages return the Russian error page',flush=True)
+        # Since 2026-12-11 the Russian contact page shows contact details and the map only, with no enquiry form.
+        # Russian enquiries still reach the staff through the public API (checked above).
+        page.goto(SITE+'/contact',wait_until='domcontentloaded');settle()
+        assert page.locator('form.inquiry-form').count()==0 and page.locator('.direct-contact-grid').count()==1
+        contacts=page.locator('.direct-contact-grid .company-contacts');location=page.locator('.direct-contact-grid .company-location')
+        assert contacts.count()==1 and location.count()==1
+        assert {'WhatsApp','WeChat','Электронная почта'}==set(contacts.locator('dt').all_inner_texts()) and contacts.locator('a[href^="mailto:"]').count()==1
+        assert location.locator('a.map-link').count()>=2 and 'Адрес производства' in location.inner_text()
+        print('PASS contact page without a form, search empty state, old language addresses and missing pages return the Russian error page',flush=True)
         (out/'console.txt').write_text('\n'.join(console),encoding='utf-8')
         assert not errors,errors
         assert not [line for line in console if 'Vue warn' in line or 'Hydration' in line],console[:10]
@@ -144,4 +141,4 @@ finally:
     for cid in created: api.request('/cms/contents/'+str(cid),'DELETE',token=token)
     api.mysql("DELETE FROM cms_inquiry WHERE email IN ('local-russian-test@example.invalid','"+FORM_EMAIL+"');")
     api.request('/logout','POST',token=token)
-print('PASS: Russian edition; 23 records; 30 sitemap URLs; desktop 1440 and phone 390; enquiry form; old language addresses retired')
+print('PASS: Russian edition; 23 records; 30 sitemap URLs; desktop 1440 and phone 390; contact page without a form; old language addresses retired')
