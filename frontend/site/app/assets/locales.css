@@ -62,7 +62,7 @@
 }
 @media(max-width:600px){
 .header-inner{flex-wrap:wrap;gap:8px;min-height:76px;padding-block:12px}
-.header-actions{width:100%;justify-content:space-between}.language-select{width:140px}
+.header-actions{width:100%;justify-content:space-between}.header-actions:not(:has(.language-select-wrap)){justify-content:flex-end}.language-select{width:140px}
 .header-actions .button{font-size:.85rem;padding:8px 12px}.mobile-toggle{margin-inline-start:auto}
 .brand-symbol{display:none}.brand{font-size:1.15rem}
 [dir=rtl] .home-storage{padding-left:12px}

@@ -60,7 +60,7 @@ try {
     if ($entries.Count) { $entries | ConvertTo-Json | Set-Content -LiteralPath $registry -Encoding utf8 }
 }
 Write-Host 'Started local development processes. Startup may take 20-60 seconds.'
-Write-Host 'Site: http://127.0.0.1:3000/zh-CN'
+Write-Host 'Site (Russian edition): http://127.0.0.1:3000/'
 Write-Host 'Admin: http://127.0.0.1:5173/admin/'
 Write-Host 'Logs: runtime/*.stdout.log and runtime/*.stderr.log'
 Write-Host 'Stop: ./scripts/stop-local.ps1'

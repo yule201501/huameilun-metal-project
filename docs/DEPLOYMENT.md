@@ -216,3 +216,57 @@ docker run --rm -v huameilun_uploads:/data -v /opt/huameilun/backups:/backup:ro 
 ### 七语言更新（2026-12-04）
 
 需同时更新官网SSR产物frontend/site/.output、后台frontend/admin/dist、后端backend/ruoyi-admin/target/ruoyi-admin.jar，不能只更新语言菜单。无新建表迁移；在既有分类与媒体就绪后，从项目根目录执行 python scripts/import-localized-content.py 导入新增语言文稿，已存在记录不覆盖。语言清单为frontend/shared/locales.json，后端校验为CmsLocales；详情代理和sitemap已覆盖七语言。备份、回退及维护方法见 docs/MULTILINGUAL.md。此次只更新本地环境，未部署线上。
+
+## 俄语版（ru_main 分支）
+
+状态（2026-12-11）：代码、翻译、本地验证和导入包导出脚本已完成；**服务器与域名未定，未部署**。以下只列与上文不同的地方，其余步骤相同。俄语站是独立环境：独立的服务器、域名、目录、数据库、上传目录和四项密钥，不从 .com 站复制 `.env`、数据库或导入包。
+
+### 1. 本地准备（Windows，项目根目录，`ru_main` 分支）
+
+```powershell
+./scripts/start-local.ps1                                       # 已启动则跳过
+cd backend; mvn -B -DskipTests package; cd ../..                # 后端 jar 须是本分支的代码
+python scripts/check-api.py
+python scripts/check-russian.py
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/export-russian-content.ps1
+```
+
+导出结果在 `runtime/export/`：`cms-content.sql`（产品分类 17 条 + 俄语内容 23 条，不含账号、日志、询盘和其他语言）与 `uploads.tgz`（图片目录）。脚本在导出前后核对条数，发现其他语言的记录会报错。SQL 在数据库容器内直接写成文件，西里尔字母不经过 PowerShell 管道。
+
+2026-12-11 实测：`cms-content.sql` 53 KB、`uploads.tgz` 62.5 MB。另用临时数据库走了一遍“按 `deploy/sql` 建库 → 导入”的路径：建库后是 10 条俄语占位产品与 17 个分类，导入后是 17 个产品、3 篇资讯、3 篇技术文章，全部为俄语。
+
+### 2. 推送分支
+
+`git push origin ru_main`（需用户授权）。服务器只部署远端 `ru_main` 上的代码。
+
+### 3. 服务器初始化与启动
+
+按「首次上线」第 2–5 节执行，只有这些不同：
+
+- 克隆用 `git clone -b ru_main …`。
+- 使用独立目录（例如 `/opt/huameilun-ru`），与 .com 站点的目录分开：`deploy.sh` 按自己所在位置推导 `app/`、`import/`、`state/`、`backups/`。
+- `.env` 的 `DOMAIN` 填俄语站域名，`TLS_EMAIL` 照填，`HML_INDEXABLE` 先保持 `false`。
+- `deploy/conf.d/` 为空，没有旧域名跳转。
+
+### 4. 上线验证
+
+```bash
+D=<俄语站域名>
+for p in / /about /contact /privacy /products /news /cases /sitemap.xml; do curl -sI "https://$D$p" | head -1; done
+for p in /en /zh-CN /ru/products; do curl -s -o /dev/null -w "%{http_code} $p\n" "https://$D$p"; done
+curl -s "https://$D/api/public/contents?kind=product&locale=ru" | head -c 200
+```
+
+预期：前一组全部 200，第二组全部 404，第三条返回 17 条俄语产品。再在服务器上核对内容条数（应为 17 / 3 / 3，语言只有 `ru`）：
+
+```bash
+docker compose -f compose.prod.yml exec -T mysql sh -c 'MYSQL_PWD="$MYSQL_PASSWORD" mysql -N -uhuameilun huameilun -e "SELECT kind, locale, COUNT(*) FROM cms_content GROUP BY kind, locale"'
+```
+
+然后打开后台「产品管理」确认显示俄语内容，在官网提交一条测试询盘并到「询盘管理」查看。
+
+俄罗斯本地访问需另行确认：联系页嵌入的谷歌地图在俄罗斯网络下能否加载没有测试；加载失败时页面显示文字说明和“在谷歌地图中打开 / 路线导航”链接。
+
+### 5. 日常更新与回滚
+
+与 .com 站点相同：备份数据库 → 拉取 `ru_main` → 逐个重建镜像 → 验证；回滚时换回上一版镜像标签。`deploy/sql` 只在全新数据库上自动执行，已有库的变更按「数据库初始化与迁移规则」手工执行。

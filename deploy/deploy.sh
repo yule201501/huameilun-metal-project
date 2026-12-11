@@ -82,6 +82,6 @@ else
 fi
 
 echo
-echo "完成。后台：https://$DOMAIN/admin/   站点：https://$DOMAIN/zh-CN"
-echo "验证：curl -sI https://$DOMAIN/zh-CN | head -3"
+echo "完成。后台：https://$DOMAIN/admin/   站点（俄语版，地址不带语言前缀）：https://$DOMAIN/"
+echo "验证：curl -sI https://$DOMAIN/ | head -3"
 echo "放开收录：把 $DEPLOY/.env 的 HML_INDEXABLE 改为 true 后执行 docker compose -f compose.prod.yml up -d"

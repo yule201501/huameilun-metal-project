@@ -7,16 +7,10 @@
     "usage": "页头与页脚共用的品牌标志：只保留英文字标与 ®。2026-12-10 按用户要求去掉下方的“华美伦”三个字；最终英文商标拼写仍待确认"
   },
   "languages": [
-    "en",
-    "zh-CN",
-    "zh-TW",
-    "es",
-    "ko",
-    "ar",
-    "hi"
+    "ru"
   ],
-  "defaultLanguage": "en",
-  "defaultLanguageConfirmedAt": "2026-12-09",
+  "defaultLanguage": "ru",
+  "defaultLanguageConfirmedAt": "2026-12-10",
   "industry": "钣金制造",
   "purpose": [
     "产品展示",
@@ -103,6 +97,16 @@
     "languageMenu": "User asked on 2026-12-09 that the selector read \"Language\"; applied to English and Simplified Chinese, other languages show their own name",
     "hi": "User confirmed Hindi on 2026-12-04",
     "ar": "RTL layout",
-    "zh-TW": "Traditional Chinese"
+    "zh-TW": "Traditional Chinese",
+    "ru": "User asked on 2026-12-10 for branch ru_main to keep Russian only, for a separate deployment in Russia; the other languages stay on main and are disabled here. All Russian translations are drafts awaiting native review."
+  },
+  "russianEdition": {
+    "branch": "ru_main",
+    "requestedAt": "2026-12-10",
+    "target": "俄罗斯，单独部署",
+    "server": "待提供",
+    "domain": "待提供",
+    "status": "代码、翻译、本地验证与上线导入包导出脚本已完成；未部署",
+    "notes": "官网只有俄语，地址不带语言前缀；后台界面仍为中文，时区沿用上海。上线步骤见 docs/DEPLOYMENT.md 的俄语版一节。"
   }
 }

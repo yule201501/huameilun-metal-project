@@ -28,12 +28,12 @@ def main():
     credentials=dict(line.split('=',1) for line in (ROOT/'runtime/admin-credentials.txt').read_text().splitlines())
     token=login(credentials['username'],credentials['password'])
     check('generated admin password + enabled captcha login',bool(token))
-    check('public Chinese product families',request('/public/contents?kind=product&locale=zh-CN')['data']['total']==len(request('/public/categories')['data']))
-    check('family filter is applied before pagination',request('/public/contents?kind=product&locale=en&family=home')['data']['total']==sum(c['family']=='home' for c in request('/public/categories')['data']))
+    check('public Russian product families',request('/public/contents?kind=product&locale=ru')['data']['total']==len(request('/public/categories')['data']))
+    check('family filter is applied before pagination',request('/public/contents?kind=product&locale=ru&family=home')['data']['total']==sum(c['family']=='home' for c in request('/public/categories')['data']))
     check('anonymous cannot read inquiries',request('/cms/inquiries')['code']==401)
     check('anonymous cannot edit content',request('/cms/contents','POST',{})['code']==401)
     check('unsupported locale rejected',request('/public/contents?kind=product&locale=fr')['code']!=200)
-    check('negative pagination rejected',request('/public/contents?kind=product&locale=en&page=-1')['code']!=200)
+    check('negative pagination rejected',request('/public/contents?kind=product&locale=ru&page=-1')['code']!=200)
     check('public has no inquiry listing',request('/public/inquiries')['code']!=200)
     image=base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=')
     boundary='hml-'+uuid.uuid4().hex
@@ -46,17 +46,17 @@ def main():
     slug='qa-'+uuid.uuid4().hex
     try:
         for kind in ['product','news','case']:
-            content={'kind':kind,'locale':'zh-CN','slug':slug,'category':'outdoor-kitchens' if kind=='product' else None,'title':'QA temporary content','summary':'QA summary','body':'QA body','cover':media['data']['url'],'status':'draft','publishedAt':'2026-01-01 10:00:00'}
+            content={'kind':kind,'locale':'ru','slug':slug,'category':'outdoor-kitchens' if kind=='product' else None,'title':'QA temporary content','summary':'QA summary','body':'QA body','cover':media['data']['url'],'status':'draft','publishedAt':'2026-01-01 10:00:00'}
             check(kind+' draft creation',request('/cms/contents','POST',content,token)['code']==200)
-            rows=request(f'/cms/contents?kind={kind}&locale=zh-CN&search=QA%20temporary',token=token)['data']['rows']
+            rows=request(f'/cms/contents?kind={kind}&locale=ru&search=QA%20temporary',token=token)['data']['rows']
             cid=next(row['id'] for row in rows if row['slug']==slug)
-            path=f'/public/contents/{kind}/zh-CN/{slug}'
+            path=f'/public/contents/{kind}/ru/{slug}'
             check(kind+' draft detail private',request(path)['code']==404)
             check(kind+' saved cover reopened',request('/cms/contents/'+str(cid),token=token)['data']['cover']==media['data']['url'])
             content['status']='published'
             request('/cms/contents/'+str(cid),'PUT',content,token)
             check(kind+' publish visible',request(path)['data']['title']==content['title'])
-            check(kind+' locale isolation',request(f'/public/contents/{kind}/en/{slug}')['code']==404)
+            check(kind+' other languages rejected',request(f'/public/contents/{kind}/en/{slug}')['code']==400)
             content['title']='QA updated title'; content['publishedAt']='2099-01-01 10:00:00'
             request('/cms/contents/'+str(cid),'PUT',content,token)
             check(kind+' future publication private',request(path)['code']==404)
@@ -67,7 +67,7 @@ def main():
             request('/cms/contents/'+str(cid),'DELETE',token=token)
             check(kind+' deleted detail unavailable',request(path)['code']==404)
         reqid=str(uuid.uuid4())
-        inquiry={'requestId':reqid,'locale':'en','name':'QA Test','email':'qa@example.invalid','company':'Local integration test','product':'Outdoor kitchen','message':'Testing local enquiry persistence only.','consent':True,'website':''}
+        inquiry={'requestId':reqid,'locale':'ru','name':'QA Test','email':'qa@example.invalid','company':'Local integration test','product':'Outdoor kitchen','message':'Testing local enquiry persistence only.','consent':True,'website':''}
         check('inquiry saved',request('/public/inquiries','POST',inquiry)['code']==200)
         check('same inquiry retry is idempotent',request('/public/inquiries','POST',inquiry)['data']['receipt']==reqid)
         inquiry['message']='Different content with same request key.'

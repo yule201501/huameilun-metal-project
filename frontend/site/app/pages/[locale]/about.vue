@@ -29,7 +29,7 @@ const brandValues = computed(() => [
     <div class="brand-history-heading">
       <div><p class="eyebrow">{{ t('企业发展',"OUR STORY") }}</p><h2 id="brand-history-heading">{{ t('从配件制造，到多元钣金应用','From hardware to wider sheet metal applications') }}</h2><p>{{ t('以制造经验为基础，让产品、配套与服务逐步延伸。','Building on manufacturing experience to broaden our products, components and services.') }}</p></div>
       <dl class="company-facts">
-        <div><dt>{{ t('场地面积','Site area') }}</dt><dd>8,000 <span>m²</span></dd></div>
+        <div><dt>{{ t('场地面积','Site area') }}</dt><dd>8 000 <span>м²</span></dd></div>
         <div><dt>{{ t('员工人数','Employees') }}</dt><dd>86 <span>{{ t('人','people') }}</span></dd></div>
         <div><dt>{{ t('技术人员','Technical staff') }}</dt><dd>11 <span>{{ t('人','people') }}</span></dd></div>
       </dl>

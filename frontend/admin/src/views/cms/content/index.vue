@@ -7,7 +7,8 @@ import { categories, listContent, getContent, saveContent, deleteContent, upload
 const route = useRoute()
 const kind = computed(() => ({ '/cms/products': 'product', '/cms/news': 'news', '/cms/cases': 'case' })[route.path] || route.query.kind || 'product')
 const heading = computed(() => ({ product: '产品管理', news: '资讯管理', case: '技术分享管理' })[kind.value])
-const query = reactive({ locale: 'zh-CN', search: '', category: '', page: 1 })
+// The list opens in the first language of the shared list, which is the only one on this branch.
+const query = reactive({ locale: languages[0].code, search: '', category: '', page: 1 })
 const rows = ref([]), total = ref(0), options = ref([]), loading = ref(false), error = ref(false)
 const visible = ref(false), saving = ref(false), uploading = ref(false), activeId = ref(null)
 const form = ref({}), formRef = ref(), fileInput = ref(), galleryInput = ref()
@@ -78,7 +79,7 @@ const mediaUrl = path => path ? import.meta.env.VITE_APP_BASE_API + path : ''
 watch(kind, () => { query.page = 1; query.category = ''; visible.value = false; load() })
 onMounted(async () => { options.value = (await categories()).data; await load() })
 </script>
-<template><div class="app-container cms-page"><h2>{{ heading }}</h2><p class="description">中英文分别维护；同一内容使用相同 URL 标识关联翻译。只有已发布且发布时间已到的内容会出现在官网。</p>
+<template><div class="app-container cms-page"><h2>{{ heading }}</h2><p class="description">本站只使用俄语；同一内容的 URL 标识即官网地址。只有已发布且发布时间已到的内容会出现在官网。</p>
   <el-form :inline="true" @submit.prevent="query.page=1;load()"><el-form-item label="语言"><el-select v-model="query.locale" style="width:130px" @change="query.page=1;load()"><el-option v-for="language in languages" :key="language.code" :label="language.label" :value="language.code"/></el-select></el-form-item><el-form-item v-if="kind === 'product'" label="分类"><el-select v-model="query.category" clearable style="width:180px" @change="query.page=1;load()"><el-option v-for="c in options" :key="c.code" :label="c.nameZh" :value="c.code"/></el-select></el-form-item><el-form-item label="搜索"><el-input v-model="query.search" placeholder="标题或摘要" maxlength="100" clearable/></el-form-item><el-form-item><el-button native-type="submit" type="primary">查询</el-button><el-button v-hasPermi="['cms:content:edit']" @click="edit()">新增内容</el-button></el-form-item></el-form>
   <el-alert v-if="error" title="加载失败，请重试" type="error" :closable="false"/>
   <el-table v-loading="loading" :data="rows"><el-table-column label="标题" prop="title" min-width="200"/><el-table-column label="语言" prop="locale" width="100"/><el-table-column label="URL 标识" prop="slug" min-width="170"/><el-table-column label="状态" width="100"><template #default="{row}"><el-tag :type="row.status === 'published' ? 'success' : 'info'">{{ row.status === 'published' ? '已发布' : '草稿' }}</el-tag></template></el-table-column><el-table-column label="发布时间（上海）" prop="publishedAt" width="180"/><el-table-column label="操作" width="160"><template #default="{row}"><el-button v-hasPermi="['cms:content:edit']" link type="primary" @click="edit(row)">编辑</el-button><el-button v-hasPermi="['cms:content:remove']" link type="danger" @click="remove(row)">删除</el-button></template></el-table-column></el-table>

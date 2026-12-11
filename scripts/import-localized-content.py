@@ -1,4 +1,4 @@
-"""Import the prepared five-language content into this project's local CMS."""
+"""Import the prepared Russian content into this project's local CMS (the Russian edition keeps this language only)."""
 from pathlib import Path
 import datetime,importlib.util,json,subprocess
 ROOT=Path(__file__).resolve().parents[1]
@@ -17,7 +17,7 @@ def main():
     cachefile=ROOT/'runtime/localization-import.json'
     cache=read(cachefile) if cachefile.exists() else {}
     try:
-        for locale in ['zh-TW','es','ko','ar','hi']:
+        for locale in ['ru']:
             count=0
             for kind in ['product','news','case']:
                 existing=[];page=1
